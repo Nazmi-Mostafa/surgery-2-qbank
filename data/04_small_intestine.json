@@ -1,0 +1,569 @@
+{
+  "id": "smallint",
+  "title": "Small Intestine",
+  "col": "#b45309",
+  "topics": [
+    "Meckel Diverticulum & Mesenteric Ischemia",
+    "Small Bowel Obstruction",
+    "Paralytic Ileus & Small Bowel Tumors"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "A known patient with atrial fibrillation (AF) complained of sudden severe abdominal pain. On examination, pain was out of proportion to signs. What is suspected?",
+      "o": [
+        "SBO",
+        "LBO",
+        "Mesenteric ischemia",
+        "Acute pancreatitis",
+        "Peritonitis due to perforated peptic ulcer"
+      ],
+      "a": 2,
+      "e": "Acute arterial embolism—most commonly arising from a left atrial thrombus in atrial fibrillation (AF) and lodging in the superior mesenteric artery (SMA)—causes abrupt intestinal hypoperfusion and mucosal ischemia. Because ischemic mucosa triggers intense visceral pain before transmural necrosis develops to irritate the parietal peritoneum, the classic early hallmark is sudden severe abdominal pain out of proportion to physical examination findings.",
+      "x": [
+        "Small bowel obstruction (SBO) presents with intermittent colicky pain, bilious vomiting, central abdominal distension, and hyperactive bowel sounds rather than abrupt severe ischemic pain with a soft abdomen in atrial fibrillation.",
+        "Large bowel obstruction (LBO) develops more gradually with marked peripheral distension, absolute constipation, and late feculent vomiting rather than sudden severe pain out of proportion to signs.",
+        null,
+        "Acute pancreatitis produces steady epigastric pain radiating to the back with prominent vomiting and epigastric tenderness, typically linked to gallstones or alcohol rather than atrial fibrillation.",
+        "Perforated peptic ulcer produces sudden severe epigastric pain accompanied immediately by chemical peritonitis with board-like abdominal rigidity and guarding, so physical signs match the pain severity."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "What is the most common symptomatic small bowel tumor?",
+      "o": [
+        "Lipoma",
+        "Gastrointestinal stromal tumor (GIST)",
+        "Hamartoma",
+        "Hemangioma",
+        "Adenoma"
+      ],
+      "a": 1,
+      "e": "Gastrointestinal stromal tumors (GISTs)—mesenchymal neoplasms arising from the interstitial cells of Cajal (historically grouped with leiomyomas)—are the most common symptomatic small bowel tumors among these options. Because they grow intramurally and frequently attain large size or develop central mucosal ulceration, they commonly present with abdominal pain, gastrointestinal (GI) bleeding, or obstruction.",
+      "x": [
+        "Lipomas are benign submucosal fatty tumors that are usually small, solitary, and asymptomatic, only rarely acting as a lead point for intussusception.",
+        null,
+        "Hamartomas are uncommon overall and occur mainly in hereditary polyposis syndromes such as Peutz-Jeghers syndrome rather than representing the most common sporadic symptomatic tumor.",
+        "Hemangiomas are rare vascular lesions of the small bowel; although they can cause occult or overt bleeding, they are far less frequent than gastrointestinal stromal tumors.",
+        "Adenomas are frequent benign epithelial lesions (especially in the duodenum), but most remain small and asymptomatic unless they obstruct the ampulla of Vater or undergo malignant transformation."
+      ],
+      "p": 1,
+      "s": "2026 May B2"
+    },
+    {
+      "t": 2,
+      "q": "What is the most common finding with small bowel tumors?",
+      "o": [
+        "Hematemesis",
+        "Abdominal pain",
+        "Perforation",
+        "Intussusception",
+        "Anemia"
+      ],
+      "a": 1,
+      "e": "Although many small bowel neoplasms remain silent for long periods, intermittent or colicky abdominal pain is the most common clinical finding once they become symptomatic. An intraluminal or intramural mass narrows the bowel lumen and provokes forceful peristalsis or partial obstruction, causing recurrent cramping pain before acute complications arise.",
+      "x": [
+        "Hematemesis indicates upper gastrointestinal bleeding proximal to the ligament of Treitz; bleeding from jejunal or ileal tumors typically presents as occult blood loss or melena rather than hematemesis.",
+        null,
+        "Perforation is an uncommon, late complication (seen mainly with small bowel lymphoma or necrotic malignancies) rather than the most frequent presenting feature.",
+        "Intussusception occurs when a tumor acts as a pathologic lead point, but it is a specific mechanical complication affecting only a subset of patients.",
+        "Iron-deficiency anemia from chronic occult mucosal oozing is an important feature of ulcerated tumors, but it occurs less frequently overall than abdominal pain."
+      ],
+      "p": 1,
+      "s": "2026 Feb B1"
+    },
+    {
+      "t": 1,
+      "q": "A 45-year-old man with a history of previous left hemicolectomy for colon cancer presents with colicky abdominal pain associated with vomiting and absolute constipation of 2 days' duration. He has central abdominal distension and exaggerated intestinal sounds. Abdominal X-ray shows central dilatation of intestinal loops with multiple air-fluid levels. The most likely diagnosis is:",
+      "o": [
+        "Adhesive small bowel obstruction",
+        "Faecal impaction",
+        "Stricture at the site of the previous colorectal anastomosis",
+        "Pyloric obstruction",
+        "Perforated viscus"
+      ],
+      "a": 0,
+      "e": "Postoperative intraperitoneal adhesions are the single most common cause of mechanical small bowel obstruction (SBO), accounting for over 60% of cases. This patient's prior laparotomy (left hemicolectomy) combined with colicky pain, early vomiting, central abdominal distension, hyperactive bowel sounds, and central dilated loops with multiple air-fluid levels on plain abdominal X-ray confirms adhesive small bowel obstruction.",
+      "x": [
+        null,
+        "Fecal impaction causes distal large bowel obstruction with peripheral colonic dilatation and a rectum packed with hard stool on digital examination, not central small bowel loops with early vomiting.",
+        "An anastomotic stricture after left hemicolectomy produces large bowel obstruction characterized by peripheral colonic dilatation (with haustral folds), gradual onset, and late feculent vomiting rather than central small bowel dilatation.",
+        "Pyloric (gastric outlet) obstruction presents with forceful non-bilious vomiting of undigested food, a succussion splash, and a single distended gastric shadow without multiple small-bowel air-fluid levels.",
+        "A perforated viscus causes severe constant pain, board-like abdominal rigidity, diminished or absent bowel sounds, and free subdiaphragmatic air (pneumoperitoneum) on erect X-ray rather than exaggerated peristalsis."
+      ],
+      "p": 1,
+      "s": "2024 May B1, 2024 Aug A2, 2025 Feb B2",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "What are the most prominent symptoms of intestinal obstruction?",
+      "o": [
+        "Vomiting, pain and absolute constipation",
+        "Abdominal pain and vomiting",
+        "Absolute constipation and pain",
+        "Abdominal pain, vomiting, absolute constipation and distension"
+      ],
+      "a": 3,
+      "e": "The four cardinal symptoms of mechanical intestinal obstruction are colicky abdominal pain (from vigorous peristalsis against the blockage), vomiting (from proximal fluid stasis), absolute constipation (failure to pass both flatus and stool beyond the obstruction), and abdominal distension (from luminal gas and fluid pooling). Their relative prominence and timing depend on whether the obstruction is proximal or distal.",
+      "x": [
+        "Incomplete triad — it omits abdominal distension, one of the four cardinal clinical manifestations caused by progressive intraluminal accumulation of swallowed air and digestive secretions.",
+        "Incomplete pair — while prominent early in high proximal small bowel obstruction, it omits both absolute constipation and abdominal distension.",
+        "Incomplete pair — while prominent in distal colonic obstruction, it omits both vomiting and abdominal distension.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Regarding bowel obstruction, all are false except:",
+      "o": [
+        "LBO presents with vomiting",
+        "Audible intestinal sounds are a late sign",
+        "Simple bowel obstruction is obstruction caused by disordered or absent intestinal motility without a demonstrable mechanical obstruction",
+        "Functional bowel obstruction is obstruction without compromise of the blood supply of the intestine",
+        "The standard investigation for intestinal obstruction is plain X-ray abdomen in erect and supine positions"
+      ],
+      "a": 4,
+      "e": "Erect and supine plain abdominal X-rays are the classic standard initial investigation for suspected intestinal obstruction, demonstrating centrally dilated loops (supine) and more than three step-ladder air-fluid levels (erect). Under modern international guidelines, contrast-enhanced computed tomography (CT) of the abdomen is the most accurate definitive modality because it identifies the exact transition point, underlying etiology, and signs of bowel ischemia, though plain radiography remains the rapid first-line study.",
+      "x": [
+        "False statement — large bowel obstruction (LBO) classically presents with progressive abdominal distension and absolute constipation; vomiting is absent or a very late feculent feature, unlike the early vomiting typical of proximal small bowel obstruction (SBO).",
+        "False statement — loud, high-pitched, hyperactive intestinal sounds (borborygmi) are an early sign of mechanical obstruction; late obstruction, bowel fatigue, or strangulation results in diminished or absent bowel sounds.",
+        "False statement — disordered or absent intestinal motility without a mechanical blockage defines functional (adynamic) obstruction (paralytic ileus), not simple mechanical bowel obstruction.",
+        "False statement — mechanical obstruction without compromise of the intestinal blood supply defines simple bowel obstruction (in contrast to strangulated obstruction), not functional obstruction.",
+        null
+      ],
+      "p": 1,
+      "s": "2026 May B2",
+      "tag": "guide"
+    },
+    {
+      "t": 1,
+      "q": "A female patient came to the emergency department with vomiting, colic, constipation, and minimal central distension for 24 hours. There is a past history of hysterectomy 10 years ago. She is vitally stable without signs of strangulation or peritonitis. X-ray and CT revealed adhesive small bowel obstruction. IV fluids were given together with nasogastric tube decompression, but the intestinal obstruction did not improve after 24 hours. What is the next step in management?",
+      "o": [
+        "Gastrografin enema",
+        "Barium enema",
+        "Emergency laparotomy",
+        "Laparoscopic adhesiolysis",
+        "Gastrografin meal follow-through"
+      ],
+      "a": 4,
+      "e": "In a hemodynamically stable patient with adhesive small bowel obstruction (SBO) confirmed on X-ray and computed tomography (CT) who shows no signs of strangulation or peritonitis after 24 hours of intravenous (IV) resuscitation and nasogastric decompression, a water-soluble contrast study (Gastrografin meal follow-through) is both diagnostic and therapeutic. Because Gastrografin is hyperosmolar, it draws fluid into the lumen to reduce bowel-wall edema and stimulate peristalsis; contrast reaching the colon within 24 hours strongly predicts non-operative resolution, whereas failure to progress guides timely surgery.",
+      "x": [
+        "Gastrografin enema is administered rectally to evaluate distal colonic obstruction or meconium ileus and cannot assess or treat a small bowel adhesive transition point proximal to the ileocecal valve.",
+        "Barium enema evaluates the colon and is contraindicated in suspected acute obstruction or potential perforation because barium can inspissate into hard concretions and causes severe chemical peritonitis if extravasated.",
+        "Emergency laparotomy is reserved for patients with peritonitis, strangulation, hemodynamic instability, or failure of conservative therapy (typically after 48 to 72 hours or failed water-soluble contrast transit), none of which are present at 24 hours.",
+        "Laparoscopic adhesiolysis is an operative intervention reserved for failed non-operative management or selected localized adhesions, not at 24 hours in a stable patient before a water-soluble contrast challenge.",
+        null
+      ],
+      "p": 1,
+      "s": "2026 Jul A1",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "Which of the following is not a cause of ileus?",
+      "o": [
+        "Postoperative after laparotomy",
+        "Hypokalemia",
+        "Diabetic coma",
+        "Hypernatremia",
+        "Opiates"
+      ],
+      "a": 3,
+      "e": "Hypernatremia reflects a free-water deficit causing intracellular dehydration and primarily manifests with neurological symptoms (lethargy, confusion, seizures) rather than paralytic ileus. The classic electrolyte derangements that impair intestinal smooth muscle contractility and precipitate paralytic ileus are hypokalemia, hyponatremia, and hypomagnesemia (as well as hypercalcemia).",
+      "x": [
+        "True statement — abdominal surgery and bowel manipulation during laparotomy are the most common causes of transient paralytic (postoperative) ileus via sympathetic inhibitory reflexes and local bowel-wall inflammation.",
+        "True statement — hypokalemia hyperpolarizes smooth muscle cell membranes, directly impairing intestinal neuromuscular excitability and coordinated peristalsis.",
+        "True statement — diabetic coma (such as diabetic ketoacidosis) precipitates metabolic paralytic ileus through severe acidosis, ketonemia, and associated electrolyte shifts.",
+        null,
+        "True statement — opiates activate peripheral mu-opioid receptors in the enteric myenteric plexus, inhibiting acetylcholine release and halting propulsive intestinal motility."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2"
+    },
+    {
+      "t": 2,
+      "q": "Which of the following is true concerning postoperative ileus (POI)?",
+      "o": [
+        "The presence of peritonitis at the time of surgery delays return of normal function",
+        "The use of metoclopramide hastens the return of motility",
+        "Contrast radiographic studies have no role in differentiating early postoperative bowel obstruction from POI",
+        "The judicious use of intravenous patient-controlled analgesia has no effect on the return of small bowel motor activity",
+        "Alvimopan has not been shown to affect the return of small bowel motor activity"
+      ],
+      "a": 0,
+      "e": "Intra-abdominal infection and peritonitis trigger an intense inflammatory cascade within the intestinal muscularis externa—mediated by infiltrating leukocytes, cytokines, nitric oxide, and prostaglandins—that directly inhibits smooth muscle contractility and markedly delays recovery from postoperative ileus (POI).",
+      "x": [
+        null,
+        "Prokinetic agents such as metoclopramide have consistently failed in randomized controlled trials to hasten the resolution of postoperative ileus.",
+        "Water-soluble contrast radiography and computed tomography (CT) are valuable for distinguishing functional postoperative ileus (diffuse sluggish transit without an abrupt cutoff) from early postoperative mechanical obstruction (focal transition point).",
+        "Intravenous (IV) opioid patient-controlled analgesia (PCA) activates peripheral enteric mu-opioid receptors and demonstrably prolongs postoperative ileus; opioid-sparing multimodal analgesia accelerates motility recovery.",
+        "Alvimopan is a peripherally acting mu-opioid receptor antagonist that blocks enteric opioid inhibition without crossing the blood-brain barrier, and it has been proven to accelerate return of bowel motility after intestinal resection."
+      ],
+      "p": 1,
+      "s": "2025 May B1"
+    },
+    {
+      "t": 2,
+      "q": "Which of the following favors the diagnosis of paralytic ileus over mechanical intestinal obstruction?",
+      "o": [
+        "Absent bowel sounds",
+        "Colicky abdominal pain",
+        "Absolute constipation",
+        "Diarrhea"
+      ],
+      "a": 0,
+      "e": "Paralytic ileus represents functional cessation of intestinal peristalsis without an anatomical blockage, so abdominal auscultation reveals markedly diminished or absent bowel sounds (a silent abdomen) with painless or dull aching distension. In contrast, early mechanical obstruction provokes forceful peristaltic contractions against the obstructing point, producing hyperactive, high-pitched bowel sounds.",
+      "x": [
+        null,
+        "Colicky abdominal pain results from vigorous smooth muscle contractions trying to overcome a physical blockage, which is characteristic of mechanical obstruction rather than paralytic ileus.",
+        "Absolute constipation (failure to pass both flatus and stool) occurs in both complete mechanical obstruction and severe paralytic ileus, so it does not reliably distinguish between them.",
+        "Diarrhea reflects accelerated luminal transit or mucosal irritation (such as gastroenteritis or partial overflow obstruction) rather than adynamic intestinal paralysis."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "In intestinal obstruction, tachycardia, fever, leukocytosis, and abdominal tenderness indicate:",
+      "o": [
+        "Inflammatory etiology of obstruction",
+        "Long-standing simple obstruction",
+        "Distal obstruction (fecal impaction)",
+        "Strangulated obstruction needing urgent operation",
+        "Colon is a content of the obstructed hernial sac"
+      ],
+      "a": 3,
+      "e": "The systemic inflammatory signs of fever, disproportionate tachycardia, and leukocytosis combined with localized abdominal tenderness (peritonism) in intestinal obstruction signify vascular compromise (strangulation) with impending or established bowel necrosis. Because transmural ischemia rapidly progresses to gangrene, perforation, and septic shock, strangulated obstruction mandates urgent operative exploration after rapid resuscitation.",
+      "x": [
+        "Although inflammatory disorders such as Crohn's disease can narrow the bowel lumen, acute fever, tachycardia, leukocytosis, and peritonism in an obstructed patient must be treated as vascular strangulation until excluded surgically.",
+        "Long-standing simple mechanical obstruction causes colicky pain, progressive distension, and dehydration without persistent localized peritoneal tenderness, fever, or marked leukocytosis.",
+        "Fecal impaction produces chronic constipation and distal colonic distension without acute systemic toxicity or peritoneal tenderness unless stercoral ulceration and perforation supervene.",
+        null,
+        "The presence of colon within an obstructed hernial sac does not itself produce fever, leukocytosis, and abdominal tenderness unless the herniated loop becomes strangulated and ischemic."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1, 2026 Feb B1",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "The small intestine typically reabsorbs what percentage of the fluid that passes through its lumen?",
+      "o": [
+        "10",
+        "20",
+        "40",
+        "50",
+        "80"
+      ],
+      "a": 4,
+      "e": "Approximately 8 to 10 liters of fluid enter the small intestinal lumen each day—comprising roughly 2 liters of oral intake and 6 to 8 liters of salivary, gastric, biliary, pancreatic, and enteric secretions. The small intestine reabsorbs approximately 80% of this total load (predominantly in the jejunum and ileum), delivering only 1.5 to 2 liters across the ileocecal valve to the colon; failure of this reabsorption explains the rapid, severe dehydration seen in small bowel obstruction.",
+      "x": [
+        "Reabsorbing only 10% would deliver over 7 liters daily to the colon, exceeding the colon's maximum absorptive capacity (about 4 to 5 liters per day) and causing severe fatal diarrhea.",
+        "Roughly 15% to 20% represents the residual fraction of fluid passed into the colon after small intestinal absorption, not the proportion reabsorbed by the small intestine.",
+        "Reabsorbing only 40% severely underestimates the absorptive capacity of the small intestine, whose plicae circulares, villi, and microvilli provide a vast absorptive surface area.",
+        "Roughly half of the luminal fluid load is reabsorbed in the proximal jejunum alone, while the distal jejunum and ileum absorb another ~30% to bring total small bowel reabsorption to about 80%.",
+        null
+      ]
+    },
+    {
+      "t": 2,
+      "q": "A patient undergoes a contrast radiograph of the small bowel for evaluation of intestinal pseudo-obstruction. The average transit time from the duodenum to the cecum is:",
+      "o": [
+        "30 min",
+        "1 h",
+        "3 h",
+        "5 h",
+        "7 h"
+      ],
+      "a": 1,
+      "e": "On a liquid contrast radiograph (small bowel follow-through), contrast normally transits rapidly from the duodenum to the cecum in an average of about 1 hour (typically 1 to 2 hours), much faster than solid-meal digestion. Markedly prolonged duodenal-to-cecal contrast transit beyond 2 to 3 hours supports a diagnosis of disordered motility such as intestinal pseudo-obstruction or ileus.",
+      "x": [
+        "Thirty minutes represents accelerated small bowel transit (hypermotility) seen in conditions such as dumping syndrome, hyperthyroidism, or secretory diarrhea rather than average normal transit.",
+        null,
+        "Three hours approximates physiological solid-meal transit time through the small intestine, whereas liquid radiographic contrast normally reaches the cecum much earlier; a 3-hour liquid transit suggests delayed motility.",
+        "Five hours reflects markedly delayed small intestinal propulsion consistent with significant dysmotility, pseudo-obstruction, or partial mechanical obstruction.",
+        "Seven hours represents profound enteric stasis well outside the normal range for radiographic contrast transit."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Which of the following are examples of bolus obstruction?",
+      "o": [
+        "Gallstones",
+        "Phytobezoar",
+        "Trichobezoar",
+        "Stercoliths",
+        "All of the above"
+      ],
+      "a": 4,
+      "e": "Bolus (intraluminal obturator) obstruction occurs when an undigested or foreign mass impacts inside the bowel lumen—most commonly in the narrow distal ileum near the ileocecal valve. Gallstones, phytobezoars, trichobezoars, and stercoliths (enteroliths) are all classic intraluminal masses capable of occluding the small intestine, making \"All of the above\" correct.",
+      "x": [
+        "Partially correct but incomplete — a large gallstone (>2.5 cm) eroding through a cholecystoduodenal fistula can impact in the terminal ileum (gallstone ileus), which is one cause of bolus obstruction alongside the other choices.",
+        "Partially correct but incomplete — phytobezoars are compacted masses of indigestible plant fibers (especially after gastric surgery) that cause intraluminal obstruction, along with the other choices.",
+        "Partially correct but incomplete — trichobezoars are entangled masses of ingested hair that can extend into the small intestine and cause bolus obstruction, along with the other choices.",
+        "Partially correct but incomplete — stercoliths (enteroliths) are hardened fecal or mineral concretions (often formed in diverticula or strictured loops) that can dislodge to cause bolus obstruction, along with the other choices.",
+        null
+      ]
+    },
+    {
+      "t": 1,
+      "q": "All of the following cause dehydration and electrolyte loss in intestinal obstruction except:",
+      "o": [
+        "Reduced oral intake",
+        "Defective intestinal absorption",
+        "Vomiting",
+        "Diarrhea",
+        "Sequestration in the bowel lumen"
+      ],
+      "a": 3,
+      "e": "Complete mechanical intestinal obstruction prevents distal passage of luminal contents and classically produces absolute constipation rather than diarrhea, so diarrhea is not a mechanism of fluid and electrolyte depletion in obstructed bowel. Instead, severe hypovolemia and electrolyte loss stem from absent oral intake, impaired mucosal reabsorption, vomiting, and massive fluid sequestration inside the distended lumen and edematous bowel wall.",
+      "x": [
+        "True statement — severe nausea, colicky pain, and abdominal distension stop oral fluid intake, preventing replacement of ongoing insensible and gastrointestinal losses.",
+        "True statement — rising intraluminal pressure compresses mucosal venules and lymphatics, impairing the small bowel's normal fluid reabsorption while increasing net fluid secretion.",
+        "True statement — repeated vomiting (especially in proximal small bowel obstruction) directly depletes water, hydrogen ions, sodium, chloride, and potassium.",
+        null,
+        "True statement — liters of digestive secretions and transudate become trapped (third-spaced) inside the dilated proximal bowel loops and edematous wall, functionally lost from the circulating blood volume."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Which of the following is not associated with increased postoperative adhesions?",
+      "o": [
+        "Ischemic areas",
+        "Good surgical technique",
+        "Foreign material",
+        "Crohn's disease"
+      ],
+      "a": 1,
+      "e": "Good surgical technique—including gentle tissue handling, minimal serosal trauma, meticulous hemostasis, avoidance of tissue desiccation, and laparoscopic access when appropriate—preserves peritoneal mesothelial fibrinolytic activity and decreases postoperative adhesion formation rather than increasing it.",
+      "x": [
+        "True statement — ischemic tissue caused by crushing instruments, mass ligation, or excessive electrocautery suppresses local peritoneal plasminogen activator activity, preventing fibrin breakdown and promoting fibrous adhesions.",
+        null,
+        "True statement — retained foreign material (such as glove starch powder, nonabsorbable suture ends, or gauze lint) incites a chronic granulomatous peritoneal reaction that drives dense adhesion formation.",
+        "True statement — Crohn's disease causes transmural intestinal inflammation with serosal exudates and microperforations, strongly predisposing to dense interloop and postoperative adhesions."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "Which of the following is not a cause of adynamic intestinal obstruction?",
+      "o": [
+        "Paralytic ileus",
+        "Hernia",
+        "Mesenteric vascular obstruction",
+        "Ogilvie's syndrome"
+      ],
+      "a": 1,
+      "e": "A hernia produces dynamic (mechanical) intestinal obstruction because the tight fascial ring or hernial sac neck physically compresses and narrows the intestinal lumen (and may compromise its mesenteric blood supply). By contrast, adynamic (functional) obstruction arises from failure of coordinated peristalsis in the absence of a physical luminal blockage.",
+      "x": [
+        "True statement — paralytic ileus is the classic form of adynamic small bowel obstruction, caused by neurogenic, inflammatory, metabolic, or pharmacologic suppression of peristalsis.",
+        null,
+        "True statement — mesenteric vascular occlusion causes bowel-wall ischemia and infarction that paralyze smooth muscle contractility, resulting in adynamic functional obstruction of the affected bowel.",
+        "True statement — Ogilvie's syndrome (acute colonic pseudo-obstruction) is an adynamic functional dilatation of the colon driven by autonomic imbalance without any mechanical obstructing lesion."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "A 56-year-old woman had a right hemicolectomy for villous adenoma of the cecum. Five days after surgery her surgical wound becomes red and tender. She underwent pelvic radiation therapy 5 years ago for cervical cancer. The surgeon opens her wound with immediate drainage of purulent fluid. The drainage persists as a continuous brown liquid discharge over the next day. Which of the following is the most likely diagnosis?",
+      "o": [
+        "Simple wound infection",
+        "Clostridial infection",
+        "Anastomotic leakage with an enterocutaneous fistula",
+        "Cellulitis"
+      ],
+      "a": 2,
+      "e": "Wound erythema and purulent drainage on postoperative day 5—the peak period for anastomotic breakdown—followed by persistent brown feculent liquid discharge is diagnostic of an ileocolic anastomotic leak decompressing externally as an enterocutaneous fistula (ECF). Prior pelvic radiation therapy is a major predisposing factor because radiation-induced obliterative endarteritis impairs mesenteric microcirculation and compromises anastomotic healing.",
+      "x": [
+        "A simple superficial wound infection drains pus and begins healing once opened and packed; it does not produce continuous brown enteric fluid originating from the intestinal lumen.",
+        "Clostridial myonecrosis (gas gangrene) presents rapidly within 24 to 48 hours of surgery with severe pain, bronze skin changes, dishwater-like exudate, subcutaneous crepitus, and fulminant shock rather than persistent brown feculent drainage on day 5.",
+        null,
+        "Cellulitis is a spreading superficial dermal and subcutaneous infection characterized by warm erythema without a deep abscess cavity or continuous brown enteric discharge."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "A 4-year-old male presents with blood per rectum. Technetium-99 pertechnetate scintigraphy suggests a bleeding Meckel's diverticulum. Which of the following is the appropriate treatment?",
+      "o": [
+        "Ileal segmental resection with primary reanastomosis",
+        "Diverticulectomy",
+        "Medical management with proton pump inhibitor and octreotide",
+        "Angiography for embolization"
+      ],
+      "a": 0,
+      "e": "Hydrochloric acid secreted by ectopic gastric mucosa inside a Meckel's diverticulum ulcerates the adjacent unprotected ileal mucosa—typically along the mesenteric border opposite or next to the diverticular base—causing painless lower gastrointestinal bleeding in children. Segmental ileal resection with primary reanastomosis is required to excise both the entire diverticulum (with all heterotopic gastric mucosa) and the adjacent bleeding ileal ulcer, preventing recurrent hemorrhage.",
+      "x": [
+        null,
+        "Simple diverticulectomy may suffice for an incidental or narrow-based inflamed diverticulum, but in a bleeding Meckel's diverticulum it risks leaving behind the ulcerated adjacent ileal wall or residual ectopic gastric tissue at the base.",
+        "Acid suppression with a proton pump inhibitor (PPI) or splanchnic vasoconstriction with octreotide is purely supportive and fails to remove the ectopic gastric mucosa or prevent recurrent life-threatening bleeding.",
+        "Mesenteric angiography with embolization carries a high risk of small bowel ischemia and infarction in a young child and leaves the underlying congenital lesion intact."
+      ],
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "A 26-year-old patient presents with abdominal pain, weight loss, and steatorrhea. He is found to have severe terminal ileal involvement and stricturing. Which of the following vitamins is least likely to be deficient?",
+      "o": [
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin E",
+        "Vitamin C",
+        "Vitamin K"
+      ],
+      "a": 3,
+      "e": "Severe terminal ileal disease disrupts the enterohepatic reabsorption of bile salts, depleting the bile acid pool required for micelle formation and fat digestion, which causes steatorrhea and malabsorption of fat-soluble vitamins (A, D, E, and K). Vitamin C (ascorbic acid) is a water-soluble vitamin absorbed independently of bile salts in the proximal small intestine, making its deficiency least likely.",
+      "x": [
+        "Vitamin A is a fat-soluble vitamin requiring bile-salt-dependent micellar incorporation for absorption, so chronic steatorrhea predisposes to its deficiency (manifesting as night blindness and xerophthalmia).",
+        "Vitamin D is a fat-soluble vitamin that is poorly absorbed in bile salt deficiency, placing patients with terminal ileal disease at high risk for osteomalacia and osteoporosis.",
+        "Vitamin E is a fat-soluble antioxidant vitamin whose uptake depends on intact lipid micelle formation, leading to deficiency (neuropathy and hemolysis) in severe steatorrhea.",
+        null,
+        "Vitamin K is a fat-soluble vitamin essential for hepatic synthesis of clotting factors II, VII, IX, and X, and its malabsorption in steatorrhea causes coagulopathy with a prolonged prothrombin time (PT)."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "In short bowel syndrome, what is the minimum amount of small intestine required for absorption of nutrients before considering the use of enteral feedings?",
+      "o": [
+        "20 cm of small intestine",
+        "50 cm of small intestine",
+        "100 cm of small intestine",
+        "120 cm of small intestine",
+        "250 cm of small intestine"
+      ],
+      "a": 2,
+      "e": "In adults with short bowel syndrome (SBS), approximately 100 cm of remaining functional small intestine is the classic minimum length required to absorb sufficient nutrients enterally and maintain nutritional autonomy without permanent total parenteral nutrition (TPN) when the colon and ileocecal valve are absent. When an intact colon and ileocecal valve are preserved, roughly 50 to 60 cm of small bowel may occasionally suffice after mucosal adaptation.",
+      "x": [
+        "Only 20 cm of residual small intestine provides far too little mucosal surface area for macro- and micronutrient absorption, resulting in lifelong dependence on total parenteral nutrition.",
+        "Fifty centimeters of small intestine is generally inadequate for complete enteral autonomy unless the entire colon and ileocecal valve remain intact and robust adaptation occurs.",
+        null,
+        "Although 120 cm exceeds the threshold and typically allows successful enteral nutrition, it is higher than the standard 100 cm minimum cutoff.",
+        "Two hundred fifty centimeters is above the short bowel syndrome range (conventionally under 200 cm of remaining small bowel) and readily supports normal oral nutrition."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "A 22-year-old man in whom Crohn's disease has recently been diagnosed has just recovered from his first Crohn's flare-up. Currently, he has no perianal involvement. What medical therapy is not used as a first-line agent to maintain remission?",
+      "o": [
+        "6-Mercaptopurine",
+        "Metronidazole",
+        "Mesalamine",
+        "Infliximab",
+        "Prednisone"
+      ],
+      "a": 4,
+      "e": "Systemic corticosteroids such as prednisone are used solely for short-term induction of remission during acute flares of Crohn's disease and are never used to maintain remission. Long-term corticosteroid therapy fails to sustain mucosal healing or prevent relapse while causing severe cumulative toxicity including osteoporosis, adrenal suppression, hyperglycemia, opportunistic infections, and impaired surgical wound healing.",
+      "x": [
+        "True statement — 6-mercaptopurine (a thiopurine immunomodulator) is a standard steroid-sparing agent used to maintain remission in Crohn's disease once acute inflammation is controlled.",
+        "True statement — metronidazole has an established maintenance role in selected Crohn's settings such as postoperative prophylaxis against ileocolic recurrence and perianal disease, unlike systemic steroids which have no maintenance role.",
+        "True statement — mesalamine (5-aminosalicylic acid) has historically been used as a low-toxicity maintenance option in mild colonic or ileocolonic Crohn's disease, whereas systemic corticosteroids are contraindicated for maintenance.",
+        "True statement — infliximab (an anti-tumor necrosis factor-alpha [TNF-alpha] monoclonal antibody) is a primary biologic agent effective for both induction and long-term maintenance of remission and mucosal healing.",
+        null
+      ]
+    },
+    {
+      "t": 2,
+      "q": "A 73-year-old man undergoes an exploratory laparotomy and small bowel resection for small bowel obstruction. During his postoperative course, the patient develops diarrhea, abdominal tenderness, and distension. He is diagnosed with a postoperative ileus. A stool specimen is sent that is positive for C. difficile toxin. He is developing a significant leukocytosis, fever, and elevated creatinine. What is the recommended treatment?",
+      "o": [
+        "Metronidazole oral",
+        "IV vancomycin",
+        "Piperacillin-tazobactam",
+        "Vancomycin oral",
+        "IV metronidazole and vancomycin via a rectal tube"
+      ],
+      "a": 4,
+      "e": "This patient has fulminant Clostridioides (Clostridium) difficile colitis—marked by postoperative ileus, fever, significant leukocytosis, and acute kidney injury (elevated creatinine)—in which arrested peristalsis prevents orally administered drugs from reliably reaching the colon. Administering intravenous (IV) metronidazole (which achieves therapeutic colonic tissue and luminal levels via biliary and mucosal excretion) together with vancomycin instilled via a rectal tube ensures effective colonic drug delivery (supplementing enteral vancomycin if tolerated).",
+      "x": [
+        "Oral metronidazole is inferior to vancomycin for severe or fulminant colitis and cannot reliably transit to the colon in the presence of postoperative ileus.",
+        "Intravenous vancomycin is not secreted into the colonic lumen in effective concentrations and therefore has no therapeutic role in Clostridioides difficile colitis.",
+        "Piperacillin-tazobactam is a broad-spectrum beta-lactam antibiotic with no activity against Clostridioides difficile that worsens colonic dysbiosis and exacerbates colitis.",
+        "Oral vancomycin is first-line for non-fulminant or severe colitis without ileus, but alone it fails to reach the colon reliably when postoperative ileus halts antegrade transit.",
+        null
+      ],
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A 68-year-old man with atrial fibrillation develops sudden severe periumbilical pain with minimal abdominal tenderness and metabolic acidosis. Which investigation is diagnostic?",
+      "o": [
+        "Plain erect abdominal X-ray",
+        "Computed tomography (CT) angiography",
+        "Barium meal follow-through",
+        "Abdominal ultrasound",
+        "Upper gastrointestinal endoscopy"
+      ],
+      "a": 1,
+      "e": "Biphasic computed tomography (CT) angiography is the definitive diagnostic investigation for suspected acute mesenteric ischemia, rapidly demonstrating intraluminal filling defects in the superior mesenteric artery (SMA) along with ischemic bowel-wall findings such as hypoenhancement and pneumatosis intestinalis. Prompt confirmation before full-thickness infarction is essential because mortality rises sharply once peritonitis develops.",
+      "x": [
+        "Plain erect abdominal X-ray is frequently normal or shows only nonspecific ileus in early acute mesenteric ischemia; late signs such as pneumatosis intestinalis or thumbprinting appear only after advanced bowel necrosis.",
+        null,
+        "Barium meal follow-through is time-consuming, contraindicated in suspected bowel ischemia or perforation, and obscures subsequent vascular angiography.",
+        "Abdominal ultrasound has poor sensitivity in acute mesenteric ischemia because overlying gas-filled bowel loops obscure the mesenteric vessels and distal arterial branches.",
+        "Upper gastrointestinal endoscopy visualizes only the esophagus, stomach, and proximal duodenum, and cannot assess the superior mesenteric artery or ischemic jejunoileal loops."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "All of the following statements regarding acute mesenteric vascular occlusion are true except:",
+      "o": [
+        "The superior mesenteric artery is the visceral vessel most commonly affected by embolization",
+        "Inferior mesenteric artery occlusion is usually clinically silent due to rich collateral circulation",
+        "Non-occlusive mesenteric ischemia is associated with severe hypotension, heart failure, or septic shock",
+        "Mesenteric venous thrombosis is typically associated with hypercoagulable states and responds to anticoagulation",
+        "Arterial embolism causes pale anemic infarction, whereas venous occlusion alone causes hemorrhagic infarction"
+      ],
+      "a": 4,
+      "e": "Regardless of whether mesenteric vascular occlusion is arterial or venous, intestinal infarction is classically hemorrhagic (red) rather than pale. Because the bowel has extensive submucosal and mesenteric collateral arcades, low-pressure blood continues to ooze from collateral channels and damaged capillaries into the necrotic bowel wall even after arterial blockage.",
+      "x": [
+        "True statement — the superior mesenteric artery (SMA) has a large caliber and originates at an acute downward angle from the abdominal aorta, making it the visceral vessel most susceptible to arterial embolization.",
+        "True statement — inferior mesenteric artery (IMA) occlusion is usually well compensated by extensive collaterals through the marginal artery of Drummond, arc of Riolan, and internal iliac rectal branches.",
+        "True statement — non-occlusive mesenteric ischemia (NOMI) is driven by intense splanchnic vasoconstriction during low-flow states such as severe hypotension, heart failure, septic shock, burns, or cardiopulmonary bypass.",
+        "True statement — mesenteric venous thrombosis (MVT) typically occurs in hypercoagulable states, malignancy, pregnancy, or venous compression, and usually responds well to prompt systemic anticoagulation when peritonitis is absent.",
+        null
+      ]
+    },
+    {
+      "t": 0,
+      "q": "At laparotomy for acute superior mesenteric artery embolism, Fogarty embolectomy restores pulsation, but a long jejunoileal segment remains of doubtful viability. What is the best next step?",
+      "o": [
+        "Resect the entire questionable segment immediately to prevent sepsis",
+        "Resect only frankly gangrenous bowel and plan a second-look laparotomy within 24 to 48 hours",
+        "Close the abdomen permanently and rely on broad-spectrum antibiotics alone",
+        "Perform an immediate total enterectomy with end-duodenostomy"
+      ],
+      "a": 1,
+      "e": "Following revascularization (such as Fogarty balloon catheter embolectomy for an acute superior mesenteric artery [SMA] embolus), only frankly non-viable gangrenous bowel should be resected initially while preserving borderline segments for reassessment at a planned second-look laparotomy within 24 to 48 hours. This staged approach avoids unnecessary massive bowel resection and crippling short bowel syndrome (SBS) while allowing clear demarcation of any tissue that fails to recover.",
+      "x": [
+        "Immediately resecting a long segment of uncertain viability sacrifices potentially salvageable intestine and risks precipitating irreversible short bowel syndrome.",
+        null,
+        "Closing the abdomen without scheduled re-exploration risks missed progressive transmural necrosis, bowel perforation, and fatal septic peritonitis in borderline ischemic loops.",
+        "Immediate total enterectomy is unwarranted when borderline bowel may regain viability after restored arterial inflow, as it guarantees permanent intestinal failure."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "Regarding the anatomy and clinical features of Meckel's diverticulum, which of the following statements is false?",
+      "o": [
+        "It represents persistent patency of the proximal part of the vitello-intestinal duct",
+        "It is a false diverticulum lacking the muscularis propria layer of the ileal wall",
+        "It is typically located about 2 feet proximal to the ileocecal valve on the antimesenteric border",
+        "Gastric mucosa is the most common ectopic tissue found within the diverticulum",
+        "Its incarceration within a hernial sac is known as Littre's hernia"
+      ],
+      "a": 1,
+      "e": "Meckel's diverticulum is a true congenital diverticulum containing all layers of the normal ileal wall (mucosa, submucosa, muscularis propria, and serosa) and possessing an independent blood supply from a vitelline branch of the superior mesenteric artery (SMA). By contrast, false (acquired) diverticula consist only of mucosa and submucosa herniating through defects in the muscular wall.",
+      "x": [
+        "True statement — Meckel's diverticulum results from failure of obliteration of the proximal (intestinal) segment of the embryonic vitello-intestinal (omphalomesenteric) duct.",
+        null,
+        "True statement — following the classic rule of 2s, it affects roughly 2% of the population, averages 2 inches in length, and arises from the antimesenteric border approximately 2 feet proximal to the ileocecal valve.",
+        "True statement — ectopic gastric mucosa is the most common heterotopic tissue (followed by pancreatic tissue) and secretes hydrochloric acid that produces peptic ulceration and painless rectal bleeding in adjacent ileum.",
+        "True statement — a Littre's hernia is specifically defined by the presence of a Meckel's diverticulum inside any hernial sac, which can strangulate without causing luminal intestinal obstruction."
+      ]
+    }
+  ]
+}

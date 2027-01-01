@@ -1,0 +1,1429 @@
+{
+  "id": "ortho",
+  "title": "Orthopedics",
+  "col": "#a16207",
+  "topics": [
+    "Fracture Principles & Compartment Syndrome",
+    "Upper Limb Fractures & Dislocations",
+    "Lower Limb & Pelvic Fractures",
+    "Spine Fractures",
+    "Bone Infections (Osteomyelitis)",
+    "Bone Tumors & Sports/Shoulder"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "Stress fracture may occur due to:",
+      "o": [
+        "Fall from a height",
+        "Motor car accident",
+        "Rotational injury to long bones",
+        "Repetitive micro-trauma to healthy bone",
+        "Crush injury to the foot"
+      ],
+      "a": 3,
+      "e": "A stress (fatigue) fracture develops in structurally normal, healthy bone when repetitive submaximal mechanical loading induces microscopic trabecular damage faster than osteoblastic bone remodeling can repair it. Over time these microcracks coalesce into a cortical break, classically seen in the metatarsal shafts of soldiers or runners.",
+      "x": [
+        "A fall from a height delivers a single high-energy axial load that causes acute compression or burst fractures of the calcaneus, tibial plateau, or spine rather than a stress fracture.",
+        "A motor car accident applies violent acute blunt trauma that produces immediate transverse, oblique, comminuted, or open traumatic fractures.",
+        "A sudden rotational (torsional) force on a long bone produces an acute spiral fracture rather than gradual fatigue failure.",
+        null,
+        "A crush injury subjects the foot to massive acute direct compression, resulting in comminuted fractures, soft-tissue necrosis, and risk of compartment syndrome."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "What is the name of the fracture that occurs from repeated loading and pressure on small bones?",
+      "o": [
+        "Traumatic fracture",
+        "Stress fracture",
+        "Oblique fracture",
+        "Transverse fracture",
+        "Comminuted fracture"
+      ],
+      "a": 1,
+      "e": "Repeated cyclic loading and pressure on small weight-bearing bones (such as the second or third metatarsals, classically termed a march fracture) exceed the bone's physiological repair capacity and cause a stress fracture. Unlike acute fractures, it arises insidiously without a single major traumatic event.",
+      "x": [
+        "A traumatic fracture results from a single acute force that immediately exceeds the structural strength of bone.",
+        null,
+        "An oblique fracture describes an angled fracture plane typically produced by combined axial compression and bending during an acute injury.",
+        "A transverse fracture describes a break perpendicular to the long axis of the shaft caused by a direct blow or pure bending moment.",
+        "A comminuted fracture means the bone is shattered into three or more fragments by high-energy acute impact."
+      ],
+      "p": 1,
+      "s": "2024 Final, 2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "In which of the following fractures is infection common?",
+      "o": [
+        "Traumatic fracture",
+        "Stress fracture",
+        "Oblique fracture",
+        "Transverse fracture",
+        "Comminuted fracture",
+        "Open fracture"
+      ],
+      "a": 5,
+      "e": "An open (compound) fracture breaches the overlying skin and soft-tissue envelope, creating direct communication between the fracture hematoma and the external environment. Bacterial inoculation into devitalized soft tissue and stripped bone makes wound sepsis, osteomyelitis, tetanus, and gas gangrene major hazards requiring urgent irrigation, debridement, antibiotics, and external fixation.",
+      "x": [
+        "A closed traumatic fracture preserves an intact skin barrier that shields the underlying hematoma from external bacterial contamination.",
+        "A stress fracture is a closed microfracture within intact soft tissues and does not predispose to bacterial infection.",
+        "An oblique fracture describes the geometry of the fracture line; unless the skin is breached, infection is uncommon.",
+        "A transverse fracture describes a horizontal fracture configuration and remains sterile when the overlying skin is intact.",
+        "A comminuted fracture involves multiple bone fragments from high-energy trauma, yet infection remains rare if the soft-tissue envelope is unbroken.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Final, 2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Best way to diagnose compartment syndrome:",
+      "o": [
+        "Clinical diagnosis (pain out of proportion to passive stretch) with a high index of suspicion to act rapidly",
+        "US",
+        "X-ray",
+        "Duplex",
+        "By sphygmomanometer cuff"
+      ],
+      "a": 0,
+      "e": "Acute compartment syndrome occurs when rising intracompartmental pressure compromises capillary microcirculation inside an unyielding fascial envelope, causing irreversible muscle and nerve necrosis within hours. Because waiting for late signs (pulselessness, paralysis) or imaging delays emergency fasciotomy, diagnosis is primarily clinical, anchored by severe pain out of proportion to the injury that worsens sharply on passive stretching of the compartment muscles.",
+      "x": [
+        null,
+        "Ultrasound (US) evaluates fluid collections or soft-tissue masses but cannot measure fascial compartment pressure or exclude tissue ischemia.",
+        "Plain X-ray identifies the associated bone fracture, not the elevated intracompartmental soft-tissue pressure.",
+        "Duplex Doppler evaluates major axial arterial flow; distal pulses and macrovascular flow typically remain normal until late, irreversible stages of compartment syndrome.",
+        "A sphygmomanometer cuff measures systemic blood pressure externally; direct intracompartmental pressure is measured only by an invasive needle/slit catheter manometer when clinical findings are equivocal (e.g., unconscious patients)."
+      ],
+      "p": 1,
+      "s": "2025 Feb B2",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 0,
+      "q": "A patient had a tibial injury; he complains of swelling in his leg, pain out of proportion on flexion of the ankle, and an absent distal pulse. The most likely diagnosis is:",
+      "o": [
+        "Infection",
+        "Compartment syndrome",
+        "Anterior tibial nerve injury",
+        "Extension of injury to ankle joint",
+        "Tibialis anterior muscle tear"
+      ],
+      "a": 1,
+      "e": "Tibial fracture is the most common cause of acute compartment syndrome because bleeding and edema accumulate inside the rigid osteofascial compartments of the leg, elevating pressure above capillary perfusion pressure. The classic clinical hallmark is tense leg swelling with pain out of proportion on passive ankle stretching, while an absent distal pulse signals advanced, limb-threatening ischemia requiring immediate surgical fasciotomy.",
+      "x": [
+        "Post-traumatic infection evolves over days with local warmth, erythema, fever, and purulent discharge rather than acute tense swelling with passive-stretch pain and pulselessness.",
+        null,
+        "Isolated deep peroneal (anterior tibial) nerve injury causes foot drop and numbness in the first web space without severe passive-stretch pain or obliteration of distal arterial pulses.",
+        "Intra-articular extension into the ankle joint causes localized joint effusion and malleolar tenderness, not compartment-wide ischemic pain and pulselessness.",
+        "An isolated tibialis anterior muscle tear weakens active ankle dorsiflexion and causes localized anterior pain without diffuse leg tension or distal vascular loss."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "All of the following are signs of a tight cast (compartment syndrome) in the limb except:",
+      "o": [
+        "Swelling in the fingers",
+        "Paresthesia in the fingers",
+        "Bluish discoloration of the fingers",
+        "Hotness in the fingers",
+        "Delayed capillary return in the nail bed"
+      ],
+      "a": 3,
+      "e": "Hotness in the fingers is not a feature of a tight cast or compartment syndrome; instead, circumferential external compression restricts capillary perfusion and causes progressive coldness of the distal digits. Local warmth points toward hyperemia, inflammation, or infection rather than limb ischemia.",
+      "x": [
+        "True statement — external constriction from an unyielding cast obstructs venous and lymphatic return, producing progressive edema and swelling of the exposed fingers.",
+        "True statement — hypoxia of peripheral sensory nerves inside a compressed compartment causes early tingling, numbness, and paresthesia in the fingers.",
+        "True statement — impaired venous drainage and sluggish deoxygenated capillary flow manifest distally as cyanosis (bluish discoloration) of the digits.",
+        null,
+        "True statement — reduced arteriolar and capillary inflow under high compartment pressure prolongs capillary refill time in the nail beds."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Acute compartmental syndrome of the leg is treated by:",
+      "o": [
+        "Antibiotics and debridement",
+        "Fasciotomy",
+        "A cast",
+        "Conservative treatment",
+        "Drainage by repeated aspiration"
+      ],
+      "a": 1,
+      "e": "Emergency surgical fasciotomy of all four compartments of the leg is the definitive treatment for acute compartment syndrome. Widely incising the rigid deep fascia immediately lowers intracompartmental pressure below capillary perfusion thresholds, restoring microcirculation before irreversible muscle necrosis and nerve infarction set in.",
+      "x": [
+        "Antibiotics and surgical debridement treat contaminated open fractures or established soft-tissue infection, not elevated intracompartmental pressure.",
+        null,
+        "Applying a cast adds external circumferential constriction that worsens compartment pressure; any existing cast or tight dressing must instead be split completely down to skin.",
+        "Conservative management delays decompression beyond the narrow ischemic window, leading to muscle infarction, rhabdomyolysis, contracture, or amputation.",
+        "Repeated needle aspiration cannot decompress diffuse intramuscular edema or clotted blood across four closed fascial compartments."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1, 2026 Jul A1",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 0,
+      "q": "All of the following are signs of a tight cast in the limb except:",
+      "o": [
+        "Swelling in the fingers",
+        "Paresthesia in the fingers",
+        "Bluish discoloration of the fingers",
+        "Hotness in the fingers",
+        "Delayed capillary return in the nail bed"
+      ],
+      "a": 3,
+      "e": "A tight plaster cast compromises distal circulation and produces cold, ischemic digits rather than hot fingers. Recognizing the true ischemic warning signs mandates immediately splitting the cast and underlying padding down to the skin to prevent muscle necrosis and Volkmann's ischemic contracture.",
+      "x": [
+        "True statement — circumferential compression impedes venous and lymphatic outflow, causing noticeable swelling of the digits distal to the cast.",
+        "True statement — ischemic irritation of sensory nerve fibers beneath the tight cast presents with tingling or numbness (paresthesia) in the fingers.",
+        "True statement — venous engorgement and stagnant deoxygenated blood produce cyanotic bluish discoloration of the distal fingers.",
+        null,
+        "True statement — compromised peripheral microcirculation slows nail-bed blanching recovery, resulting in delayed capillary return."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Acute compartment syndrome of the leg is treated by:",
+      "o": [
+        "Antibiotics and debridement",
+        "Fasciotomy",
+        "Casting of the leg",
+        "Close observation of the vascularity of the leg every hour",
+        "Hematoma drainage by repeated aspiration"
+      ],
+      "a": 1,
+      "e": "Urgent four-compartment fasciotomy is required to relieve acute compartment syndrome of the leg because opening the inelastic fascial envelopes is the only effective way to restore capillary blood flow to ischemic muscles and nerves. Delays exceeding 6 hours markedly increase the risk of irreversible myonecrosis and limb loss.",
+      "x": [
+        "Antibiotics and wound debridement control bacterial contamination in open fractures or necrotizing infections rather than lowering intracompartmental pressure.",
+        null,
+        "Encasing an acutely swollen leg in a plaster cast traps expanding edema inside an unyielding shell and precipitates severe vascular compromise.",
+        "Hourly pulse observation is unsafe once acute compartment syndrome is diagnosed because major arterial pulses often persist until irreversible muscle infarction has already occurred.",
+        "Aspirating a hematoma with a needle fails to relieve diffuse tissue edema or decompress the four separate osteofascial compartments of the leg."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1, 2026 Feb B1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A patient had a fracture of both bones of the lower limb; he complains of pain out of proportion on plantar flexion of the ankle and an absent distal pulse. The most likely diagnosis is:",
+      "o": [
+        "Anterior compartment syndrome",
+        "Anterior tibial nerve injury",
+        "Extension of injury to ankle joint",
+        "Tibialis anterior muscle tear",
+        "Tibialis posterior muscle tear"
+      ],
+      "a": 0,
+      "e": "The anterior compartment of the leg houses the ankle and toe dorsiflexors (tibialis anterior, extensor hallucis longus, and extensor digitorum longus), the anterior tibial artery, and the deep peroneal nerve. After a tibial and fibular fracture, rising pressure in this tight compartment causes excruciating pain when passive plantar flexion stretches the ischemic dorsiflexors, and severe progression compromises the distal dorsalis pedis pulse.",
+      "x": [
+        null,
+        "Isolated deep peroneal (anterior tibial) nerve injury produces painless loss of active dorsiflexion (foot drop) and sensory deficit in the first web space, without passive-stretch pain or absent distal pulse.",
+        "Fracture extension into the ankle joint produces localized articular tenderness and hemarthrosis rather than compartment-wide ischemic pain on plantar flexion and pulse loss.",
+        "A localized tibialis anterior muscle tear weakens active dorsiflexion without producing diffuse compartment tension or obliterating distal arterial flow.",
+        "A tibialis posterior muscle tear involves the deep posterior compartment (plantar flexor and invertor), so passive dorsiflexion—not plantar flexion—would stretch it, and distal pulses remain intact."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "The most serious late complication of supracondylar fracture of the humerus in a child is:",
+      "o": [
+        "Cubitus varus",
+        "Elbow stiffness",
+        "Myositis ossificans",
+        "Volkmann's ischemic contracture",
+        "Nonunion"
+      ],
+      "a": 3,
+      "e": "Volkmann's ischemic contracture is the most devastating late sequel of a pediatric supracondylar humeral fracture. Unrecognized brachial artery injury or forearm compartment syndrome causes infarction of the deep forearm flexors within 6–12 hours, followed over months by progressive fibrosis, shortening, and a crippling fixed claw-hand deformity.",
+      "x": [
+        "Cubitus varus (gunstock deformity) is the most common late malunion deformity after supracondylar fracture, but it is chiefly cosmetic with well-preserved elbow function.",
+        "Elbow stiffness arises from prolonged immobilization or joint adhesions and generally recovers well in children with active physiotherapy.",
+        "Myositis ossificans (heterotopic ossification within a brachialis hematoma after rough manipulation or massage) limits elbow flexion-extension but does not destroy hand function.",
+        null,
+        "Nonunion is exceptionally rare in children's supracondylar fractures due to the abundant metaphyseal blood supply and vigorous pediatric periosteal healing."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1, 2025 Jul A2, 2025 Nov Final, 2026 Feb B1",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 0,
+      "q": "Aim of management of fractures of bones:",
+      "o": [
+        "Increase immunity",
+        "Prevent infection only",
+        "Resolve fever",
+        "Restore anatomical position"
+      ],
+      "a": 3,
+      "e": "The core objective of definitive fracture management is accurate reduction to restore anatomical alignment—specifically bone length, rotation, and angulation—followed by stable fixation and rehabilitation so the limb heals without malunion or functional impairment.",
+      "x": [
+        "Fracture healing depends on local hematoma organization, callus formation, and mechanical stability rather than enhancing systemic immunity.",
+        "Preventing infection is vital in open fractures via debridement and antibiotics, but infection control alone does not realign or stabilize the skeleton.",
+        "Mild low-grade fever can accompany fracture hematoma resorption and resolves spontaneously; treating fever is not the goal of fracture management.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Oct A1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Aim of management of fractures of bones:",
+      "o": [
+        "Increase immunity",
+        "Prevent infection only",
+        "Resolve fever",
+        "Restore function and anatomy"
+      ],
+      "a": 3,
+      "e": "Definitive fracture care follows the sequence of reduction, fixation (immobilization), and early-to-late rehabilitation to simultaneously restore normal bone anatomy (length, rotation, and angulation) and return the patient to full pain-free limb function.",
+      "x": [
+        "Bone repair is a local osteogenic and remodeling process and is not aimed at augmenting systemic immune function.",
+        "Infection prophylaxis is an adjunct required mainly for open fractures or surgical fixation, not the sole purpose of managing a bone fracture.",
+        "Fever reduction addresses a nonspecific systemic sign rather than restoring skeletal alignment or limb mechanics.",
+        null
+      ],
+      "p": 1,
+      "s": "2026 Jul A1",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "In shoulder dislocation, which of the following is the commonest?",
+      "o": [
+        "Anterior subclavicular dislocation",
+        "Anterior subcoracoid dislocation",
+        "Posterior dislocation",
+        "Inferior dislocation",
+        "Central dislocation"
+      ],
+      "a": 1,
+      "e": "Anterior shoulder dislocation accounts for 97–98% of all glenohumeral dislocations because the anterior-inferior capsule is wide, lax, and poorly reinforced by muscles, and the subcoracoid position is by far its commonest anatomical subtype. Falling onto an outstretched, abducted, externally rotated arm levers the humeral head anteriorly to rest directly beneath the coracoid process.",
+      "x": [
+        "Anterior subclavicular dislocation is a much rarer anterior variant in which extreme force drives the humeral head further medially underneath the clavicle.",
+        null,
+        "Posterior shoulder dislocation represents only 2–4% of cases and classically follows violent internal rotation during epileptic seizures, electric shock, or direct anterior impact.",
+        "Inferior shoulder dislocation (luxatio erecta) is rare and results from severe hyperabduction forcing the humeral head below the glenoid with the arm locked overhead.",
+        "Central dislocation occurs in the hip joint when a lateral blow drives the femoral head medially through a fractured acetabular floor, not in the shoulder."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "The commonest nerve injury associated with anterior shoulder dislocation is the:",
+      "o": [
+        "Lateral pectoral nerve",
+        "Musculocutaneous nerve",
+        "Radial nerve",
+        "Ulnar nerve",
+        "Axillary nerve"
+      ],
+      "a": 4,
+      "e": "The axillary nerve branches from the posterior cord of the brachial plexus and wraps closely around the surgical neck of the humerus just inferior to the glenohumeral capsule. Anterior-inferior displacement of the humeral head stretches or compresses this nerve, resulting in deltoid paralysis (loss of shoulder abduction) and numbness over the lateral regimental badge area.",
+      "x": [
+        "The lateral pectoral nerve arises from the lateral cord to innervate the pectoralis major anteriorly and lies away from the inferior glenohumeral pouch.",
+        "The musculocutaneous nerve pierces the coracobrachialis muscle medially and is much less frequently stretched than the axillary nerve during anterior dislocation.",
+        "The radial nerve is classically injured in mid-shaft fractures of the humerus as it courses tightly along the posterior spiral groove.",
+        "The ulnar nerve is most commonly injured around the medial epicondyle of the elbow (medial condyle fracture or cubitus valgus), not at the shoulder.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Mar B2, 2025 May B1",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 1,
+      "q": "The commonest type of shoulder dislocation is:",
+      "o": [
+        "Anterior dislocation",
+        "Posterior dislocation",
+        "Lateral dislocation",
+        "Central dislocation",
+        "Inferior dislocation"
+      ],
+      "a": 0,
+      "e": "Anterior dislocation constitutes 97–98% of all shoulder dislocations because the shallow glenoid cavity, large humeral head, and weak anterior-inferior capsular support allow indirect trauma (fall on an outstretched, externally rotated arm) to displace the head anteriorly, usually into the subcoracoid position.",
+      "x": [
+        null,
+        "Posterior dislocation accounts for only 2–4% of shoulder dislocations, typically caused by forced adduction and internal rotation during seizures or electrical shock.",
+        "Lateral dislocation is not a recognized clinical type of glenohumeral dislocation because the glenoid faces laterally and the acromion and rotator cuff constrain displacement.",
+        "Central dislocation describes medial protrusion of the femoral head through a fractured acetabular floor in the hip, not a shoulder dislocation.",
+        "Inferior dislocation (luxatio erecta) accounts for less than 1% of shoulder dislocations and occurs from forceful hyperabduction."
+      ],
+      "p": 1,
+      "s": "2024 May B1",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "The most common late complication of anterior shoulder dislocation is:",
+      "o": [
+        "Recurrent dislocation",
+        "Vascular injury",
+        "Axillary nerve injury",
+        "Associated fractures",
+        "Rotator cuff tears"
+      ],
+      "a": 0,
+      "e": "Recurrent dislocation is the commonest late complication of anterior shoulder dislocation, especially in young patients. It occurs because the initial dislocation detaches the anterior glenoid labrum and capsule from the anterior glenoid rim (Bankart lesion), creating chronic anterior instability that often requires surgical Bankart repair.",
+      "x": [
+        null,
+        "Axillary artery injury is a rare early complication occurring acutely at the moment of dislocation or rough reduction, especially in elderly patients with atherosclerotic vessels.",
+        "Axillary nerve injury is the most frequent early neurological complication resulting from acute traction during the dislocation event, not a late sequel.",
+        "Associated bony injuries—such as greater tuberosity avulsion or humeral neck fractures—occur acutely at the time of trauma rather than as late complications.",
+        "Rotator cuff tears (notably supraspinatus tendon avulsion) are acute early soft-tissue complications seen chiefly in older patients at the time of dislocation."
+      ],
+      "p": 1,
+      "s": "2025 Feb B2"
+    },
+    {
+      "t": 1,
+      "q": "In shoulder dislocation, which of the following is the commonest?",
+      "o": [
+        "Anterior dislocation",
+        "Posterior dislocation",
+        "Inferior dislocation",
+        "Central dislocation",
+        "Superior dislocation"
+      ],
+      "a": 0,
+      "e": "Anterior glenohumeral dislocation is overwhelmingly the commonest type (97–98%), reflecting the anatomical vulnerability of the lax anterior-inferior capsule compared with the bony acromial arch superiorly and strong rotator cuff musculature posteriorly. Patients characteristically hold the arm slightly abducted and externally rotated with flattening of the shoulder contour.",
+      "x": [
+        null,
+        "Posterior dislocation is uncommon (2–4%) and easily missed on routine anteroposterior radiographs; it classically follows seizures or a direct blow to the anterior shoulder.",
+        "Inferior dislocation (luxatio erecta) is a rare hyperabduction injury in which the humeral head is forced beneath the inferior glenoid rim.",
+        "Central dislocation refers to intrusion of the femoral head through the acetabular floor of the hip rather than a glenohumeral injury.",
+        "Superior dislocation is exceptionally rare because the coracoacromial arch and acromion form a rigid roof that blocks upward migration unless fractured."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "The surgical neck of the humerus is related to:",
+      "o": [
+        "Radial",
+        "Axillary",
+        "Ulnar",
+        "Median nerve",
+        "Posterior interosseous nerve"
+      ],
+      "a": 1,
+      "e": "The axillary nerve (accompanied by the posterior circumflex humeral vessels) exits the quadrangular space and winds directly around the posterior and lateral aspects of the surgical neck of the humerus. This intimate bony relationship explains why fractures of the surgical neck endanger the axillary nerve, causing deltoid weakness and lateral shoulder numbness over the badge area.",
+      "x": [
+        "The radial nerve lies directly against the posterior surface of the mid-shaft of the humerus inside the spiral groove, distal to the surgical neck.",
+        null,
+        "The ulnar nerve is closely related to the posterior aspect of the medial epicondyle at the distal humerus, not the proximal surgical neck.",
+        "The median nerve descends anteriorly with the brachial artery toward the cubital fossa and is chiefly threatened by distal supracondylar humeral fractures.",
+        "The posterior interosseous nerve is the deep motor branch of the radial nerve that winds around the neck of the radius in the proximal forearm."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "The commonest nerve injury associated with surgical neck of the humerus is the:",
+      "o": [
+        "Lateral pectoral nerve",
+        "Musculocutaneous nerve",
+        "Radial nerve",
+        "Ulnar nerve",
+        "Axillary nerve"
+      ],
+      "a": 4,
+      "e": "Fractures of the surgical neck of the humerus most commonly injure the axillary nerve because it courses directly around the posterolateral neck of the bone after emerging from the quadrangular space. Clinically, injury manifests as deltoid paralysis (impaired abduction beyond 15 degrees) and sensory loss over the regimental badge area.",
+      "x": [
+        "The lateral pectoral nerve passes anteriorly through the clavipectoral fascia to the pectoralis major and is spared in surgical neck fractures.",
+        "The musculocutaneous nerve courses medially into the coracobrachialis muscle away from the lateral and posterior surgical neck.",
+        "The radial nerve is injured predominantly in humeral mid-shaft fractures along the spiral groove, producing wrist drop rather than deltoid palsy.",
+        "The ulnar nerve is vulnerable at the medial epicondyle of the elbow in medial condylar fractures, far distal to the surgical neck.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Oct A1",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 1,
+      "q": "In supracondylar fracture of the humerus, which of the following vessels is most commonly injured?",
+      "o": [
+        "Ulnar artery",
+        "Brachial artery",
+        "Radial artery",
+        "Subclavian artery"
+      ],
+      "a": 1,
+      "e": "In extension-type supracondylar fractures of the humerus (>90% of cases), posterior displacement of the distal fragment leaves the sharp anterior edge of the proximal humeral shaft jutting directly into the cubital fossa, where it can cause spasm, contusion, thrombosis, or laceration of the brachial artery. Prompt fracture reduction and vascular reassessment are critical to prevent acute limb ischemia and Volkmann's ischemic contracture.",
+      "x": [
+        "The ulnar artery originates distal to the elbow joint after the brachial artery bifurcates at the level of the radial neck, below the supracondylar fracture site.",
+        null,
+        "The radial artery begins distal to the cubital fossa at the radial neck and is typically endangered in distal radius (Colles') or forearm fractures rather than supracondylar injuries.",
+        "The subclavian artery runs beneath the clavicle over the first rib and is injured in clavicular fractures rather than distal humeral fractures."
+      ],
+      "p": 1,
+      "s": "2025 May B1",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 1,
+      "q": "Which type of trauma causes Colles' fracture?",
+      "o": [
+        "Fall on flexed wrist and extended elbow",
+        "Fall on outstretched hand with extended wrist",
+        "Fall on extended wrist and flexed elbow",
+        "Fall on flexed wrist and flexed elbow"
+      ],
+      "a": 1,
+      "e": "Colles' fracture—an extra-articular fracture about 1 inch proximal to the distal radial articular surface, classically in postmenopausal osteoporotic women—results from a fall onto an outstretched hand with the wrist extended (dorsiflexed). The axial load transmitted through the extended palm shifts and tilts the distal fragment dorsally and radially, creating the classic dinner-fork deformity.",
+      "x": [
+        "A fall onto a palmar-flexed wrist displaces the distal radial fragment volarly, producing a Smith's (reverse Colles') fracture with a garden-spade deformity.",
+        null,
+        "Falling with a flexed elbow directs impact onto the olecranon tip, causing an olecranon fracture or flexion-type supracondylar humeral fracture rather than a classic Colles' injury.",
+        "A fall on a flexed wrist with a flexed elbow produces volar radial displacement (Smith's fracture) or direct elbow-tip trauma rather than dorsal radial angulation."
+      ],
+      "p": 1,
+      "s": "2026 May B2"
+    },
+    {
+      "t": 1,
+      "q": "Cubitus varus is a deformity of the:",
+      "o": [
+        "Knee",
+        "Wrist",
+        "Elbow",
+        "Shoulder",
+        "Ankle"
+      ],
+      "a": 2,
+      "e": "Cubitus varus ('gunstock deformity') is a medial angular deformity of the elbow in which the normal physiological carrying angle is reversed so the forearm deviates toward the midline. It is the classic late malunion complication of a pediatric supracondylar fracture of the humerus.",
+      "x": [
+        "Varus and valgus deformities of the knee are designated genu varum (bowlegs) and genu valgum (knock-knees), not cubitus varus.",
+        "Characteristic wrist fracture deformities include dinner-fork (Colles'), garden-spade (Smith's), and Madelung deformity rather than cubitus varus.",
+        null,
+        "Shoulder dislocation produces flattening of the lateral deltoid contour rather than a cubitus varus deformity.",
+        "Angular deformities of the ankle and foot include talipes equinovarus (clubfoot) and hindfoot varus/valgus, not cubitus varus."
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 2,
+      "q": "All the following measures are done in pelvic fracture to control hemorrhage except:",
+      "o": [
+        "Sheeting",
+        "Angiography",
+        "Laparotomy",
+        "Pelvic binders",
+        "Urinary bladder catheter"
+      ],
+      "a": 4,
+      "e": "A urinary bladder catheter does not control pelvic hemorrhage; it serves only to monitor urine output or drain the bladder and is in fact contraindicated before retrograde urethrography whenever urethral rupture (blood at the meatus or a high-riding prostate) is suspected. Pelvic hemorrhage control relies on reducing intrapelvic volume to tamponade venous bleeding plus angiographic embolization or surgical packing for arterial and refractory hemorrhage.",
+      "x": [
+        "True statement — circumferential pelvic sheeting tied tightly around the greater trochanters closes an open-book pelvic ring, reducing pelvic volume to tamponade retroperitoneal venous bleeding.",
+        "True statement — pelvic angiography with selective transcatheter embolization locates and occludes actively bleeding branches of the internal iliac artery.",
+        "True statement — laparotomy with pelvic packing provides direct mechanical hemostasis in refractory exsanguinating pelvic bleeding and treats concurrent intraperitoneal injuries.",
+        "True statement — commercial pelvic binders rapidly stabilize unstable pelvic ring fractures and shrink intrapelvic volume to promote hemostatic tamponade.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Nov A1",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "All the following measures are done in pelvic fracture to control hemorrhage except:",
+      "o": [
+        "Sheeting",
+        "Angiography",
+        "Laparotomy (open surgery)",
+        "Pelvic binders",
+        "Urinary bladder catheter"
+      ],
+      "a": 4,
+      "e": "Inserting a urinary bladder catheter provides no hemostatic effect in pelvic ring fractures; moreover, blind urethral catheterization risks converting a partial posterior urethral tear into a complete disruption if signs of urethral injury are present. Hemorrhage control instead targets mechanical pelvic volume reduction, arterial embolization, and surgical pelvic packing.",
+      "x": [
+        "True statement — wrapping a folded sheet firmly across the greater trochanters reduces pelvic volume and stabilizes fracture surfaces to slow venous oozing.",
+        "True statement — diagnostic and therapeutic angiography enables selective embolization of lacerated internal iliac arterial branches causing persistent hemodynamic instability.",
+        "True statement — laparotomy (open surgery) with pelvic packing achieves urgent tamponade in hemodynamically unstable patients with severe pelvic or concomitant intra-abdominal hemorrhage.",
+        "True statement — pelvic binders apply rapid, standardized circumferential compression across the trochanters to close pelvic diastasis and curb retroperitoneal blood loss.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "The ideal treatment of intracapsular fracture of the neck of femur in patients > 65 years old is:",
+      "o": [
+        "Closed traction",
+        "Hemiarthroplasty",
+        "Internal fixation with cannulated nail (pinning)",
+        "Internal fixation with nail and screw",
+        "Internal fixation with interlocking nails"
+      ],
+      "a": 1,
+      "e": "Displaced intracapsular fractures of the femoral neck disrupt the ascending retinacular vessels supplying the femoral head, resulting in high rates of avascular necrosis and nonunion. In patients older than 65 years, prosthetic replacement by hemiarthroplasty (or total hip replacement) removes the ischemic head, eliminates nonunion risk, and allows immediate weight-bearing to prevent fatal recumbency complications such as deep vein thrombosis (DVT) and pulmonary embolism (PE).",
+      "x": [
+        "Closed traction requires prolonged bed rest, fails to achieve reliable intracapsular union, and exposes elderly patients to life-threatening deep vein thrombosis, pulmonary embolism, pneumonia, and bedsores.",
+        null,
+        "Internal fixation with cannulated lag screws (pinning) is reserved for younger patients (<65 years) or undisplaced impacted fractures where preserving the native femoral head is prioritized.",
+        "Internal fixation with a sliding nail and screw, such as a dynamic hip screw (DHS), is indicated for extracapsular (intertrochanteric) fractures where the femoral head retains its blood supply.",
+        "Intramedullary interlocking nails are designed to stabilize diaphyseal femoral shaft or subtrochanteric fractures, not intracapsular femoral neck fractures."
+      ],
+      "p": 1,
+      "s": "2025 May B1",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "Clinical picture of patients with displaced femoral neck fracture includes:",
+      "o": [
+        "Internal rotation of the affected lower extremity",
+        "External rotation of the affected lower extremity",
+        "Ability to bear weight",
+        "Lengthening of the affected lower extremity",
+        "All of the above"
+      ],
+      "a": 1,
+      "e": "In a displaced femoral neck fracture, loss of bony continuity between the femoral head and shaft allows gravity and the unopposed pull of the iliopsoas and external rotators to roll the affected lower limb into external rotation. This is accompanied by supratrochanteric shortening, a raised greater trochanter, painful hip motion, and inability to lift the heel or bear weight.",
+      "x": [
+        "Internal rotation accompanied by hip flexion and adduction is the classic posture of posterior hip dislocation, not a displaced femoral neck fracture.",
+        null,
+        "Displaced femoral neck fractures disrupt weight transmission across the hip and cause severe pain, rendering the patient unable to stand or bear weight.",
+        "Proximal pull of the hip flexors and abductors on the distal shaft causes true limb shortening rather than lengthening (apparent lengthening occurs in anterior hip dislocation).",
+        "Only external rotation matches a displaced femoral neck fracture; internal rotation, weight-bearing ability, and limb lengthening contradict its clinical presentation."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "The treatment of displaced transverse fractures of the patella is:",
+      "o": [
+        "Partial patellectomy",
+        "Wire fixation (tension band)",
+        "Fixation by plate and screws",
+        "Total patellectomy",
+        "Plaster cylinder"
+      ],
+      "a": 1,
+      "e": "A displaced transverse fracture of the patella interrupts the knee extensor mechanism as the quadriceps pulls the superior fragment proximally. Tension band wire fixation over longitudinal Kirschner wires anatomically restores the articular surface and converts distracting anterior tensile forces during knee flexion into dynamic compression across the fracture line, allowing early mobilization.",
+      "x": [
+        "Partial patellectomy is reserved for severely comminuted polar fractures in which one large articular fragment can be preserved and reattached to the tendon.",
+        null,
+        "Standard plate-and-screw fixation is bulky beneath thin prepatellar skin and biomechanically inferior to tension band wiring for a simple two-part transverse patellar break.",
+        "Total patellectomy is a salvage operation limited to irreconstructible comminuted fractures because removing the patella permanently diminishes quadriceps lever-arm strength.",
+        "An above-knee plaster cylinder cast is appropriate only for undisplaced (subperiosteal) fractures where the extensor retinaculum and active knee extension remain intact."
+      ],
+      "p": 1,
+      "s": "2024 May B1"
+    },
+    {
+      "t": 2,
+      "q": "The treatment of displaced transverse fractures of the patella is:",
+      "o": [
+        "Partial patellectomy",
+        "Open reduction and internal fixation with tension band",
+        "Fixation by plate and screws",
+        "Total patellectomy",
+        "Plaster cylinder"
+      ],
+      "a": 1,
+      "e": "Displaced transverse patellar fractures abolish active knee extension and create articular incongruity, so open reduction and internal fixation with a tension band is the treatment of choice. Placing a figure-of-eight tension band anteriorly harnesses quadriceps tension during knee bending to compress the reduced fragments tightly together and promote stable union.",
+      "x": [
+        "Partial patellectomy is indicated when one pole of the patella is severely comminuted beyond repair while the remaining large fragment is salvageable.",
+        null,
+        "Plates and screws are avoided in routine transverse patellar fractures due to subcutaneous implant prominence and superior compression achieved by tension-band constructs.",
+        "Total patellectomy with extensor mechanism reconstruction is reserved for severely comminuted fractures that cannot be anatomically fixed.",
+        "Non-operative immobilization in a plaster cylinder for 6 weeks is reserved for undisplaced subperiosteal fractures with intact active straight-leg raising."
+      ],
+      "p": 1,
+      "s": "2024 May B1"
+    },
+    {
+      "t": 2,
+      "q": "The most common site for open fractures is:",
+      "o": [
+        "Femur",
+        "Clavicle",
+        "Tibia",
+        "Supracondylar humerus",
+        "All of the above"
+      ],
+      "a": 2,
+      "e": "The tibia is the most common long bone to sustain an open (compound) fracture because its entire anteromedial shaft lies immediately subcutaneous with virtually no protective muscle cushion. Consequently, even moderate direct trauma or sharp displaced fracture fragments readily pierce the overlying skin, exposing the bone to external contamination and high rates of infection and compartment syndrome.",
+      "x": [
+        "The femoral shaft is surrounded by thick, bulky thigh musculature (quadriceps, hamstrings, and adductors) that cushions the bone and keeps most femoral fractures closed unless trauma is extreme.",
+        "Although the clavicle is subcutaneous and is the most frequently fractured bone overall, clavicular fractures are predominantly closed injuries caused by indirect falls onto an outstretched hand.",
+        null,
+        "Supracondylar fractures of the humerus are typically closed pediatric injuries caused by falls onto an outstretched hand, threatening the brachial artery rather than frequently breaching skin.",
+        "Open fractures occur disproportionately in the subcutaneous tibial shaft rather than equally across heavily muscled or indirect-trauma sites."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2, 2024 Aug A2, 2025 Feb B2, 2026 A2",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "A displaced bimalleolar Pott's fracture is best treated by:",
+      "o": [
+        "Cast",
+        "Closed reduction and a cast",
+        "Open reduction and internal fixation",
+        "Closed reduction and K-wires fixation",
+        "None of the above"
+      ],
+      "a": 2,
+      "e": "A displaced bimalleolar Pott's fracture disrupts both the medial and lateral osseoligamentous stabilizers of the ankle mortise, creating an inherently unstable intra-articular injury. Anatomical open reduction and internal fixation (ORIF) with plates and screws restores exact tibiotalar congruity and prevents residual talar shift, chronic instability, and post-traumatic osteoarthritis.",
+      "x": [
+        "Simple cast immobilization without reduction is reserved only for minimally displaced, stable unimalleolar ankle fractures.",
+        "Closed reduction and casting cannot reliably hold anatomical alignment in an unstable displaced bimalleolar fracture, leading to redisplacement once swelling subsides and early ankle arthritis.",
+        null,
+        "Closed reduction with percutaneous Kirschner wire (K-wire) fixation fails to achieve rigid interfragmentary compression and exact articular alignment across both malleoli.",
+        "Open reduction and internal fixation is the established definitive surgical treatment for displaced bimalleolar ankle fractures."
+      ],
+      "p": 1,
+      "s": "2024 May B1"
+    },
+    {
+      "t": 2,
+      "q": "A 46-year-old woman is brought to the emergency department because of pain and swelling in her right ankle after falling from her house. The right ankle is swollen and tender; range of motion is limited by pain. Pulses and sensation are intact over the right foot. An X-ray of the right ankle shows Pott's fracture of both malleoli. Which of the following is the most appropriate management for this patient?",
+      "o": [
+        "Closed reduction and casting",
+        "Rest, ice, and elevation",
+        "Splint placement",
+        "Closed reduction and percutaneous pinning",
+        "Open reduction and internal fixation"
+      ],
+      "a": 4,
+      "e": "Fracture of both the medial and lateral malleoli (bimalleolar Pott's fracture) destabilizes the entire ankle mortise and involves a weight-bearing articular surface. Open reduction and internal fixation (ORIF) using screws and plates is required to achieve anatomical joint reconstruction, stable fixation, and early functional rehabilitation while minimizing secondary osteoarthritis.",
+      "x": [
+        "Closed reduction and below-knee casting is suitable for stable, minimally displaced unimalleolar fractures, whereas unstable bimalleolar fractures carry a high rate of malunion and loss of reduction in a cast.",
+        "Rest, ice, and elevation are first-line conservative measures for uncomplicated ankle ligament sprains or temporary swelling control, not definitive treatment of an unstable bimalleolar fracture.",
+        "Temporary splint placement stabilizes the ankle acutely in the emergency department while soft-tissue edema resolves, but it is not the definitive management for a bimalleolar fracture.",
+        "Closed reduction with percutaneous pinning does not provide anatomical intra-articular realignment or rigid stability across both fractured malleoli.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 May B1"
+    },
+    {
+      "t": 3,
+      "q": "Which type of spine fracture has the highest risk of spinal cord injury?",
+      "o": [
+        "Flexion-distraction injury",
+        "Multilevel stable compression fracture",
+        "Burst fracture",
+        "Unstable wedge fracture",
+        "Fracture of transverse process"
+      ],
+      "a": 2,
+      "e": "Although spinal fracture-dislocation carries the highest overall incidence of neurological deficit through complete translational disruption, among the listed options a burst fracture poses the greatest risk of spinal cord injury. High-energy vertical axial loading shatters the vertebral body (both anterior and middle columns) and drives retropulsed bone fragments from the posterior vertebral wall directly backward into the spinal canal, compressing the spinal cord or conus medullaris.",
+      "x": [
+        "A flexion-distraction (Chance seatbelt) injury distracts the posterior and middle columns around an anterior hinge and causes direct neural canal encroachment less frequently than a comminuted burst fracture unless translational dislocation occurs.",
+        "Multilevel stable compression fractures involve only anterior vertebral body wedging with an intact posterior wall and intact posterior ligaments, carrying minimal risk of spinal cord compression.",
+        null,
+        "An unstable wedge fracture entails severe anterior collapse with posterior ligamentous injury, but unlike a burst fracture it lacks the characteristic axial comminution and posterior-wall bony retropulsion directly into the canal.",
+        "An avulsion fracture of a transverse process involves only muscle pull away from the spinal canal, is mechanically stable, and is not accompanied by spinal cord injury."
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 3,
+      "q": "What is the best initial treatment for cauda equina syndrome?",
+      "o": [
+        "Emergency surgical decompression",
+        "IV antibiotics",
+        "Local steroid injections",
+        "NSAIDs for pain control"
+      ],
+      "a": 0,
+      "e": "Cauda equina syndrome represents acute mechanical compression of the lumbosacral nerve roots below the conus medullaris (producing saddle anesthesia, bilateral leg weakness, and urinary or bowel sphincter dysfunction) and is a true surgical emergency. Emergency surgical decompression (laminectomy and removal of the offending disc, hematoma, or fracture fragment) as early as possible after magnetic resonance imaging (MRI) confirmation is essential to restore nerve-root perfusion and prevent permanent paralysis and incontinence.",
+      "x": [
+        null,
+        "Intravenous (IV) antibiotics alone treat uncomplicated infection; even when cauda equina compression stems from a spinal epidural abscess, urgent surgical decompression remains mandatory alongside antimicrobial therapy.",
+        "Local epidural steroid injections offer temporary anti-inflammatory relief for chronic radiculopathy and dangerously delay operative relief of severe mechanical nerve-root compression.",
+        "Nonsteroidal anti-inflammatory drugs (NSAIDs) only provide symptomatic analgesia for uncomplicated mechanical low back pain and cannot relieve acute cauda equina compression."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final"
+    },
+    {
+      "t": 4,
+      "q": "A 10-year-old child had fever due to an upper respiratory tract infection, then developed lower limb pain and culture showed Staphylococcus aureus. What is the most common route of spread?",
+      "o": [
+        "Direct",
+        "Lymphatic",
+        "Hematogenous",
+        "Inoculated"
+      ],
+      "a": 2,
+      "e": "Hematogenous dissemination from a distant septic focus (such as an upper respiratory tract infection, sore throat, or otitis media) is the most common route of acute osteomyelitis in children. Blood-borne Staphylococcus aureus lodges in the sluggish, turbulent terminal hairpin capillary loops of the growing long-bone metaphysis—classically the distal femur or proximal tibia—initiating an intraosseous abscess.",
+      "x": [
+        "Direct contiguous spread occurs when infection erodes into bone from an adjacent soft-tissue ulcer or cellulitis (such as a diabetic foot ulcer), not from a distant respiratory tract infection.",
+        "Lymphatic spread is characteristic of regional lymphangitis and lymphadenitis rather than seeding of the long-bone metaphyseal marrow cavity.",
+        null,
+        "Direct inoculation introduces bacteria locally through an open fracture, penetrating puncture wound, or orthopedic surgical hardware rather than from an upper respiratory focus."
+      ],
+      "p": 1,
+      "s": "2026 May B2",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "The most common organism causing acute osteomyelitis in the pediatric population is:",
+      "o": [
+        "Group B Streptococcus",
+        "Staphylococcus aureus",
+        "Staphylococcus epidermidis",
+        "Haemophilus influenzae",
+        "Neisseria gonorrhoeae"
+      ],
+      "a": 1,
+      "e": "Staphylococcus aureus is by far the most frequent causative pathogen of acute hematogenous osteomyelitis in children across all age groups. Its surface adhesins bind readily to bone matrix proteins (collagen and fibronectin) within the slow-flowing metaphyseal capillary sinusoids, triggering rapid suppuration and cortical bone destruction.",
+      "x": [
+        "Group B Streptococcus (Streptococcus agalactiae) is an important cause of osteomyelitis specifically in neonates, but it is far less common across the overall pediatric population than Staphylococcus aureus.",
+        null,
+        "Staphylococcus epidermidis is a coagulase-negative skin commensal primarily implicated in orthopedic implant and prosthetic joint infections rather than native pediatric hematogenous osteomyelitis.",
+        "Haemophilus influenzae historically caused osteomyelitis in unvaccinated children under 4 years of age, but its incidence declined markedly with conjugate vaccination and remains much lower than Staphylococcus aureus.",
+        "Neisseria gonorrhoeae typically causes migratory tenosynovitis and septic arthritis in sexually active adolescents and young adults rather than acute childhood osteomyelitis."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "All of the following are true regarding acute hematogenous osteomyelitis EXCEPT:",
+      "o": [
+        "More common in children than adults",
+        "Treated by oral antibiotics",
+        "The most common causative organism is Staphylococcus aureus",
+        "Affected child presents with bone pain and fever",
+        "Affected child could have recent illness or infections"
+      ],
+      "a": 1,
+      "e": "Treating acute hematogenous osteomyelitis initially with oral antibiotics is inappropriate; immediate hospitalization and early high-dose broad-spectrum intravenous (IV) antibiotics (such as cloxacillin, amoxicillin-clavulanate, or vancomycin) are required to achieve bactericidal intramedullary concentrations quickly and prevent suppuration, bone necrosis, and chronic osteomyelitis. Surgical drainage and cortical drilling are added if fever and symptoms fail to improve within 48 hours.",
+      "x": [
+        "True statement — acute hematogenous osteomyelitis predominantly affects growing children because their active metaphyseal hairpin capillary loops and rich blood supply favor bacterial trapping.",
+        null,
+        "True statement — Staphylococcus aureus is the single commonest causative bacterium in acute hematogenous osteomyelitis.",
+        "True statement — the classic clinical presentation includes sudden severe localized metaphyseal bone pain (often causing pseudoparalysis), high fever, and localized bony tenderness.",
+        "True statement — a preceding distant septic focus such as a sore throat, upper respiratory infection, otitis media, or skin furuncle frequently provides the transient bacteremia that seeds the bone."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "All of the following are true regarding acute hematogenous osteomyelitis EXCEPT:",
+      "o": [
+        "More common in children than adults",
+        "Treated by oral antibiotics",
+        "The most common causative organism is Staphylococcus aureus",
+        "Affected child presents with bone pain and fever",
+        "Affected child could have recent illness or infections",
+        "Affects mainly metaphysis"
+      ],
+      "a": 1,
+      "e": "Initial oral antibiotic therapy is insufficient for acute hematogenous osteomyelitis; standard management mandates urgent hospitalization, limb immobilization, and high-dose intravenous (IV) antibiotics targeting Staphylococcus aureus to halt intramedullary abscess progression before cortical ischemia and sequestrum formation occur. Lack of clinical response within 48 hours warrants surgical decompression of subperiosteal pus.",
+      "x": [
+        "True statement — children (especially boys) are much more frequently affected than adults due to open metaphyseal vascular anatomy.",
+        null,
+        "True statement — Staphylococcus aureus accounts for the vast majority of acute hematogenous osteomyelitis cases.",
+        "True statement — affected children acutely manifest severe throbbing bone pain, refusal to move the limb (pseudoparalysis), and high fever with tachycardia.",
+        "True statement — bacteremia commonly originates from a recent minor illness or septic focus such as tonsillitis, otitis media, or skin infection.",
+        "True statement — the metaphysis of long bones (especially the distal femur and proximal tibia around the knee) is the primary site of seeding because sluggish hairpin capillary loops and scarce phagocytes trap circulating bacteria."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "True regarding acute osteomyelitis:",
+      "o": [
+        "Typically occurs in bedridden old patients",
+        "The most common causative organism is Klebsiella",
+        "Treated by oral antibiotics",
+        "ESR and total leukocytic count are high from the start",
+        "Early diagnosis is confirmed by plain X-ray"
+      ],
+      "a": 3,
+      "e": "Acute hematogenous osteomyelitis triggers an immediate systemic inflammatory response, so inflammatory markers—specifically the erythrocyte sedimentation rate (ESR) and total leukocytic count (TLC) on complete blood count—are elevated from the very onset of illness, well before osseous changes become radiographically visible. Early imaging confirmation relies on magnetic resonance imaging (MRI) or metaphyseal pus aspiration rather than plain radiographs.",
+      "x": [
+        "Acute hematogenous osteomyelitis typically affects growing children (most commonly boys), whereas bedridden elderly patients are more prone to contiguous sacral pressure-ulcer osteomyelitis or thromboembolism.",
+        "Staphylococcus aureus—not Klebsiella—is by far the most common causative organism in acute osteomyelitis.",
+        "Acute osteomyelitis requires immediate high-dose intravenous (IV) antibiotics rather than initial oral therapy to prevent bone necrosis and chronicity.",
+        null,
+        "Plain X-rays remain completely normal during the first 10 to 14 days of acute osteomyelitis because substantial cortical bone destruction must occur before radiolucency or periosteal reaction appears; magnetic resonance imaging (MRI) is the modality of choice for early diagnosis."
+      ],
+      "p": 1,
+      "s": "2025 May B1",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "The most common organism causing acute osteomyelitis in the pediatric population is:",
+      "o": [
+        "Streptococcus pyogenes",
+        "Staphylococcus aureus",
+        "Staphylococcus epidermidis",
+        "Haemophilus influenzae",
+        "Neisseria gonorrhoeae"
+      ],
+      "a": 1,
+      "e": "Staphylococcus aureus is the leading causative organism of acute hematogenous osteomyelitis in children. It reaches the vascular metaphysis of long bones via the bloodstream from a minor skin or respiratory focus, where its virulence factors promote intraosseous suppuration, periosteal elevation, and cortical bone necrosis.",
+      "x": [
+        "Streptococcus pyogenes is a less frequent Gram-positive cause of acute pediatric osteomyelitis (sometimes following varicella skin lesions) compared with Staphylococcus aureus.",
+        null,
+        "Staphylococcus epidermidis causes low-grade biofilm infections associated with orthopedic hardware or prosthetic joints rather than primary pediatric hematogenous osteomyelitis.",
+        "Haemophilus influenzae can infect young unvaccinated children under 4 years of age, but it is far less common than Staphylococcus aureus.",
+        "Neisseria gonorrhoeae causes disseminated gonococcal septic arthritis in sexually active young adults rather than hematogenous osteomyelitis in children."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "In chronic osteomyelitis, the term \"involucrum\" refers to:",
+      "o": [
+        "New bone formed to replace necrotic bone",
+        "Separated necrotic dead bone",
+        "Cavity filled with pus and necrotic tissue",
+        "Sinus discharging pus",
+        "Dystrophic calcification of soft tissue around bone pathology"
+      ],
+      "a": 0,
+      "e": "An involucrum is the thick, irregular sheath of reactive new living bone laid down by the lifted, still-viable periosteum to surround and replace the underlying necrotic bone segment in chronic osteomyelitis. It provides structural support around the infected core while perforations within it (cloacae) allow pus to escape.",
+      "x": [
+        null,
+        "A separated piece of avascular, necrotic dead bone is termed a sequestrum, not an involucrum.",
+        "A chronic localized intraosseous cavity filled with pus and surrounded by sclerosis is a Brodie's abscess.",
+        "A tract discharging pus from the involucrum to the skin surface represents a cloaca (cortical perforation) continuing as a chronic draining sinus.",
+        "Heterotopic or dystrophic calcification of soft tissue and muscle around an injured joint is myositis ossificans, not an involucrum."
+      ],
+      "p": 1,
+      "s": "2024 Final, 2026 A2",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "Involucrum is defined as:",
+      "o": [
+        "Reactive bone in acute osteomyelitis",
+        "Reactive bone in chronic osteomyelitis",
+        "Necrotic bone providing a nidus for infection in chronic osteomyelitis",
+        "Healthy bone adjacent to chronic osteomyelitis",
+        "Healthy bone adjacent to acute osteomyelitis"
+      ],
+      "a": 1,
+      "e": "Involucrum is the shell of reactive new subperiosteal bone formed during chronic osteomyelitis after subperiosteal pus strips the periosteum away from the necrotic cortex. Because periosteal osteogenesis takes several weeks to become established, an involucrum is a defining pathological and radiographic feature of chronic rather than early acute osteomyelitis.",
+      "x": [
+        "In the early acute phase of osteomyelitis (first 1–2 weeks), bone shows edema and suppuration without mature reactive periosteal bone encasement.",
+        null,
+        "Necrotic avascular dead bone acting as a persistent bacterial nidus in chronic osteomyelitis is the sequestrum, not the involucrum.",
+        "Uninvolved healthy bone bordering an infected focus is normal host cortex rather than newly laid periosteal involucrum.",
+        "Normal adjacent bone in acute osteomyelitis has not undergone chronic reactive subperiosteal bone formation."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "All of the following are true regarding chronic osteomyelitis except:",
+      "o": [
+        "Sequestrum is necrotic bone providing a nidus for infection in chronic osteomyelitis",
+        "Treatment is only by antibiotics and no surgery is needed",
+        "X-ray shows thickened bone and sinuses",
+        "Usually occurs after acute osteomyelitis and open fractures",
+        "Presents with cloaca and sinuses"
+      ],
+      "a": 1,
+      "e": "Antibiotic therapy alone cannot cure established chronic osteomyelitis because the dead avascular sequestrum lacks a blood supply and harbors biofilm-protected bacteria beyond the reach of systemic antimicrobials. Definitive eradication requires surgical debridement and sequestrectomy (excision of all dead bone and infected granulation tissue) combined with prolonged culture-guided antibiotics.",
+      "x": [
+        "True statement — the sequestrum is a detached fragment of avascular dead bone that serves as a sheltered nidus for persistent recurrent infection.",
+        null,
+        "True statement — plain radiographs classically demonstrate dense cortical thickening and sclerosis (involucrum), lucencies around sequestra, and cortical defects (cloacae/sinus tracts).",
+        "True statement — chronic osteomyelitis most commonly develops as a sequel of inadequately treated acute hematogenous osteomyelitis or contaminated open (compound) fractures.",
+        "True statement — pus escapes through perforations in the involucrum (cloacae) and tracks to the skin as chronic intermittently discharging sinuses."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "In chronic osteomyelitis, the term \"sequestrum\" refers to:",
+      "o": [
+        "New bone formed to replace dead bone",
+        "Separated necrotic dead bone",
+        "Cavity filled with pus and necrotic tissue",
+        "Sinus discharging pus",
+        "Dystrophic calcification of soft tissue around bone pathology"
+      ],
+      "a": 1,
+      "e": "In chronic osteomyelitis, elevated intramedullary pressure from pus and thrombosis of endosteal and periosteal blood vessels infarct a portion of bone, which detaches from living bone as a separated piece of necrotic dead bone called a sequestrum. Because antibiotics cannot penetrate avascular bone, the sequestrum perpetuates chronic suppuration until removed by surgical sequestrectomy.",
+      "x": [
+        "New reactive subperiosteal bone formed to envelop and replace dead cortex is termed an involucrum.",
+        null,
+        "A localized chronic intraosseous pus-filled cavity encased by reactive sclerosis is known as a Brodie's abscess.",
+        "A perforation in the involucrum allowing pus to exit to the skin surface is a cloaca leading into a draining sinus tract.",
+        "Calcification within traumatized periarticular soft tissue or muscle represents myositis ossificans rather than a bone sequestrum."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2, 2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "In chronic osteomyelitis, X-ray shows:",
+      "o": [
+        "Involucrum",
+        "Sequestrum",
+        "Moth-eaten appearance",
+        "Soap bubble appearance"
+      ],
+      "a": 1,
+      "e": "On plain X-ray of chronic osteomyelitis, a sequestrum is the pathognomonic radiographic hallmark, appearing as a sharply defined, radiodense piece of avascular dead bone (which retains its calcium content while surrounding vascularized bone undergoes hyperemic osteopenia) encircled by a radiolucent rim of pus. Notably, the reactive sleeve of periosteal new bone (involucrum) and cortical draining defects (cloacae) typically coexist alongside the sequestrum on radiographs, making both sequestrum and involucrum classic radiographic features of chronic osteomyelitis.",
+      "x": [
+        "An involucrum (irregular thickened reactive subperiosteal new bone) is also classically visible on X-rays in chronic osteomyelitis enveloping the dead cortex, though sequestrum represents the defining necrotic focus that must be excised.",
+        null,
+        "A diffuse moth-eaten osteolytic pattern is characteristic of aggressive bone marrow malignancies (such as Ewing's sarcoma, lymphoma, or metastases) rather than the hallmark necrotic bone island of chronic osteomyelitis.",
+        "A multiloculated, expansile epiphyseal soap-bubble appearance is the classic radiographic sign of giant cell tumor of bone (osteoclastoma), not chronic osteomyelitis."
+      ],
+      "p": 1,
+      "s": "2025 Feb B2",
+      "tag": "guide"
+    },
+    {
+      "t": 4,
+      "q": "All of the following are true regarding chronic osteomyelitis EXCEPT:",
+      "o": [
+        "It presents as a draining sinus tract with abscess formation",
+        "Treatment is mainly nonsurgical by organism-specific antibiotics",
+        "Sequestrum acts as an infection nidus",
+        "Radiographs show bone resorption with sclerosis of surrounding bone",
+        "Occurs as a sequel of acute osteomyelitis or open fracture"
+      ],
+      "a": 1,
+      "e": "Chronic osteomyelitis cannot be managed primarily by nonsurgical antibiotic therapy alone; although organism-specific antibiotics are essential adjuncts, cure requires surgical intervention—namely thorough debridement and sequestrectomy—to eradicate avascular necrotic bone and bacterial biofilm that systemic drugs cannot penetrate.",
+      "x": [
+        "True statement — chronic suppuration classically breaches the bone through a cloaca and forms an abscess that discharges externally through a chronic skin sinus tract.",
+        null,
+        "True statement — the avascular dead sequestrum harbors persistent bacteria and serves as a chronic nidus causing recurrent flares until surgically excised.",
+        "True statement — plain radiographs show patchy lytic bone destruction and resorption bordered by dense reactive sclerosis and cortical thickening (involucrum).",
+        "True statement — chronic osteomyelitis typically arises as a complication of delayed or inadequately treated acute osteomyelitis or open fractures with retained dead bone."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "False regarding multiple myeloma:",
+      "o": [
+        "Is a malignant tumor of plasma cells (plasmacytoma)",
+        "The average patient age is over fifty years old",
+        "Affects mainly axial skeleton",
+        "Erosion begins intramedullary and progresses through the cortex",
+        "Characterized by irregular lytic defects of different sizes",
+        "Best treated by wide local excision"
+      ],
+      "a": 5,
+      "e": "Wide local surgical excision is not the treatment of choice for multiple myeloma because it is a multifocal systemic hematological malignancy involving red bone marrow throughout the axial skeleton. Primary management consists of systemic chemotherapy (and targeted/immunomodulatory regimens), bisphosphonates to inhibit osteoclastic bone resorption and hypercalcemia, and anemia control, reserving surgery only for spinal cord decompression or stabilizing pathological fractures.",
+      "x": [
+        "True statement — multiple myeloma is a clonal malignant neoplasm of bone marrow plasma cells (a solitary lesion is termed a plasmacytoma).",
+        "True statement — multiple myeloma predominantly affects older adults, typically between 50 and 70 years of age, with male predominance.",
+        "True statement — lesions arise chiefly in red-marrow-bearing axial bones, including the vertebral column, skull, ribs, sternum, and pelvis.",
+        "True statement — proliferating plasma cells expand within the marrow cavity, causing osteoclastic erosion that starts intramedullary and advances outward through the cortex.",
+        "True statement — osteoclastic activation without reactive osteoblastic repair produces multiple sharply demarcated, punched-out lytic defects of varying sizes.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Final, 2024 May B1",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "The characteristic X-ray finding of Ewing's sarcoma is:",
+      "o": [
+        "Sunburst appearance",
+        "Prominent Codman's triangle",
+        "Onion peel",
+        "Moth-eaten",
+        "Multilocular cyst"
+      ],
+      "a": 2,
+      "e": "Ewing's sarcoma—a malignant small round-cell bone tumor arising in the diaphysis of long bones in children and adolescents (5–15 years)—grows in rapid episodic waves that repeatedly elevate the periosteum. This stimulates concentric, lamellated layers of reactive subperiosteal new bone that produce the pathognomonic \"onion peel\" (onion-skin) appearance on plain X-ray.",
+      "x": [
+        "A sunburst (sun-ray) spiculated periosteal pattern formed by neoplastic osteoid radiating perpendicular to the cortex is the classic radiographic hallmark of osteosarcoma.",
+        "A prominent Codman's triangle—reactive periosteal bone raised at an acute angle at the tumor margin—is classically associated with aggressive metaphyseal osteosarcoma.",
+        null,
+        "A permeative moth-eaten osteolytic pattern can accompany Ewing's sarcoma as well as lymphoma or metastases, but the specific characteristic textbook sign of Ewing's sarcoma is the lamellated onion-peel periosteal reaction.",
+        "A multilocular expansile cystic (soap-bubble) epiphyseal lesion is characteristic of giant cell tumor of bone (osteoclastoma) or aneurysmal bone cyst."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2, 2025 Feb B2, 2026 Feb B1",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "True statement regarding osteosarcoma:",
+      "o": [
+        "Purely osteolytic",
+        "Alpha-fetoprotein is elevated",
+        "Pain is the main and early symptom",
+        "Commonest site is small bones",
+        "Middle age is the commonest age group"
+      ],
+      "a": 2,
+      "e": "Deep, progressive localized bone pain (often worse at night and unresponsive to simple analgesics) is typically the earliest and main presenting symptom of osteosarcoma, preceding a palpable warm fusiform swelling. Because severe early pain limits limb use, pathological fracture is actually less common at presentation than in slower-growing lytic tumors such as osteoclastoma.",
+      "x": [
+        "Osteosarcoma typically exhibits a mixed osteolytic and osteoblastic appearance because malignant osteoblasts both destroy host bone and deposit neoplastic new bone (producing a sun-ray pattern and Codman's triangle).",
+        "Serum alkaline phosphatase (ALP)—reflecting vigorous osteoblastic activity—is elevated in osteosarcoma, whereas alpha-fetoprotein (AFP) is a tumor marker for hepatocellular carcinoma and yolk sac germ cell tumors.",
+        null,
+        "Osteosarcoma arises predominantly in the metaphysis of large long bones around the knee (distal femur and proximal tibia in 80% of cases), whereas small bones of the hands and feet are classically affected by benign enchondromas.",
+        "Roughly 80% of osteosarcomas occur in adolescents and young adults aged 10 to 20 years during the pubertal growth spurt, with only a minor late secondary peak in elderly patients with Paget's disease."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "Which of the following is TRUE about osteosarcoma?",
+      "o": [
+        "It does not invade surrounding soft tissues",
+        "Most commonly metaphyseal in location",
+        "The most common location is the axial skeleton",
+        "Commonly occurs in old age",
+        "The main treatment modality is radiotherapy"
+      ],
+      "a": 1,
+      "e": "Osteosarcoma arises most commonly in the rapidly growing metaphysis of long bones—especially around the knee (distal femur and proximal tibia, accounting for about 80% of cases) and proximal humerus—where active osteoblastic proliferation occurs during skeletal growth. From the metaphysis it extends toward the shaft and breaks through the cortex into surrounding soft tissues, usually sparing the epiphyseal plate early on.",
+      "x": [
+        "Osteosarcoma is highly invasive locally; it elevates the periosteum, perforates it, and infiltrates surrounding soft tissues to form a prominent soft-tissue mass.",
+        null,
+        "The axial skeleton (spine, ribs, pelvis, skull) is the primary site of multiple myeloma, metastases, and chondrosarcoma rather than conventional osteosarcoma.",
+        "Osteosarcoma predominantly affects adolescents aged 10 to 20 years; occurrence in old age is uncommon and usually secondary to Paget's disease or prior irradiation.",
+        "Osteosarcoma is relatively radioresistant; definitive management combines neoadjuvant chemotherapy, complete surgical resection (limb salvage or amputation), and adjuvant chemotherapy."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "A solitary punched-out lytic lesion without periosteal reaction:",
+      "o": [
+        "Fibrosarcoma",
+        "Chondrosarcoma",
+        "Multiple myeloma",
+        "Osteosarcoma"
+      ],
+      "a": 2,
+      "e": "Multiple myeloma (or its solitary variant, solitary bone plasmacytoma) stimulates intense osteoclastic bone resorption while suppressing osteoblastic bone repair, creating sharply marginated \"punched-out\" osteolytic defects with virtually no reactive sclerosis or periosteal reaction. Because osteoblastic activity is suppressed, these lesions are also characteristically cold on technetium-99m bone scintigraphy.",
+      "x": [
+        "Fibrosarcoma of bone causes ill-defined, aggressive permeative osteolysis with cortical breakthrough and a soft-tissue mass rather than a clean punched-out lytic defect without periosteal response.",
+        "Chondrosarcoma classically displays lobulated endosteal scalloping with internal \"fluffy\" or popcorn-like cartilaginous matrix calcification.",
+        null,
+        "Osteosarcoma produces mixed osteolytic-osteoblastic destruction accompanied by florid periosteal reactions such as a sunburst pattern and Codman's triangle."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "The most common malignant bone tumor under 30 years of age:",
+      "o": [
+        "Osteosarcoma",
+        "Ewing's sarcoma",
+        "Multiple myeloma",
+        "Chondrosarcoma",
+        "Osteoblastoma"
+      ],
+      "a": 0,
+      "e": "Osteosarcoma is the most common primary malignant bone tumor overall and by far the commonest malignant bone tumor in patients under 30 years of age (with roughly 80% arising between 10 and 20 years during rapid metaphyseal bone growth). At this young age, skeletal metastases and multiple myeloma are exceedingly rare.",
+      "x": [
+        null,
+        "Ewing's sarcoma is the second most common primary malignant bone tumor in children and adolescents (peak age 5–15 years), ranking behind osteosarcoma.",
+        "Multiple myeloma is a plasma-cell malignancy of older adults, characteristically presenting between 50 and 70 years of age.",
+        "Chondrosarcoma is a malignant cartilage-forming tumor predominantly affecting middle-aged and older adults between 30 and 60 years of age.",
+        "Osteoblastoma is a benign (not malignant) osteoid-forming tumor, histologically similar to a large osteoid osteoma (>2 cm), commonly involving the posterior vertebral elements."
+      ],
+      "p": 1,
+      "s": "2025 May B1, 2026 Jul A1",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "What is the hematological lesion that has renal affection, anemia, and multiple lytic lesions?",
+      "o": [
+        "Multiple myeloma",
+        "Leukemia",
+        "Spherocytosis",
+        "Myelodysplastic syndromes",
+        "Lymphoma"
+      ],
+      "a": 0,
+      "e": "Multiple myeloma is a malignant clonal proliferation of marrow plasma cells defined classically by the clinical quartet of hypercalcemia, renal impairment, anemia, and osteolytic bone lesions (CRAB). Marrow replacement causes normocytic anemia, osteoclastic stimulation creates multiple punched-out lytic lesions with hypercalcemia, and excessive urinary Bence Jones immunoglobulin light chains precipitate in renal tubules to cause myeloma cast nephropathy.",
+      "x": [
+        null,
+        "Leukemia infiltrates the bone marrow causing pancytopenia and occasionally diffuse osteopenia or leukemic bands in children, rather than discrete multiple punched-out lytic lesions and light-chain renal failure.",
+        "Hereditary spherocytosis is a benign red-cell membrane defect causing hemolytic anemia, splenomegaly, and pigment gallstones, without lytic bone destruction or myeloma kidney.",
+        "Myelodysplastic syndromes are clonal marrow failure disorders causing refractory cytopenias and dysplastic hematopoiesis without osteolytic bone lesions or paraprotein-induced renal injury.",
+        "Primary bone lymphoma can produce permeative marrow lesions, but it does not classically present with the combined paraproteinemic triad of renal failure, anemia, and punched-out lytic defects."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "A 65-year-old male has back pain, anemia, hypercalcemia, and punched-out lesions on X-ray. Most probable diagnosis:",
+      "o": [
+        "Ewing's sarcoma",
+        "Osteosarcoma",
+        "Giant cell tumor",
+        "Multiple myeloma"
+      ],
+      "a": 3,
+      "e": "An older male (50–70 years) presenting with axial back pain, anemia, hypercalcemia, and punched-out osteolytic lesions on plain X-ray exhibits the textbook presentation of multiple myeloma. Malignant plasma cells infiltrate axial red marrow (causing anemia), stimulate relentless osteoclastic bone resorption (releasing calcium into the blood and creating punched-out lytic defects), and produce monoclonal immunoglobulin (M-protein) spikes on electrophoresis and Bence Jones proteinuria.",
+      "x": [
+        "Ewing's sarcoma occurs in children and young adolescents (5–15 years) in long-bone diaphyses with an onion-peel periosteal reaction, not in a 65-year-old with hypercalcemia and punched-out defects.",
+        "Conventional osteosarcoma affects adolescents around the knee with mixed lytic-sclerotic metaphyseal lesions (sunburst appearance) rather than elderly patients with anemia and punched-out axial osteolysis.",
+        "Giant cell tumor (osteoclastoma) is a locally aggressive epiphyseal lesion in young adults (20–40 years) producing a solitary soap-bubble lytic defect around the knee without systemic hypercalcemia or marrow failure.",
+        null
+      ],
+      "p": 1,
+      "s": "2026 May B2",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "The most common malignant tumor in bone is:",
+      "o": [
+        "Osteosarcoma",
+        "Ewing's sarcoma",
+        "Giant cell tumor",
+        "Metastasis (secondaries)",
+        "Multiple myeloma"
+      ],
+      "a": 3,
+      "e": "Metastatic deposits (bone secondaries) are by far the most common malignant tumors found in bone, accounting for roughly half or more of all skeletal malignancies and far outnumbering all primary bone tumors combined. Roughly two-thirds of skeletal metastases originate from breast or prostate carcinoma (with lung, thyroid, kidney, and gastrointestinal primaries accounting for most of the remainder), preferentially seeding red-marrow-rich axial bones.",
+      "x": [
+        "Osteosarcoma is the most common primary malignant bone-forming tumor (especially in adolescents), but it is vastly outnumbered by secondary metastatic lesions overall.",
+        "Ewing's sarcoma is a rare pediatric and adolescent primary diaphyseal sarcoma, far less common than metastatic bone disease.",
+        "Giant cell tumor (osteoclastoma) is a locally aggressive benign-to-borderline epiphyseal tumor that rarely metastasizes, not the commonest malignant bone lesion.",
+        null,
+        "Multiple myeloma is the most common primary malignant tumor of bone marrow in older adults, yet secondary skeletal metastases from visceral carcinomas remain substantially more common overall."
+      ],
+      "p": 1,
+      "s": "2024 Final, 2026 A2",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "The most common malignant bone tumors are:",
+      "o": [
+        "Osteosarcoma",
+        "Ewing's sarcoma",
+        "Simple bone cysts",
+        "Metastases (secondaries)",
+        "Multiple myeloma"
+      ],
+      "a": 3,
+      "e": "Secondary bone metastases are the most frequent malignant lesions affecting the skeleton, greatly exceeding primary bone sarcomas and hematological marrow malignancies in incidence. Hematogenous spread from primary carcinomas—most notably breast, prostate, lung, thyroid, and renal cell cancers—commonly targets the spine, pelvis, ribs, proximal femur, and humerus where red marrow persists.",
+      "x": [
+        "Osteosarcoma is the leading primary malignant bone tumor in patients under 30 years, not the commonest malignant tumor of bone overall.",
+        "Ewing's sarcoma is an uncommon primary round-cell tumor of childhood and adolescence.",
+        "Simple (unicameral) bone cysts are benign fluid-filled metaphyseal lesions (typically in the pediatric proximal humerus) that never undergo malignant transformation.",
+        null,
+        "Multiple myeloma is the most prevalent primary hematological bone malignancy in older adults, but visceral bone metastases are far more common overall."
+      ],
+      "p": 1,
+      "s": "2024 May B1",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "The most common malignant tumor in bone is:",
+      "o": [
+        "Osteosarcoma",
+        "Aneurysmal bone cyst",
+        "Giant cell tumor",
+        "Metastasis (secondaries)",
+        "Multiple myeloma"
+      ],
+      "a": 3,
+      "e": "Skeletal metastases (secondaries) represent the most common malignant tumors of bone, presenting clinically with deep bone pain or pathological fracture and appearing as hot spots on technetium-99m bone scans. Most lesions are osteolytic (breast, lung, thyroid, kidney), whereas prostatic carcinoma classically produces osteoblastic secondaries.",
+      "x": [
+        "Osteosarcoma is the most common primary mesenchymal malignancy of bone, occurring mostly in adolescents rather than constituting the majority of all malignant bone tumors.",
+        "An aneurysmal bone cyst is a benign blood-filled expansile lesion of the spine or long bones that does not become malignant.",
+        "Giant cell tumor (osteoclastoma) is a locally destructive epiphyseal neoplasm of young adults that only rarely behaves malignantly.",
+        null,
+        "Multiple myeloma is the commonest primary marrow malignancy affecting bone, yet metastatic carcinoma to bone remains significantly more frequent overall."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "Patients diagnosed with frozen shoulder have:",
+      "o": [
+        "Loss of movements",
+        "Pain",
+        "Pain and loss of active movements",
+        "Pain and loss of active and passive movements"
+      ],
+      "a": 3,
+      "e": "Frozen shoulder (adhesive capsulitis) results from progressive inflammation, thickening, and fibrotic contracture of the glenohumeral joint capsule. Because the joint capsule itself is mechanically contracted, patients classically experience severe shoulder pain combined with global restriction of both active and passive range of motion (most noticeably external rotation and abduction).",
+      "x": [
+        "Isolated painless stiffness ignores the prominent shoulder pain (often severe at night during the early freezing stage) that accompanies frozen shoulder.",
+        "Pain alone without global capsular stiffness does not distinguish frozen shoulder from impingement syndrome, bursitis, or referred cervical pain.",
+        "Pain with decreased active elevation but preserved passive range of motion is the hallmark of a rotator cuff (supraspinatus) tear, rather than frozen shoulder.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Nov Final"
+    },
+    {
+      "t": 3,
+      "q": "Traumatic fractures of the vertebral column occur most commonly at which anatomical sites?",
+      "o": [
+        "Upper cervical (C1–C2) and mid-thoracic (T4–T8) regions",
+        "Lower cervical and thoracolumbar (dorsolumbar) junctions",
+        "Mid-thoracic (T5–T9) and sacral regions",
+        "Atlanto-occipital junction and coccyx",
+        "Mid-lumbar (L3–L4) and sacroiliac regions"
+      ],
+      "a": 1,
+      "e": "Traumatic spine fractures occur most frequently at biomechanical transition zones where a highly mobile spinal segment meets a rigid segment—specifically the lower cervical spine and the thoracolumbar (dorsolumbar) junction. Hyperflexion forces concentrate abruptly at these mobile-to-rigid hinges because the rib cage stiffens the thoracic spine while the cervical and lumbar segments remain freely mobile.",
+      "x": [
+        "The mid-thoracic spine (T4–T8) is buttressed by the sternum and rib cage, making it relatively protected compared with the lower cervical and thoracolumbar junctions.",
+        null,
+        "Both the rib-splinted mid-thoracic spine and the fused sacrum are relatively rigid and sustain isolated traumatic fractures far less often than mobile-rigid junctions.",
+        "Atlanto-occipital dislocation is a rare, usually fatal high-energy injury, and coccygeal fractures are minor localized injuries rather than the primary sites of spinal column fractures.",
+        "The mid-lumbar levels and sacroiliac joints absorb less bending leverage than the thoracolumbar (dorsolumbar) transition zone where thoracic rigidity ends."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "A 34-year-old worker is struck on the back by a falling beam. Examination shows mild thoracic kyphosis and a palpable gap between two spinous processes. This finding indicates:",
+      "o": [
+        "A stable wedge compression fracture with intact posterior ligaments",
+        "An isolated avulsion fracture of the transverse process",
+        "An unstable spinal fracture with torn posterior ligaments",
+        "Simple paraspinal muscle spasm without osseous injury",
+        "Degenerative spondylosis of the thoracic spine"
+      ],
+      "a": 2,
+      "e": "Mechanical stability of a traumatic spine fracture depends critically on the integrity of the posterior ligamentous complex (supraspinous ligament, interspinous ligament, and ligamentum flavum). A palpable gap separating two adjacent spinous processes confirms tearing of these posterior ligaments—identifying an unstable spinal fracture (such as a fracture-dislocation) that places the spinal cord and nerve roots at high risk of catastrophic injury.",
+      "x": [
+        "In a stable wedge compression fracture, the posterior ligaments remain intact so no interspinous gap is palpable on examination.",
+        "Avulsion of a transverse process is a stable non-canal injury caused by violent muscle contraction and leaves the midline posterior interspinous ligaments intact.",
+        null,
+        "Paraspinal muscle spasm produces localized tenderness and guarding without focal kyphosis or palpable widening between spinous processes.",
+        "Spondylosis is a chronic nonspecific degenerative spinal condition that does not produce acute post-traumatic interspinous widening."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "Why are dislocations and fracture-dislocations of the atlas (C1) and axis (C2) particularly prone to be immediately fatal?",
+      "o": [
+        "They inevitably cause massive retroperitoneal hemorrhage",
+        "They cause spinal cord transection above the level of innervation of the respiratory muscles",
+        "They compress the cauda equina nerve roots within the spinal canal",
+        "They obstruct cerebrospinal fluid absorption at the arachnoid villi"
+      ],
+      "a": 1,
+      "e": "The diaphragm is innervated by the phrenic nerve (arising from the third to fifth cervical nerve roots, C3–C5) and the intercostal muscles by thoracic spinal nerves. Dislocation or fracture-dislocation at the atlas (first cervical vertebra, C1) or axis (second cervical vertebra, C2) risks transecting the high cervical spinal cord above C3–C5, abruptly paralyzing all respiratory muscles and causing immediate fatal apnea.",
+      "x": [
+        "Retroperitoneal hemorrhage is a fatal complication of unstable pelvic ring fractures (tearing internal iliac vessels or presacral venous plexuses), not upper cervical spine fractures.",
+        null,
+        "The cauda equina consists of lumbosacral nerve roots beginning below the conus medullaris at the first lumbar vertebra (L1–L2), far below the upper cervical spine.",
+        "Impaired cerebrospinal fluid reabsorption at the cranial arachnoid villi causes communicating hydrocephalus rather than immediate post-traumatic death."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "A 42-year-old man falls from a ladder; computed tomography shows a stable L1 wedge compression fracture with intact posterior ligaments and no neurological deficit. Best treatment:",
+      "o": [
+        "Emergency laminectomy and posterior spinal instrumentation",
+        "Thoracolumbar sacral orthosis (TLSO) brace for 3 months with staged mobilization",
+        "Rigid cervical collar immobilization for 6 to 8 weeks",
+        "Skull-tong skeletal traction for 6 weeks followed by a halo-vest",
+        "Active back flexion-extension exercises starting on day 1 to prevent stiffness"
+      ],
+      "a": 1,
+      "e": "A stable thoracolumbar wedge compression fracture (with intact posterior ligaments and no neurological deficit) is managed conservatively using a thoracolumbar sacral orthosis (TLSO) brace for 3 months. Standard staged rehabilitation consists of activity restriction during the first month, protected ambulation in the second month, and guided physiotherapy in the third month.",
+      "x": [
+        "Emergency surgical decompression and open reduction with internal fixation (plates and pedicle screws) are reserved for unstable thoracolumbar fractures or injuries causing neurological deficits.",
+        null,
+        "A rigid cervical collar immobilizes stable cervical spine fractures for 6 to 8 weeks and provides no mechanical support to the first lumbar vertebra (L1).",
+        "Skull-tong traction and halo-vest immobilization are used for unstable cervical spine fractures or cervical neurological compromise, not a stable lumbar fracture.",
+        "Immediate unbraced active spinal flexion-extension movements risk worsening vertebral wedging, destabilizing the fracture, and provoking neurological injury."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "All of the following statements regarding traumatic fractures of the spine are true EXCEPT:",
+      "o": [
+        "Computed tomography (CT) is the best imaging modality for diagnosing bony spinal fractures",
+        "Active and passive back movements should be tested early to confirm the level of injury",
+        "Avulsion fractures of the transverse or spinous processes are stable and require no special surgical fixation",
+        "Immediate cervical collar immobilization should be applied whenever cervical spine injury is suspected",
+        "Magnetic resonance imaging (MRI) is valuable for evaluating associated spinal cord and soft-tissue complications"
+      ],
+      "a": 1,
+      "e": "Attempting to test active or passive back movements in a patient with a suspected spinal fracture is strictly contraindicated because mechanical motion across an unstable vertebral segment can displace bone fragments into the canal and precipitate irreversible paraplegia or quadriplegia. Clinical evaluation must instead remain confined to gentle log-rolled midline palpation and a thorough distal neurological examination (motor power, sensation, and reflexes) while keeping the spine immobilized.",
+      "x": [
+        "True statement — computed tomography (CT) provides superior osseous spatial resolution and is the gold-standard investigation for identifying and characterizing spinal fractures.",
+        null,
+        "True statement — isolated avulsion fractures of transverse or spinous processes leave the spinal column stable, carry no direct spinal cord injury risk, and heal with symptomatic care alone.",
+        "True statement — preventing spinal movement with a rigid cervical collar and head immobilization during transport and assessment is the essential initial step to avoid secondary cord injury.",
+        "True statement — magnetic resonance imaging (MRI) best delineates spinal cord compression, intramedullary edema or hemorrhage, disc herniation, and posterior ligamentous complex disruption."
+      ]
+    }
+  ]
+}

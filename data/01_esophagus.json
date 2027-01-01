@@ -1,0 +1,923 @@
+{
+  "id": "esoph",
+  "title": "Esophagus",
+  "col": "#0f766e",
+  "topics": [
+    "Anatomy & Pharyngeal Pouch",
+    "Hiatus Hernia",
+    "GERD & Barrett Esophagus",
+    "Achalasia",
+    "Esophageal Neoplasms",
+    "Perforation, Tears & Webs"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "Zenker's diverticulum is:",
+      "o": [
+        "Traction diverticulum",
+        "Pulsion diverticulum",
+        "Due to motility disorder of the lower oesophageal sphincter",
+        "Congenital diverticulum"
+      ],
+      "a": 1,
+      "e": "Zenker's diverticulum (pharyngeal pouch) is an acquired false pulsion diverticulum caused by failure of cricopharyngeus muscle relaxation during swallowing. Rising intraluminal hypopharyngeal pressure forces mucosa and submucosa posteriorly through Killian's dehiscence, the triangular area of weakness between the oblique thyropharyngeus and transverse cricopharyngeus fibers.",
+      "x": [
+        "Traction diverticula are true full-thickness diverticula located in the mid-thoracic esophagus, pulled outward by scarring of inflamed mediastinal or subcarinal lymph nodes (such as in tuberculosis).",
+        null,
+        "Zenker's diverticulum results from dysfunction of the upper esophageal sphincter (cricopharyngeus), whereas motility disorders of the lower esophageal sphincter produce distal epiphrenic pulsion diverticula.",
+        "Zenker's diverticulum is an acquired condition seen predominantly in elderly males due to chronic pharyngeal-cricopharyngeal incoordination, not a congenital embryologic defect."
+      ],
+      "p": 1,
+      "s": "2026 May B2",
+      "dg": "esoph_narrow"
+    },
+    {
+      "t": 0,
+      "q": "The cervical esophagus receives its blood supply primarily from the:",
+      "o": [
+        "Internal carotid artery",
+        "Inferior thyroid artery",
+        "Superior thyroid artery",
+        "Inferior cervical artery",
+        "Facial artery",
+        "Internal mammary artery"
+      ],
+      "a": 1,
+      "e": "The esophagus has a segmental arterial supply: the cervical segment is supplied primarily by esophageal branches of the inferior thyroid artery (a branch of the thyrocervical trunk from the subclavian artery). The thoracic segment is supplied by direct esophageal branches of the descending thoracic aorta and bronchial arteries, and the abdominal segment mainly by the left gastric and left inferior phrenic arteries.",
+      "x": [
+        "The internal carotid artery ascends in the carotid sheath without giving off any cervical branches to the neck viscera or esophagus.",
+        null,
+        "The superior thyroid artery (first branch of the external carotid artery) supplies the upper pole of the thyroid gland and the larynx via the superior laryngeal artery, not primarily the cervical esophagus.",
+        "There is no standard named inferior cervical artery supplying the esophagus; cervical esophageal perfusion comes from the thyrocervical trunk via the inferior thyroid artery.",
+        "The facial artery branches from the external carotid artery to supply the face, tonsil, and submandibular gland rather than the esophagus.",
+        "The internal mammary (internal thoracic) artery runs retrosternally to supply the anterior chest wall, breast, pericardium, and superior epigastric territory, not the cervical esophagus."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Locations of anatomic narrowing of the esophagus seen on an esophagram include all of the following EXCEPT:",
+      "o": [
+        "Lower esophageal sphincter",
+        "Crossing of the left mainstem bronchus and aortic arch",
+        "Thoracic outlet",
+        "Cricopharyngeal muscle"
+      ],
+      "a": 2,
+      "e": "The thoracic outlet is the superior aperture of the thorax transmitting the trachea, esophagus, and neurovascular structures, but it does not produce a physiologic esophageal constriction on an esophagram. The three classic anatomic narrowings — which are also the primary sites of swallowed foreign-body impaction — are the cricopharyngeal muscle (15 cm from the incisors), the crossing of the aortic arch and left mainstem bronchus (25–27 cm), and the diaphragmatic hiatus/lower esophageal sphincter (40 cm).",
+      "x": [
+        "True statement — the lower esophageal sphincter at the diaphragmatic hiatus (around 40 cm from the incisors) forms the distal anatomic narrowing of the esophagus.",
+        "True statement — external indentation by the aortic arch and left mainstem bronchus creates the middle thoracic narrowing at roughly 25–27 cm from the incisors.",
+        null,
+        "True statement — the cricopharyngeal muscle (upper esophageal sphincter at C6, 15 cm from the incisors) is the narrowest point of the esophagus and the commonest site of foreign-body impaction."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2",
+      "hy": 1,
+      "dg": "esoph_narrow"
+    },
+    {
+      "t": 0,
+      "q": "Which of the following statements is false?",
+      "o": [
+        "The oesophagus is 30 cm long",
+        "The gastro-oesophageal junction is 40 cm from the incisors",
+        "The oesophagus is lined by stratified squamous epithelium",
+        "The oesophageal opening in the diaphragm is at the level of T10 vertebra"
+      ],
+      "a": 0,
+      "e": "The adult esophagus measures approximately 25 cm in length, extending from the cricoid cartilage (C6 vertebra, 15 cm from the incisor teeth) to the gastric cardia (T11 vertebra, 40 cm from the incisors). Stating that the esophagus is 30 cm long is therefore false.",
+      "x": [
+        null,
+        "True statement — adding the 15 cm from the incisor teeth to the cricopharyngeus plus the 25 cm esophageal length places the gastroesophageal junction at approximately 40 cm from the incisors on endoscopy.",
+        "True statement — normal esophageal mucosa consists of non-keratinized stratified squamous epithelium adapted to resist mechanical abrasion from food boluses.",
+        "True statement — the esophageal hiatus traverses the muscular right crus of the diaphragm at the level of the T10 thoracic vertebra (between the inferior vena cava at T8 and the aorta at T12)."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1"
+    },
+    {
+      "t": 1,
+      "q": "A 64-year-old man has symptoms of reflux esophagitis for 20 years. The barium study demonstrates a sliding hiatal hernia. Which is TRUE in sliding hiatal hernia?",
+      "o": [
+        "A hernia sac is absent",
+        "The cardia is displaced into the posterior mediastinum",
+        "Reflux esophagitis always occurs",
+        "A stricture does not develop",
+        "Surgery should always be avoided"
+      ],
+      "a": 1,
+      "e": "In a type I (sliding) hiatal hernia — accounting for about 80% of all hiatal hernias — attenuation of the phrenoesophageal ligament allows the gastroesophageal junction and gastric cardia to slide upward through the diaphragmatic hiatus into the posterior mediastinum. Loss of the intra-abdominal esophageal segment and diaphragmatic pinchcock predisposes to gastroesophageal reflux disease.",
+      "x": [
+        "A partial peritoneal hernia sac is present anteriorly and laterally in a sliding hiatal hernia, with the herniated stomach itself forming the posterior wall of the sac.",
+        null,
+        "Most sliding hiatal hernias are actually asymptomatic; although they strongly predispose to gastroesophageal reflux disease, reflux esophagitis does not invariably occur.",
+        "Chronic unopposed acid exposure over decades can induce transmural fibrosis and scarring, leading to a benign peptic esophageal stricture or Schatzki ring.",
+        "Antireflux surgery (laparoscopic fundoplication with crural repair) is clearly indicated for intractable reflux, large symptomatic hernias (>5 cm), or complications such as stricture and Barrett's esophagus."
+      ],
+      "p": 1,
+      "s": "2025 May B1"
+    },
+    {
+      "t": 1,
+      "q": "Which of the following is not true of hiatal hernias and hernia repair?",
+      "o": [
+        "The hernia sac is usually excised",
+        "The use of mesh is associated with a lower recurrence rate than primary cruroplasty",
+        "Patients may initially be found to have iron-deficiency anemia",
+        "The gastroesophageal (GE) junction is above the diaphragm in type II hiatal hernias",
+        "An antireflux procedure is usually added to the hernia repair after extensive hiatal dissection"
+      ],
+      "a": 3,
+      "e": "In a type II (true paraesophageal or rolling) hiatal hernia, the gastroesophageal (GE) junction remains anchored in its normal intra-abdominal position below the diaphragm while the gastric fundus herniates alongside the esophagus into the mediastinum. Cephalad displacement of the gastroesophageal junction above the diaphragm occurs in type I (sliding) and type III (combined) hiatal hernias, not type II.",
+      "x": [
+        "True statement — complete dissection and excision of the mediastinal hernia sac is a standard surgical step that relieves upward tension on the esophagus and lowers recurrence rates.",
+        "True statement — reinforcing a wide or attenuated diaphragmatic hiatus with mesh reduces anatomic recurrence compared with primary suture cruroplasty alone, particularly in large paraesophageal hernias.",
+        "True statement — mechanical friction of the herniated stomach against the diaphragmatic crura produces linear mucosal erosions (Cameron ulcers) that cause chronic occult gastrointestinal bleeding and iron-deficiency anemia.",
+        null,
+        "True statement — extensive mobilization of the hiatus disrupts the phrenoesophageal ligament and native antireflux barrier, so a fundoplication is routinely added to prevent postoperative reflux and stabilize the reduced stomach."
+      ],
+      "p": 1,
+      "s": "2025 May B1"
+    },
+    {
+      "t": 2,
+      "q": "Toupet fundoplication is:",
+      "o": [
+        "Complete non-tight, short wrap",
+        "Partial anterior wrap used after Heller's cardiomyotomy for achalasia treatment",
+        "360° complete wrap",
+        "270° partial wrap",
+        "90° partial wrap"
+      ],
+      "a": 3,
+      "e": "Toupet fundoplication is a 270° partial posterior wrap of the gastric fundus around the distal esophagus. Because it leaves the anterior 90° of the esophagus uncovered, it controls gastroesophageal reflux with a lower risk of postoperative dysphagia and gas-bloat syndrome, making it especially useful in patients with impaired esophageal motility or after Heller's cardiomyotomy.",
+      "x": [
+        "A complete, non-tight, short (1.5–2 cm) 360° wrap describes the short floppy Nissen fundoplication rather than the Toupet procedure.",
+        "A 180° partial anterior wrap commonly added after Heller's cardiomyotomy to buttress the exposed mucosa and prevent reflux is the Dor fundoplication.",
+        "A full 360° circumferential posterior wrap of the fundus around the lower esophagus defines a standard Nissen fundoplication.",
+        null,
+        "A 90° partial anterior wrap (such as a Watson or modified anterior wrap) provides less circumferential coverage than the 270° posterior Toupet wrap."
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 2,
+      "q": "Signs of typical GERD include:",
+      "o": [
+        "Hoarseness",
+        "Regurgitation",
+        "Chest pain",
+        "Pharyngitis",
+        "Dental erosions"
+      ],
+      "a": 1,
+      "e": "Typical symptoms of gastroesophageal reflux disease (GERD) are heartburn (occurring in about 80% of patients), effortless regurgitation of sour gastric contents into the pharynx (about 60%), and water brash (reflex hypersalivation). Regurgitation directly reflects failure of the lower esophageal sphincter barrier allowing retrograde flow of gastric fluid.",
+      "x": [
+        "Hoarseness (voice change) is an atypical extra-esophageal laryngeal manifestation caused by acid irritation of the vocal cords.",
+        null,
+        "Non-cardiac chest pain (occurring in roughly 30% of reflux patients) is classified as an atypical symptom that can closely mimic angina pectoris.",
+        "Chronic pharyngitis results from proximal laryngopharyngeal acid contact and is classified among atypical extra-esophageal manifestations.",
+        "Dental enamel erosions occur from chronic acidic vapor or refluxate reaching the oral cavity and represent an atypical extra-esophageal finding."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "Which of the following is the most specific symptom for GERD?",
+      "o": [
+        "Chest pain",
+        "Dysphagia",
+        "Pharyngitis",
+        "Heartburn after meals and on lying down"
+      ],
+      "a": 3,
+      "e": "Retrosternal burning pain (heartburn) provoked postprandially and aggravated by lying supine is the cardinal and most specific clinical symptom of gastroesophageal reflux disease (GERD). Gastric distension after meals triggers transient lower esophageal sphincter relaxations, while the recumbent position eliminates gravitational esophageal clearance.",
+      "x": [
+        "Chest pain is an atypical reflux symptom with poor specificity because it overlaps broadly with myocardial ischemia, musculoskeletal pain, and esophageal motility disorders.",
+        "Dysphagia is an alarm ('red flag') symptom indicating a complication such as peptic stricture, esophageal carcinoma, or motility disorder rather than specific uncomplicated reflux.",
+        "Pharyngitis is an atypical extra-esophageal manifestation with numerous non-reflux causes, including viral or bacterial infections and postnasal drip.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "A 46-year-old man has a long history of heartburn (GERD). His barium study shows an irregular, ulcerated area in the lower third of his esophagus. There is marked mucosal disruption and overhanging edges. What is the most likely diagnosis?",
+      "o": [
+        "Sliding hiatal hernia with GERD",
+        "Para-esophageal hernia",
+        "Benign esophageal stricture",
+        "Squamous carcinoma of the esophagus",
+        "Adenocarcinoma arising in a Barrett's esophagus"
+      ],
+      "a": 4,
+      "e": "Chronic gastroesophageal reflux disease (GERD) drives columnar intestinal metaplasia of the distal squamous epithelium (Barrett's esophagus), which progresses through dysplasia to adenocarcinoma in the lower third of the esophagus. The barium swallow findings of an irregular ulcerated mass with marked mucosal disruption and overhanging ('shouldering') edges confirm malignancy rather than benign inflammation.",
+      "x": [
+        "Sliding hiatal hernia causes reflux and mucosal erythema or linear erosions, not an irregular ulcerated mass with overhanging edges.",
+        "Paraesophageal hernia displaces the gastric fundus beside a normally positioned gastroesophageal junction and causes mechanical compression or volvulus rather than an ulcerated mucosal tumor.",
+        "A benign peptic stricture produces smooth, concentric, tapered narrowing with intact mucosa, lacking mucosal destruction or shouldering.",
+        "Squamous cell carcinoma typically affects the middle third of the esophagus and is linked to smoking and alcohol rather than chronic reflux and Barrett's metaplasia.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Oct A1, 2026 A2",
+      "hy": 1,
+      "dg": "esoph_narrow"
+    },
+    {
+      "t": 2,
+      "q": "Which of the following is an indication for surgery in GERD?",
+      "o": [
+        "Functional heartburn",
+        "Hypersensitive mucosa",
+        "Barrett's esophagus",
+        "Transient esophageal sphincter relaxation (TLESR)",
+        "Aerophagia",
+        "Associated hiatus hernia less than 2 cm",
+        "Old age"
+      ],
+      "a": 2,
+      "e": "Complicated gastroesophageal reflux disease (GERD) — including peptic stricture and Barrett's esophagus (after biopsy excludes high-grade dysplasia or malignancy) — is a classical surgical indication for laparoscopic antireflux fundoplication to halt ongoing acid and bile exposure. Note that modern international guidelines generally manage uncomplicated non-dysplastic Barrett's esophagus with proton pump inhibitors and endoscopic surveillance, reserving fundoplication for refractory reflux symptoms rather than cancer prevention alone.",
+      "x": [
+        "Functional heartburn presents with reflux-like discomfort despite normal endoscopy and normal 24-hour pH monitoring; a negative pH study is a contraindication to fundoplication because surgery will not relieve symptoms.",
+        "Hypersensitive esophageal mucosa is part of the functional heartburn spectrum without objective pathologic acid exposure and responds poorly to antireflux surgery.",
+        null,
+        "Transient lower esophageal sphincter relaxation (TLESR) is the main mechanism of physiologic postprandial reflux episodes and does not by itself justify surgical intervention.",
+        "Aerophagia (habitual air swallowing) is an established contraindication to fundoplication because creating a one-way valve precipitates severe postoperative gas-bloat syndrome.",
+        "Only a large symptomatic hiatal hernia (greater than 5 cm) is a structural indication for surgical repair, not a small incidental hernia under 2 cm.",
+        "Young or middle-aged patients who respond to proton pump inhibitors but wish to avoid lifelong therapy are preferred surgical candidates; advanced age increases operative risk rather than serving as an indication."
+      ],
+      "p": 1,
+      "s": "2026 Feb B1",
+      "tag": "guide"
+    },
+    {
+      "t": 2,
+      "q": "The following statements are true except:",
+      "o": [
+        "Anginal pain can be confused with heartburn",
+        "Heartburn with weight loss is a 'red flag' symptom",
+        "Barium swallow is the ideal investigation in a patient with heartburn",
+        "Dysphagia to liquids more than solids is typical of achalasia of cardia"
+      ],
+      "a": 2,
+      "e": "Barium swallow is an anatomic contrast study with low sensitivity and specificity for gastroesophageal reflux and is therefore not the ideal investigation for heartburn. Confirmation of pathologic acid reflux relies on 24-hour ambulatory pH monitoring, whereas upper gastrointestinal endoscopy is the test of choice to inspect the mucosa and obtain biopsies in chronic reflux or alarm presentations.",
+      "x": [
+        "True statement — the distal esophagus and myocardium share visceral sensory afferents via T1–T4 sympathetic pathways, so reflux-induced retrosternal burning can closely mimic cardiac angina.",
+        "True statement — unexplained weight loss accompanying heartburn is an alarm ('red flag') feature requiring urgent upper gastrointestinal endoscopy to exclude esophageal malignancy or stricture.",
+        null,
+        "True statement — impaired esophageal peristalsis and failure of lower esophageal sphincter relaxation in achalasia classically cause dysphagia to liquids as well as solids (often liquids more than solids) from onset."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "All are true except:",
+      "o": [
+        "Heartburn may be mistaken with anginal pain (GERD symptoms may mimic angina)",
+        "Barium swallow is the gold standard investigation for heartburn (ideal)",
+        "Dysphagia to liquids more than solid food is typical with achalasia",
+        "Heartburn with weight loss are red flags"
+      ],
+      "a": 1,
+      "e": "Barium swallow is not the gold standard investigation for heartburn because reflux of barium during a brief radiological study is neither sensitive nor specific for gastroesophageal reflux disease (GERD). The gold standard for quantifying pathologic acid exposure is 24-hour ambulatory pH monitoring, while upper gastrointestinal endoscopy evaluates mucosal injury, Barrett's metaplasia, and alarm symptoms.",
+      "x": [
+        "True statement — visceral pain fibers from the esophagus and heart converge on the same thoracic spinal segments, enabling reflux-related chest discomfort to mimic myocardial angina.",
+        null,
+        "True statement — as a primary motility disorder caused by myenteric plexus degeneration, achalasia disrupts liquid and solid bolus transit early, typically causing dysphagia to liquids more than solids.",
+        "True statement — heartburn accompanied by unintentional weight loss constitutes a red-flag alarm presentation mandating prompt endoscopic evaluation to rule out carcinoma."
+      ],
+      "p": 1,
+      "s": "2024 May B1",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "What differentiates dysphagia of cancer oesophagus from achalasia?",
+      "o": [
+        "Parrot beak appearance",
+        "Dysphagia to liquids and solids from the start",
+        "Progressive dysphagia to solids, then to liquids",
+        "Waking at night with regurgitation",
+        "Relieved by nitro-glycerine"
+      ],
+      "a": 2,
+      "e": "Esophageal carcinoma causes progressive mechanical narrowing of the lumen, so dysphagia characteristically begins with solid foods and only later advances to semisolids and liquids as stenosis becomes severe. In contrast, achalasia is a neuromuscular motility disorder that impairs transit of both liquids and solids from the outset.",
+      "x": [
+        "A smooth, symmetric distal tapering ('parrot beak' or 'bird-beak' appearance) on barium swallow is classic for achalasia, whereas esophageal cancer produces an irregular 'rat-tail' stricture with shouldering.",
+        "Dysphagia to liquids and solids from the start is the hallmark swallowing pattern of motility disorders such as achalasia, not mechanical malignant obstruction.",
+        null,
+        "Waking at night with effortless postural regurgitation of undigested, foul-smelling food and coughing is characteristic of a dilated aperistaltic esophagus in achalasia.",
+        "Smooth-muscle relaxants such as nitroglycerine (nitrates) can transiently lower lower esophageal sphincter pressure in achalasia or diffuse spasm, but they do not relieve fixed neoplastic obstruction."
+      ],
+      "p": 1,
+      "s": "2026 May B2",
+      "hy": 1,
+      "dg": "esoph_narrow"
+    },
+    {
+      "t": 3,
+      "q": "A 45-year-old male patient complains of dysphagia of 2 years' duration. He seems to have greater difficulty swallowing liquids than solids. Recently he has noticed that at night he is woken up by coughing. He has lost about 2–3 kg in weight in 10 months. What is the most likely diagnosis?",
+      "o": [
+        "Achalasia",
+        "Hiatus hernia",
+        "Diffuse oesophageal spasm",
+        "Oesophageal cancer",
+        "Oesophageal stricture"
+      ],
+      "a": 0,
+      "e": "Chronic dysphagia lasting 2 years with greater difficulty swallowing liquids than solids points directly to a primary esophageal motility disorder — achalasia — caused by degeneration of inhibitory ganglion cells in Auerbach's myenteric plexus. Retained food and saliva in the dilated, aperistaltic esophagus reflux during sleep to trigger nocturnal coughing from microaspiration, while the modest 2–3 kg weight loss over 10 months reflects chronically reduced oral intake rather than aggressive cancer cachexia.",
+      "x": [
+        null,
+        "Hiatus hernia is usually asymptomatic or presents with heartburn and acid regurgitation from gastroesophageal reflux disease, not protracted dysphagia worse for liquids with nocturnal food aspiration.",
+        "Diffuse esophageal spasm causes intermittent dysphagia accompanied by severe angina-like retrosternal chest pain rather than steady 2-year dysphagia and nocturnal aspiration coughing.",
+        "Esophageal cancer typically presents in older patients over weeks to a few months with rapidly progressive dysphagia starting with solids before liquids and marked, rapid weight loss.",
+        "A benign peptic esophageal stricture causes mechanical luminal narrowing that obstructs solid foods first, usually on a background of long-standing heartburn."
+      ],
+      "p": 1,
+      "s": "2024 Final, 2026 Jul A1",
+      "hy": 1,
+      "dg": "esoph_narrow"
+    },
+    {
+      "t": 3,
+      "q": "Male complaining of dysphagia to solids and liquids, upper GI endoscopy was normal, barium swallow showed parrot beak appearance. Which will confirm the diagnosis?",
+      "o": [
+        "Manometry",
+        "24-hour pH-metry"
+      ],
+      "a": 0,
+      "e": "Esophageal manometry is the gold-standard confirmatory test for achalasia after upper gastrointestinal (GI) endoscopy excludes malignancy and barium swallow shows the classic smooth tapering 'parrot beak' distal narrowing. Manometry directly demonstrates aperistalsis of the esophageal body combined with incomplete relaxation of a hypertensive lower esophageal sphincter (resting pressure typically ≥40 mmHg).",
+      "x": [
+        null,
+        "Twenty-four-hour ambulatory pH-metry measures distal esophageal acid exposure to diagnose gastroesophageal reflux disease and non-erosive reflux disease; it cannot assess lower esophageal sphincter relaxation or peristalsis."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final"
+    },
+    {
+      "t": 3,
+      "q": "Investigation of choice in a case with pseudoachalasia is:",
+      "o": [
+        "Barium swallow",
+        "Barium meal",
+        "Oesophageal manometry",
+        "24-hour pH-metry",
+        "Upper GIT endoscopy"
+      ],
+      "a": 4,
+      "e": "Pseudoachalasia (secondary achalasia) is most commonly caused by an infiltrating carcinoma of the gastroesophageal junction or gastric cardia that compresses or invades the myenteric plexus, closely mimicking primary achalasia clinically and radiologically. Upper gastrointestinal tract (GIT) endoscopy with direct visualization, retroflexion of the gastric cardia, and mucosal biopsy is therefore the investigation of choice to identify and histologically confirm malignancy.",
+      "x": [
+        "Barium swallow can show distal tapering indistinguishable from primary achalasia and cannot obtain tissue histology to exclude an underlying tumor.",
+        "Barium meal outlines the stomach and duodenum but lacks direct mucosal visualization and biopsy capability at the gastroesophageal junction.",
+        "Esophageal manometry may show elevated lower esophageal sphincter pressure and aperistalsis identical to idiopathic achalasia, failing to differentiate benign from malignant obstruction.",
+        "Twenty-four-hour pH-metry quantifies acid reflux in gastroesophageal reflux disease and has no diagnostic role in suspected malignant pseudoachalasia.",
+        null
+      ],
+      "p": 1,
+      "s": "2026 Feb B1",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "What is the primary purpose of upper gastrointestinal endoscopy in a patient with suspected achalasia?",
+      "o": [
+        "To exclude pseudoachalasia and malignant obstruction",
+        "To perform pneumatic balloon dilatation during the same session",
+        "To evaluate lower esophageal sphincter pressure",
+        "To screen for H. pylori infection"
+      ],
+      "a": 0,
+      "e": "In every patient with suspected achalasia, upper gastrointestinal endoscopy is mandatory primarily to exclude pseudoachalasia caused by an obstructing or submucosally infiltrating carcinoma of the distal esophagus or gastric cardia (with biopsy and cytology of any suspicious area). Endoscopy also assesses for stasis esophagitis, retained food, or candidiasis before planning definitive myotomy or dilatation.",
+      "x": [
+        null,
+        "Pneumatic balloon dilatation is never performed blindly at initial diagnostic endoscopy; it is scheduled only after manometric confirmation of primary achalasia and exclusion of malignancy, under fluoroscopic guidance.",
+        "Lower esophageal sphincter resting pressure and swallow-induced relaxation cannot be quantified endoscopically and require formal esophageal manometry.",
+        "Helicobacter pylori screening is relevant to peptic ulcer disease and gastritis, not to the diagnostic workup of esophageal achalasia."
+      ],
+      "p": 1,
+      "s": "2026 A2",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "A 60-year-old man presents with excruciating chest pain. The pain follows an episode of violent vomiting that occurred after a heavy meal. Subcutaneous emphysema was noted in the neck. X-rays show air in the mediastinum and neck, and a fluid level in the left pleural cavity. What is the most likely diagnosis?",
+      "o": [
+        "Perforated duodenal ulcer",
+        "Spontaneous rupture of the esophagus",
+        "Spontaneous pneumothorax",
+        "Inferior wall myocardial infarction",
+        "Dissecting aortic aneurysm"
+      ],
+      "a": 1,
+      "e": "Violent vomiting after a heavy meal followed by excruciating chest pain and cervical subcutaneous emphysema constitutes Mackler's triad of Boerhaave syndrome (spontaneous full-thickness rupture of the esophagus). A sudden barogenic spike in intraesophageal pressure against a closed cricopharyngeus tears the unsupported left posterolateral wall of the distal thoracic esophagus, spilling air and gastric fluid into the mediastinum (pneumomediastinum) and left pleural cavity (hydropneumothorax).",
+      "x": [
+        "Perforated duodenal ulcer causes sudden epigastric peritonitis with free subdiaphragmatic air under the diaphragm rather than cervical subcutaneous emphysema, pneumomediastinum, and a left pleural fluid level.",
+        null,
+        "Spontaneous pneumothorax causes acute pleuritic chest pain and dyspnea with air in the pleural space, not forceful postprandial vomiting with pneumomediastinum and a left hydropneumothorax.",
+        "Inferior wall myocardial infarction presents with ischemic chest pain and electrocardiographic ST-segment elevations without mediastinal air, cervical crepitus, or pleural effusion.",
+        "Aortic dissection causes sudden tearing chest pain radiating to the back and mediastinal widening from hemorrhage, not pneumomediastinum or subcutaneous emphysema."
+      ],
+      "p": 1,
+      "s": "2025 May B1",
+      "dg": "esoph_narrow"
+    },
+    {
+      "t": 4,
+      "q": "A 60-year-old man, a long-standing smoker, complains of progressive dysphagia. The problem started with solids, but now he has difficulty with liquids.",
+      "o": [
+        "Achalasia of cardia",
+        "Adenocarcinoma of oesophagus",
+        "Diffuse oesophageal spasm",
+        "Rolling hiatus hernia"
+      ],
+      "a": 1,
+      "e": "Progressive dysphagia beginning with solid foods and advancing to liquids in a 60-year-old long-standing smoker indicates an enlarging mechanical obstructing lesion — esophageal carcinoma. Among the given choices, adenocarcinoma of the esophagus is the sole neoplastic option (and smoking increases the risk of both esophageal adenocarcinoma and squamous cell carcinoma).",
+      "x": [
+        "Achalasia of the cardia typically affects younger adults (2nd to 4th decades) and causes dysphagia to liquids as well as solids from the start rather than progressive solid-to-liquid obstruction.",
+        null,
+        "Diffuse esophageal spasm causes intermittent non-progressive dysphagia associated with severe angina-like retrosternal chest pain.",
+        "A rolling (paraesophageal) hiatal hernia causes intermittent dysphagia, postprandial fullness, or vague cardiac/phrenic compression symptoms rather than relentless progressive solid-to-liquid dysphagia."
+      ],
+      "p": 1,
+      "s": "2025 Feb B2",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "Which of the following symptoms is suggestive of RLN invasion in cancer esophagus?",
+      "o": [
+        "Aspiration",
+        "Hoarseness of voice",
+        "Chest pain",
+        "Loss of high-pitched voice",
+        "Choking"
+      ],
+      "a": 1,
+      "e": "Direct spread of an upper or mid-thoracic esophageal carcinoma into the tracheoesophageal groove invades the recurrent laryngeal nerve (RLN), especially the left nerve as it loops beneath the aortic arch. Resulting paralysis of the intrinsic laryngeal muscles (except cricothyroid) causes ipsilateral vocal cord immobility and hoarseness of voice, a clinical sign of locally advanced, typically unresectable disease.",
+      "x": [
+        "Aspiration in esophageal carcinoma usually indicates overflow from severe luminal obstruction or malignant invasion into the airway creating a tracheoesophageal fistula.",
+        null,
+        "Persistent chest or back pain reflects direct tumor extension into the mediastinum, pleura, pericardium, or thoracic vertebrae rather than recurrent laryngeal nerve invasion.",
+        "Loss of high-pitched voice (inability to tense the vocal folds) specifically indicates injury to the external branch of the superior laryngeal nerve supplying the cricothyroid muscle, not the recurrent laryngeal nerve.",
+        "Choking during swallowing points toward a malignant tracheoesophageal fistula or severe proximal obstruction rather than isolated recurrent laryngeal nerve palsy."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final"
+    },
+    {
+      "t": 4,
+      "q": "A 74-year-old man presents with upper abdominal pain and dysphagia. On examination he is cachectic. Staging reveals a circumferential distal esophageal tumour which has metastasized to liver and bone. Which of the following would be the best way to treat his dysphagia?",
+      "o": [
+        "Esophagectomy",
+        "Photodynamic therapy",
+        "Endoscopic dilatation",
+        "Self-expanding metal stent",
+        "Palliative radiotherapy"
+      ],
+      "a": 3,
+      "e": "Distant metastases to the liver and bone combined with severe cachexia render esophageal carcinoma inoperable and incurable, shifting management entirely to rapid symptom palliation. Endoscopic placement of a self-expanding metal stent (SEMS) is the treatment of choice because it immediately restores luminal patency for oral intake and avoids the morbidity of major surgery.",
+      "x": [
+        "Esophagectomy carries high operative morbidity and mortality and has no role as a palliative operation in patients with systemic distant metastases or severe cachexia.",
+        "Photodynamic therapy is a less widely available mucosal ablative option that produces slower relief, causes significant photosensitivity, and requires repeated sessions compared with stenting.",
+        "Simple endoscopic dilatation provides only brief, temporary relief (often days to weeks) as the malignant stricture rapidly re-occludes, and repeated dilatations carry a substantial risk of perforation.",
+        null,
+        "Palliative external-beam radiotherapy takes several weeks to shrink the tumor and relieve dysphagia, and initially causes radiation-induced mucosal edema that can temporarily worsen swallowing."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "A patient presents with dysphagia of 4 weeks duration. Now he is able to swallow liquid food only. Which of the following is the one investigation to be done?",
+      "o": [
+        "Barium studies",
+        "Upper GI endoscopy and biopsy",
+        "CT scan",
+        "Esophageal manometry"
+      ],
+      "a": 1,
+      "e": "Rapidly progressive dysphagia over 4 weeks advancing to liquids only is a major alarm presentation strongly suggestive of esophageal carcinoma. Upper gastrointestinal (GI) endoscopy with direct visualization and multiple biopsies (plus brush cytology if needed) is the essential single diagnostic test to confirm the tumor and establish its histological subtype.",
+      "x": [
+        "Barium studies can demonstrate an irregular 'rat-tail' stricture with shouldering, but they cannot provide histological proof and still mandate subsequent endoscopy and biopsy.",
+        null,
+        "Computed tomography (CT) scan of the chest and abdomen is performed after tissue diagnosis to stage regional and distant metastases, not as the primary diagnostic test.",
+        "Esophageal manometry evaluates functional motility disorders such as achalasia or diffuse spasm after structural mucosal obstruction has already been excluded endoscopically."
+      ],
+      "p": 1,
+      "s": "2024 May B1"
+    },
+    {
+      "t": 4,
+      "q": "The best palliation for the dysphagia associating resectable but inoperable cancer esophagus due to lung metastasis is:",
+      "o": [
+        "Palliative esophagectomy with gastric pull-up",
+        "Endoscopic placement of self-expandable metallic esophageal stent",
+        "Feeding gastrostomy",
+        "Feeding jejunostomy",
+        "Home total parenteral nutrition"
+      ],
+      "a": 1,
+      "e": "Pulmonary metastases classify esophageal carcinoma as systemic, incurable disease where the therapeutic goal is effective, low-morbidity relief of malignant dysphagia. Endoscopic placement of a self-expandable metallic esophageal stent immediately re-establishes the esophageal lumen so the patient can swallow saliva and soft or liquid nutrition orally.",
+      "x": [
+        "There is no place for palliative esophagectomy with gastric pull-up in metastatic esophageal cancer because the high surgical mortality and morbidity outweigh any symptomatic benefit.",
+        null,
+        "Feeding gastrostomy supplies enteral calories but does not relieve esophageal obstruction, leaving the patient unable to swallow saliva and prone to aspiration; it can also compromise the stomach if reconstruction were ever considered.",
+        "Feeding jejunostomy maintains nutrition in obstructed patients undergoing neoadjuvant therapy, but it fails to palliate dysphagia or restore oral swallowing.",
+        "Home total parenteral nutrition (TPN) is expensive, carries high risks of catheter sepsis and metabolic complications, and does not palliate dysphagia."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "Patient presented with multiple liver metastases from oesophageal carcinoma; best palliative management is:",
+      "o": [
+        "Endoscopic stenting",
+        "Palliative resection",
+        "Palliative chemotherapy",
+        "Palliative radiotherapy",
+        "Feeding gastrostomy"
+      ],
+      "a": 0,
+      "e": "In esophageal carcinoma rendered inoperable by multiple liver metastases, endoscopic stenting is the preferred first-line palliative intervention to rapidly relieve obstructing dysphagia and maintain oral swallowing. Note that under contemporary oncology guidelines, fit patients with metastatic esophageal cancer are also offered systemic palliative chemotherapy (often combined with immunotherapy) to prolong survival, with stenting specifically targeted at significant dysphagia.",
+      "x": [
+        null,
+        "Palliative surgical resection (esophagectomy) is contraindicated in metastatic disease because its high morbidity and prolonged recovery offer no survival or quality-of-life advantage.",
+        "Palliative chemotherapy can modestly prolong survival in patients with good performance status, but it does not provide immediate mechanical relief of an obstructing esophageal lesion.",
+        "Palliative radiotherapy provides delayed relief of dysphagia over several weeks and is less immediate than stent insertion for obstructing metastatic tumors.",
+        "Feeding gastrostomy delivers enteral nutrition without reopening the esophageal lumen, leaving the patient troubled by dysphagia and salivary regurgitation."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1",
+      "hy": 1,
+      "tag": "guide"
+    },
+    {
+      "t": 5,
+      "q": "A 69-year-old man is admitted to the emergency department with an acute UGI haemorrhage following a bout of repeated vomiting. Fiberoptic gastroscopy reveals three linear mucosal tears at the GE junction. What is the diagnosis?",
+      "o": [
+        "Reflux esophagitis with ulceration",
+        "Scleroderma",
+        "Mallory-Weiss tear",
+        "Carcinoma of the esophagus",
+        "Barrett's esophagus"
+      ],
+      "a": 2,
+      "e": "Acute upper gastrointestinal (UGI) hemorrhage triggered by forceful, repeated vomiting with endoscopic confirmation of longitudinal linear mucosal lacerations across the gastroesophageal (GE) junction is diagnostic of a Mallory-Weiss tear. Intense shearing forces during retching tear the mucosa and superficial submucosal plexus without breaching the muscularis propria (distinguishing it from full-thickness Boerhaave rupture).",
+      "x": [
+        "Reflux esophagitis produces erythematous erosions or circumferential distal ulcerations due to chronic acid exposure, not acute post-emetic linear mucosal tears.",
+        "Scleroderma causes smooth-muscle atrophy and fibrosis of the distal esophagus leading to severe gastroesophageal reflux disease and dysmotility, not acute vomiting-induced junctional tears.",
+        null,
+        "Esophageal carcinoma typically presents with progressive dysphagia, weight loss, and a fungating or ulcerated mass rather than acute hematemesis from linear junctional lacerations after vomiting.",
+        "Barrett's esophagus appears endoscopically as salmon-pink tongues of metaplastic columnar mucosa extending proximally above the gastroesophageal junction, not bleeding linear mucosal tears."
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 0,
+      "q": "The cervical esophagus receives its blood supply primarily from the:",
+      "o": [
+        "Internal carotid artery",
+        "Inferior thyroid artery",
+        "Superior thyroid artery",
+        "Inferior cervical artery",
+        "Facial artery"
+      ],
+      "a": 1,
+      "e": "The cervical segment of the esophagus is supplied predominantly by branches of the inferior thyroid artery, which arises from the thyrocervical trunk of the subclavian artery. The thoracic esophagus is perfused by direct branches of the descending thoracic aorta and bronchial arteries, while the abdominal esophagus receives blood mainly from the left gastric artery.",
+      "x": [
+        "The internal carotid artery gives off no branches in the neck and does not supply the esophagus.",
+        null,
+        "The superior thyroid artery supplies the superior pole of the thyroid gland and upper larynx rather than serving as the primary source for the cervical esophagus.",
+        "No standard inferior cervical artery supplies the esophagus; arterial inflow to the cervical esophagus originates from the inferior thyroid artery.",
+        "The facial artery supplies the face, palate, and submandibular region rather than the cervical esophagus."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "The following statements are true except:",
+      "o": [
+        "The lower oesophageal sphincter (LOS) is an area of high pressure.",
+        "The normal length of the LOS is 3 to 4 cm.",
+        "The three phases of swallowing, oral, pharyngeal and oesophageal, are involuntary.",
+        "Pharyngeal diverticulum occurs because of the incoordination of the pharyngeal phase of deglutition.",
+        "The pressure in the LOS is 10–25 mmHg."
+      ],
+      "a": 2,
+      "e": "Swallowing (deglutition) is NOT entirely involuntary: the initial oral phase — in which the tongue consciously shapes and propels the food bolus posteriorly into the oropharynx — is voluntary. Only the subsequent pharyngeal and esophageal phases proceed as involuntary brainstem-coordinated reflexes.",
+      "x": [
+        "True statement — the lower oesophageal sphincter (LOS) functions as a physiological high-pressure barrier at the gastroesophageal junction that prevents gastric acid reflux.",
+        "True statement — the normal lower oesophageal sphincter spans approximately 3 to 4 cm in length, with its distal 2–3 cm exposed to positive intra-abdominal pressure.",
+        null,
+        "True statement — Zenker's pharyngeal diverticulum arises from neuromuscular incoordination during the pharyngeal phase (failure of cricopharyngeus relaxation against pharyngeal propulsion), pushing mucosa through Killian's dehiscence.",
+        "True statement — normal resting basal tone of the lower oesophageal sphincter ranges between 10 and 25 mmHg above intragastric pressure."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Esophageal manometry performed in a patient with a true para-esophageal hernia will demonstrate that the LES is:",
+      "o": [
+        "Above the normal position",
+        "At the normal position",
+        "Hypertensive",
+        "Hypotensive",
+        "Short"
+      ],
+      "a": 1,
+      "e": "In a true type II paraesophageal (rolling) hiatal hernia, the phrenoesophageal attachments of the gastroesophageal junction remain intact, so esophageal manometry confirms that the lower esophageal sphincter (LES) stays at its normal intra-abdominal position below the diaphragm. Only the gastric fundus rolls upward into the chest alongside the distal esophagus.",
+      "x": [
+        "Upward displacement of the lower esophageal sphincter above the diaphragmatic hiatus is characteristic of a type I (sliding) or type III (combined) hiatal hernia, not a pure type II paraesophageal hernia.",
+        null,
+        "A hypertensive lower esophageal sphincter (typically ≥40 mmHg) with incomplete relaxation is a manometric feature of achalasia, not paraesophageal hernia.",
+        "A hypotensive lower esophageal sphincter predisposes to severe gastroesophageal reflux disease (often with a sliding hiatal hernia), whereas sphincter tone is usually preserved in a pure paraesophageal hernia.",
+        "An abnormally short lower esophageal sphincter (<2 cm) is a structural defect associated with pathologic gastroesophageal reflux disease and sliding hernia, not an intact type II paraesophageal hernia."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "All of these are parts of the human anti-reflux mechanism EXCEPT:",
+      "o": [
+        "Adequate gastric reservoir",
+        "Mechanically functioning lower esophageal sphincter (LES)",
+        "Mucus secreting cells of the distal esophagus",
+        "Efficient esophageal clearance"
+      ],
+      "a": 2,
+      "e": "Mucus-secreting columnar cells are NOT part of the normal human anti-reflux barrier; the distal esophagus is normally lined by non-keratinized stratified squamous epithelium. The appearance of mucus-secreting goblet cells in the distal esophagus instead signifies pathological intestinal metaplasia (Barrett's esophagus) resulting from chronic reflux injury.",
+      "x": [
+        "True statement — an adequate gastric reservoir with normal gastric emptying prevents excessive intragastric volume and pressure surges that would otherwise overcome the lower esophageal sphincter.",
+        "True statement — a mechanically competent lower esophageal sphincter (LES), reinforced by the diaphragmatic crural pinchcock, acute angle of His, and intra-abdominal esophageal segment, is the primary barrier against reflux.",
+        null,
+        "True statement — efficient esophageal clearance via gravity, peristaltic contractions, and alkaline salivary bicarbonate rapidly eliminates any refluxed acid from the distal esophagus."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "Physiologic reflux happens most commonly when a person is:",
+      "o": [
+        "Awake and supine",
+        "Awake and upright",
+        "Asleep and supine",
+        "Asleep and semi-erect"
+      ],
+      "a": 1,
+      "e": "Physiologic gastroesophageal reflux episodes occur primarily while a person is awake and upright, especially postprandially when gastric distension triggers brief transient lower esophageal sphincter relaxations (such as during belching to vent gastric air). Because the person is upright and awake, gravity and frequent swallowing clear the refluxate rapidly without causing nocturnal symptoms or mucosal injury.",
+      "x": [
+        "Being supine reduces gravitational clearance of refluxed acid and increases mucosal contact time, which is more typical of symptomatic pathologic gastroesophageal reflux disease.",
+        null,
+        "Nocturnal reflux while asleep and supine is a hallmark of pathologic gastroesophageal reflux disease because swallowing frequency and salivary buffering drop sharply during sleep, causing prolonged acid exposure and esophagitis.",
+        "Reflux during sleep — even in a semi-erect position — represents impaired nocturnal clearance rather than typical short-lived physiologic postprandial reflux."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "Maximal esophageal mucosal damage is caused by exposure to:",
+      "o": [
+        "Acidic fluid alone",
+        "Acidic fluid, food contents, and pepsin",
+        "Acidic fluid, trypsin, and food contents",
+        "Acidic fluid, pepsin, and bile salts",
+        "Neutral fluid, pepsin, and trypsin"
+      ],
+      "a": 3,
+      "e": "The most severe esophageal mucosal injury, erosive esophagitis, and progression to Barrett's metaplasia occur with mixed gastroduodenal reflux containing hydrochloric acid, pepsin, and bile salts. Acid activates pepsin (a proteolytic enzyme that digests epithelial proteins at low pH) while bile salts act as detergents that disrupt epithelial cell membranes and synergistically accelerate hydrogen ion back-diffusion.",
+      "x": [
+        "Hydrochloric acid alone produces far less mucosal breakdown than acid acting synergistically with proteolytic pepsin and membrane-disrupting bile salts.",
+        "Food contents dilute and temporarily buffer gastric acidity rather than potentiating chemical injury the way duodenogastric bile salts do.",
+        "Trypsin is a pancreatic protease maximally active at alkaline-to-neutral pH (not acidic pH), and food particles buffer rather than amplify mucosal erosion.",
+        null,
+        "Pepsin is enzymatically inactivated at neutral pH, so a neutral refluxate lacking hydrochloric acid causes substantially less mucosal injury than acidic pepsin-bile reflux."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "The histologic hallmark of BE (Barrett esophagus) is:",
+      "o": [
+        "Columnar epithelium",
+        "Goblet cells",
+        "Parietal cells",
+        "Cuboidal epithelium"
+      ],
+      "a": 1,
+      "e": "Barrett's esophagus (BE) is the metaplastic replacement of normal distal esophageal stratified squamous epithelium by specialized intestinal-type columnar mucosa. Because simple gastric-type columnar epithelium can occur near the normal cardia without carrying the same malignant risk, the specific histologic hallmark confirming premalignant intestinal metaplasia in Barrett's esophagus is the presence of mucin-containing goblet cells.",
+      "x": [
+        "Columnar epithelium alone (such as gastric cardiac-type mucosa) is insufficient to define specialized intestinal metaplasia without demonstrating goblet cells.",
+        null,
+        "Parietal cells are acid-secreting oxyntic cells of the gastric fundus and body, not the diagnostic hallmark of Barrett's intestinal metaplasia.",
+        "Cuboidal epithelium lines renal tubules, thyroid follicles, and small glandular ducts rather than representing Barrett's esophageal metaplasia."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "A 35-year-old man complains of dysphagia of almost 2 years' duration. Occasionally he has regurgitation of foul-smelling stale food and frothy sputum. He has been treated for chest infection a few times by his GP. He has lost some weight and looks slightly malnourished.",
+      "o": [
+        "Achalasia of cardia",
+        "Carcinoma of oesophagus",
+        "Diffuse oesophageal spasm",
+        "Gastro-oesophageal reflux disease (GORD)",
+        "Rolling hiatus hernia"
+      ],
+      "a": 0,
+      "e": "A young adult (35 years) with a long 2-year history of dysphagia, regurgitation of foul-smelling stale undigested food, and recurrent chest infections treated by his general practitioner is classic for achalasia of the cardia. Failure of lower esophageal sphincter relaxation and body aperistalsis cause esophageal dilatation with prolonged food stasis and bacterial putrefaction, leading to halitosis, aspiration pneumonia, and gradual malnutrition.",
+      "x": [
+        null,
+        "Esophageal carcinoma typically affects older patients (45–70+ years) with a shorter history (a few months), rapid severe weight loss, and regurgitation of recently ingested food rather than prolonged 2-year stasis.",
+        "Diffuse esophageal spasm presents with intermittent dysphagia and intense angina-like chest pain without chronic esophageal dilatation, stale food retention, or recurrent aspiration pneumonia.",
+        "Gastro-oesophageal reflux disease (GORD) causes heartburn and sour acid regurgitation rather than prolonged dysphagia with putrid undigested food stasis.",
+        "A rolling (paraesophageal) hiatal hernia causes intermittent postprandial fullness, vague cardiac pressure symptoms, or hiccoughs rather than putrid food regurgitation and recurrent aspiration."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "A 42-year-old man complains of dysphagia with retrosternal chest pain. This has been intermittent. On one occasion the pain was very severe with pain radiating along the arms. He was admitted as an emergency to the medical ward where his ECG and cardiac enzymes were normal.",
+      "o": [
+        "Achalasia of cardia",
+        "Carcinoma of oesophagus",
+        "Diffuse oesophageal spasm",
+        "Gastro-oesophageal reflux disease (GORD)",
+        "Rolling hiatus hernia"
+      ],
+      "a": 2,
+      "e": "Intermittent dysphagia paired with severe, angina-like retrosternal chest pain radiating down the arms — once acute coronary syndrome is excluded by a normal electrocardiogram (ECG) and normal cardiac enzymes — is the classic presentation of diffuse oesophageal spasm. Uncoordinated, simultaneous, high-amplitude contractions of the distal smooth-muscle esophagus produce intense visceral pain mimicking myocardial infarction and a 'corkscrew' appearance on barium swallow.",
+      "x": [
+        "Achalasia of the cardia causes persistent, long-standing dysphagia (often worse for liquids) with regurgitation of retained food and nocturnal aspiration rather than episodic severe angina-like chest pain.",
+        "Esophageal carcinoma produces steadily progressive dysphagia (solids then liquids) with rapid weight loss in older patients rather than intermittent chest pain mimicking myocardial infarction.",
+        null,
+        "Gastro-oesophageal reflux disease (GORD) typically causes postprandial and supine burning heartburn and sour regurgitation rather than intermittent dysphagia with severe arm-radiating ischemic-type pain.",
+        "Rolling hiatal hernia presents with postprandial fullness, intermittent dysphagia, or phrenic/cardiac compression, not episodic spastic chest pain radiating to both arms."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "A 25-year-old man arrives in the emergency department in respiratory distress following a motor vehicle collision. A chest X-ray shows abdominal viscera in the left thorax. What is the most likely diagnosis?",
+      "o": [
+        "Traumatic rupture of the diaphragm",
+        "Sliding esophageal hernia",
+        "Short esophagus with intrathoracic stomach",
+        "Rupture of the esophagus",
+        "Bochdalek hernia"
+      ],
+      "a": 0,
+      "e": "High-energy blunt thoracoabdominal trauma from a motor vehicle collision abruptly elevates intra-abdominal pressure and tears the left hemidiaphragm (the right hemidiaphragm is mechanically cushioned by the liver). Negative intrathoracic pressure then draws abdominal viscera (stomach, colon, omentum, or spleen) into the left hemithorax, compressing the lung and producing acute respiratory distress.",
+      "x": [
+        null,
+        "A sliding esophageal hiatal hernia is a chronic acquired protrusion of the gastric cardia into the posterior mediastinum that causes reflux, not acute post-traumatic herniation of multiple abdominal viscera into the left hemithorax.",
+        "A congenitally or peptically shortened esophagus pulls only the proximal stomach upward along the midline mediastinum and is unrelated to acute blunt trauma.",
+        "Esophageal rupture presents with severe chest pain, pneumomediastinum, subcutaneous emphysema, and pleural effusion rather than herniation of abdominal organs into the left chest.",
+        "Bochdalek hernia is a congenital posterolateral diaphragmatic defect typically presenting with neonatal respiratory distress and pulmonary hypoplasia rather than after an adult motor vehicle collision."
+      ]
+    },
+    {
+      "t": 5,
+      "q": "A patient is admitted to the hospital after ingesting lye. The following day he complains of chest pain. His pulse is 120 bpm. On physical examination he is found to have subcutaneous crepitus on palpation. His chest X-ray shows widening of the mediastinum and a pleural effusion. What has occurred?",
+      "o": [
+        "Aortic rupture",
+        "Coagulation necrosis",
+        "Esophageal perforation",
+        "Oropharyngeal inflammation",
+        "Spontaneous pneumothorax"
+      ],
+      "a": 2,
+      "e": "Lye is a strong alkali that causes deep liquefactive necrosis (saponification of fats and protein dissolution), allowing rapid transmural destruction of the esophageal wall. Chest pain, tachycardia (120 beats per minute), cervical subcutaneous crepitus, mediastinal widening (mediastinitis), and pleural effusion the day after ingestion are classic signs of full-thickness esophageal perforation.",
+      "x": [
+        "Aortic rupture produces rapid hemorrhagic shock and mediastinal widening after deceleration trauma, not subcutaneous crepitus following alkali ingestion.",
+        "Coagulation necrosis is produced by strong acids (which form a protective eschar that limits deep penetration), whereas alkalis such as lye cause penetrating liquefactive necrosis leading to perforation.",
+        null,
+        "Isolated oropharyngeal inflammation causes drooling, odynophagia, and oral mucosal burns without mediastinal widening, pleural effusion, or subcutaneous air.",
+        "Spontaneous pneumothorax presents with sudden dyspnea and pleural air on chest X-ray, not post-caustic mediastinal widening and pleural effusion."
+      ]
+    },
+    {
+      "t": 4,
+      "q": "A 72-year-old man, a long-standing smoker, complains of progressive dysphagia with food sticking behind his mid-sternum for 3 months. The problem started with solids, but now he has difficulty with liquids. He has lost 14 kg of weight during this time. On examination the weight loss is obvious from his loose, ill-fitting clothes.",
+      "o": [
+        "Achalasia of cardia",
+        "Carcinoma of oesophagus",
+        "Diffuse oesophageal spasm",
+        "Gastro-oesophageal reflux disease (GORD)",
+        "Rolling hiatus hernia"
+      ],
+      "a": 1,
+      "e": "Elderly age (72 years), long-standing smoking, a short 3-month history of progressive solid-to-liquid dysphagia localized behind the mid-sternum, and profound rapid weight loss (14 kg) with overt cachexia are hallmark features of carcinoma of the esophagus. Mid-sternal localization in a chronic smoker points particularly to a middle-third obstructing esophageal neoplasm.",
+      "x": [
+        "Achalasia of the cardia usually affects younger adults with a protracted multi-year course, early dysphagia to liquids, and modest gradual weight loss rather than 14 kg loss in 3 months.",
+        null,
+        "Diffuse esophageal spasm causes intermittent dysphagia and intense retrosternal chest pain without progressive solid-to-liquid obstruction or severe malignant cachexia.",
+        "Gastro-oesophageal reflux disease (GORD) presents primarily with heartburn and sour regurgitation; even when complicated by a benign peptic stricture, it does not typically cause 14 kg weight loss over 3 months.",
+        "Rolling (paraesophageal) hiatal hernia causes intermittent dysphagia, postprandial fullness, or pressure symptoms without rapid cachectic weight loss."
+      ]
+    },
+    {
+      "t": 4,
+      "q": "The most common form of esophageal cancer diagnosed in the United States is:",
+      "o": [
+        "Adenocarcinoma",
+        "Squamous carcinoma",
+        "Anaplastic carcinoma",
+        "Leiomyosarcoma"
+      ],
+      "a": 0,
+      "e": "Adenocarcinoma of the distal esophagus and gastroesophageal junction is now the most common histologic type of esophageal cancer in the United States and Western countries. Its sharp rise mirrors the high prevalence of obesity, chronic gastroesophageal reflux disease, and subsequent Barrett's intestinal metaplasia.",
+      "x": [
+        null,
+        "Squamous cell carcinoma remains the most common esophageal cancer worldwide (especially in East Asia and parts of the Middle East), linked to smoking, alcohol, and dietary factors, but it has been surpassed by adenocarcinoma in the United States.",
+        "Anaplastic (undifferentiated) carcinoma of the esophagus is a rare, aggressive variant accounting for only a tiny fraction of esophageal malignancies.",
+        "Leiomyosarcoma is an exceedingly rare malignant mesenchymal tumor of the esophageal muscular wall, far less common than epithelial carcinomas (and even benign leiomyoma is uncommon)."
+      ]
+    },
+    {
+      "t": 4,
+      "q": "Squamous cell carcinomas of the esophagus most commonly occur:",
+      "o": [
+        "At the GEJ",
+        "In the cervical and upper thoracic esophagus",
+        "In the lower thoracic esophagus",
+        "Evenly distributed throughout the esophagus"
+      ],
+      "a": 1,
+      "e": "Squamous cell carcinoma (SCC) arises from native stratified squamous mucosa exposed to tobacco and alcohol carcinogens and strongly predominates over adenocarcinoma in the cervical and upper thoracic esophagus (as well as the middle third). Note that while epidemiological guidelines report the middle thoracic third (~50%) as the single most frequent anatomic site for squamous cell carcinoma overall, among these choices the cervical and upper thoracic segment best distinguishes its proximal distribution from distal adenocarcinoma.",
+      "x": [
+        "Malignancies at the gastroesophageal junction (GEJ) are predominantly adenocarcinomas arising from cardiac mucosa or Barrett's metaplasia rather than squamous cell carcinoma.",
+        null,
+        "The lower thoracic esophagus is the classic predilection site for Barrett's-associated adenocarcinoma, which accounts for the majority of distal esophageal cancers.",
+        "Esophageal squamous cell carcinoma is not evenly distributed; it clusters mainly in the middle and upper/cervical segments rather than the distal gastroesophageal junction."
+      ],
+      "tag": "guide"
+    },
+    {
+      "t": 5,
+      "q": "A 48-year-old woman has upper dysphagia to solids, atrophic glossitis, and microcytic anemia. Barium swallow shows an upper esophageal web. She is at increased long-term risk of:",
+      "o": [
+        "Esophageal squamous cell carcinoma",
+        "Barrett's esophagus",
+        "Achalasia of the cardia",
+        "Zenker's diverticulum",
+        "Paraesophageal hiatal hernia"
+      ],
+      "a": 0,
+      "e": "The classic triad of upper esophageal dysphagia (from a postcricoid mucosal web), iron-deficiency (microcytic hypochromic) anemia, and atrophic glossitis defines Plummer-Vinson (Paterson-Brown-Kelly) syndrome. Chronic iron deficiency and epithelial atrophy predispose these patients to postcricoid and cervical esophageal squamous cell carcinoma in the long term, warranting iron repletion, endoscopic dilatation for symptomatic webs, and careful surveillance.",
+      "x": [
+        null,
+        "Barrett's esophagus is distal columnar metaplasia driven by chronic gastroesophageal reflux disease, not a complication of proximal postcricoid webs in Plummer-Vinson syndrome.",
+        "Achalasia of the cardia is caused by myenteric plexus degeneration in the distal esophagus and is unrelated to iron-deficiency upper esophageal webs.",
+        "Zenker's diverticulum is a pulsion pouch through Killian's dehiscence caused by cricopharyngeal motor incoordination, not mucosal atrophy from iron deficiency.",
+        "Paraesophageal hiatal hernia is a structural diaphragmatic hiatus defect unrelated to upper esophageal webs or iron-deficiency anemia."
+      ]
+    },
+    {
+      "t": 5,
+      "q": "What is the most common cause of esophageal perforation in clinical practice?",
+      "o": [
+        "Spontaneous rupture after forceful vomiting (Boerhaave syndrome)",
+        "Iatrogenic injury during upper gastrointestinal endoscopy or dilatation",
+        "Penetrating thoracic trauma",
+        "Corrosive alkali ingestion",
+        "Foreign body impaction"
+      ],
+      "a": 1,
+      "e": "Iatrogenic instrumentation during upper gastrointestinal endoscopy — particularly therapeutic procedures such as pneumatic dilatation, stricture bougienage, or stenting — is the single most common cause of esophageal perforation. Injuries occur most frequently at physiologic sites of narrowing (especially the cricopharyngeus) or immediately proximal to an obstructing lesion.",
+      "x": [
+        "Spontaneous barogenic rupture (Boerhaave syndrome) is the second most common cause and carries a high mortality due to delayed recognition, but it is less frequent overall than iatrogenic perforation.",
+        null,
+        "Penetrating chest or neck trauma (stab or gunshot wounds) accounts for a smaller proportion of esophageal perforations compared with diagnostic and therapeutic endoscopic procedures.",
+        "Corrosive alkali ingestion can cause delayed transmural liquefactive necrosis and perforation, but it is far less common overall than endoscopic iatrogenic injury.",
+        "Impacted sharp foreign bodies (such as fish bones or dentures) can erode or perforate the esophagus at anatomic narrowings, yet they account for fewer cases than iatrogenic instrumentation."
+      ]
+    },
+    {
+      "t": 5,
+      "q": "Regarding the management of thoracic esophageal perforation, all of the following are true EXCEPT:",
+      "o": [
+        "Water-soluble contrast (Gastrografin) swallow is preferred over barium to confirm a suspected leak",
+        "Primary reinforced repair with drainage is suitable for early perforations in a healthy esophagus",
+        "Endoscopic stenting with or without cavity drainage is a primary treatment option for thoracic perforations",
+        "Barium swallow is the mandatory first-line contrast study after pneumatic dilatation to rule out perforation",
+        "Esophagectomy may be required when perforation occurs in a severely diseased or malignant esophagus"
+      ],
+      "a": 3,
+      "e": "Barium sulfate is contraindicated as the initial contrast agent when esophageal perforation is suspected (including routinely after pneumatic balloon dilatation for achalasia) because extravasated barium provokes severe, persistent granulomatous mediastinitis and obscures subsequent imaging. A water-soluble contrast agent (Gastrografin) swallow is mandatory first to detect leaks safely.",
+      "x": [
+        "True statement — water-soluble contrast (Gastrografin) is rapidly absorbed if it leaks into the mediastinum or pleura without inducing severe barium mediastinitis.",
+        "True statement — early perforations (<24 hours) with minimal contamination in a healthy esophagus are ideal candidates for debridement, primary reinforced closure (e.g., pleural or intercostal muscle flap), and wide drainage.",
+        "True statement — endoscopic covered stenting (alone or combined with thoracic/mediastinal drainage based on computed tomography findings and clinical status) is now a primary treatment option for thoracic and abdominal esophageal perforations.",
+        null,
+        "True statement — when perforation complicates a severely diseased esophagus (such as obstructing carcinoma, non-dilatable stricture, or end-stage megaesophagus), primary repair fails and esophagectomy with immediate or delayed reconstruction is indicated."
+      ]
+    }
+  ]
+}

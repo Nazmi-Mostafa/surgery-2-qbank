@@ -1,0 +1,1011 @@
+{
+  "id": "peds",
+  "title": "Pediatric Surgery",
+  "col": "#be185d",
+  "topics": [
+    "Neonatal Respiratory Distress & TEF",
+    "Pyloric Stenosis & Duodenal Atresia",
+    "Intussusception, Hirschsprung & ARM",
+    "Biliary Atresia & Choledochal Cyst",
+    "Neck Swellings, Abdominal Wall & Pediatric Hernia"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "The best time to repair congenital diaphragmatic hernia is:",
+      "o": [
+        "Prior to birth",
+        "As shortly after delivery as is feasible",
+        "Electively after extubation",
+        "After hemodynamic and respiratory stabilization",
+        "If hypoxia is worsening despite maximal support"
+      ],
+      "a": 3,
+      "e": "Congenital diaphragmatic hernia (CDH) is a physiologic emergency rather than an immediate surgical emergency because morbidity and mortality are driven by ipsilateral pulmonary hypoplasia and persistent pulmonary hypertension of the newborn. Repair is therefore deferred (typically 24–48 hours or longer) until gentle ventilation, fluid resuscitation, and vasoactive support achieve hemodynamic stability and resolve labile pulmonary hypertension.",
+      "x": [
+        "In-utero open fetal surgical repair carries prohibitive maternal and fetal morbidity without improving survival; prenatal intervention is limited to investigational fetoscopic tracheal occlusion in selected severe cases.",
+        "Operating immediately after delivery before pulmonary vascular resistance falls worsens respiratory compliance, exacerbates right-to-left shunting, and increases mortality.",
+        "Most neonates with symptomatic congenital diaphragmatic hernia require ongoing mechanical ventilation through the perioperative period and cannot be safely extubated before herniated viscera are reduced from the chest.",
+        null,
+        "Refractory hypoxia despite maximal ventilatory and medical support is an indication for extracorporeal membrane oxygenation (ECMO) stabilization, not emergency surgical repair."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final, 2026 Jul A1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "In EA & distal TEF if associated with duodenal atresia (DA), which of the following is true:",
+      "o": [
+        "DA should be performed first",
+        "Gastrostomy should be performed first",
+        "Gastric perforation does not occur",
+        "TEF should be ligated first",
+        "Upper GI intestinal contrast is essential for diagnosis"
+      ],
+      "a": 3,
+      "e": "When esophageal atresia (EA) with a distal tracheoesophageal fistula (TEF) coexists with duodenal atresia (DA), the stomach becomes a closed loop receiving continuous pressurized air from the trachea with no proximal or distal outlet. Ligating the distal tracheoesophageal fistula first is the critical initial surgical priority because it immediately halts progressive gastric overdistension, diaphragm splinting, and imminent gastric perforation while preserving effective positive-pressure lung ventilation.",
+      "x": [
+        "Attempting duodenal atresia repair before controlling the tracheoesophageal fistula leaves the airway-to-stomach leak open, risking severe intraoperative ventilation failure, acid reflux pneumonitis, and gastric rupture.",
+        "Performing an isolated decompressive gastrostomy before fistula ligation creates a low-resistance tracheocutaneous air leak that steals positive-pressure ventilation away from the lungs; gastrostomy is reserved only as a controlled salvage bridge alongside emergent fistula ligation when catastrophic gastric distension threatens rupture.",
+        "Closed-loop trapping of inspired tracheal air between the blind esophageal pouch and the obstructed duodenum creates extremely high intragastric pressure, making gastric perforation a well-recognized, life-threatening complication.",
+        null,
+        "Upper gastrointestinal (GI) contrast is unnecessary and hazardous because instilling contrast into a blind esophageal pouch risks aspiration pneumonitis; plain chest and abdominal radiographs showing a coiled orogastric tube with a classic double-bubble sign establish the dual diagnosis."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "tag": "guide",
+      "dg": "peds_gi"
+    },
+    {
+      "t": 0,
+      "q": "The most common form of esophageal atresia (EA)/fistula is:",
+      "o": [
+        "Pure EA (no fistula)",
+        "Pure H-type tracheoesophageal fistula (no atresia)",
+        "EA with distal tracheoesophageal fistula",
+        "EA with proximal tracheoesophageal fistula",
+        "EA with proximal and distal tracheoesophageal fistulas"
+      ],
+      "a": 2,
+      "e": "Gross type C—esophageal atresia (EA) with a blind proximal esophageal pouch and a distal tracheoesophageal fistula (TEF) connecting the lower esophagus to the trachea—accounts for approximately 84–86% of all cases. Because inspired air passes through the distal fistula into the stomach, plain abdominal radiographs demonstrate gastric and intestinal gas despite failure to pass an orogastric tube.",
+      "x": [
+        "Pure esophageal atresia without a fistula (Gross type A) is the second most common variant at roughly 7–8% and classically produces a completely gasless abdomen with a long esophageal gap.",
+        "Isolated H-type (or N-type) tracheoesophageal fistula without esophageal atresia (Gross type E) accounts for only about 4% of cases and often presents later in infancy with recurrent aspiration pneumonia and choking during feeds.",
+        null,
+        "Esophageal atresia with a proximal tracheoesophageal fistula alone (Gross type B) is the rarest form, representing roughly 1% of cases, and likewise yields a gasless abdomen.",
+        "Esophageal atresia with both proximal and distal tracheoesophageal fistulas (Gross type D) is uncommon, accounting for approximately 1–2% of cases."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2, 2026 May B2",
+      "hy": 1,
+      "dg": "peds_gi"
+    },
+    {
+      "t": 4,
+      "q": "A 6-month-old infant is brought by his mother with a history of a lump over the belly-button, which increases in size when the baby is crying. The most likely diagnosis is:",
+      "o": [
+        "Raspberry tumour",
+        "Epigastric hernia",
+        "Paraumbilical hernia",
+        "Umbilical hernia",
+        "None of the above"
+      ],
+      "a": 3,
+      "e": "An infantile (congenital) umbilical hernia results from delayed closure of the umbilical fascial ring after separation of the umbilical cord, producing a soft central lump directly at the umbilicus that protrudes with rises in intra-abdominal pressure such as crying or coughing. Most congenital umbilical hernias have a wide neck, rarely incarcerate, and close spontaneously by 2 years of age.",
+      "x": [
+        "A raspberry tumour (umbilical polyp) is a bright-red, moist, mucoid remnant of the vitellointestinal duct at the umbilicus that bleeds easily on contact and does not reduce or enlarge with crying.",
+        "An epigastric hernia protrudes through the linea alba in the upper midline between the xiphoid process and the umbilicus, not directly over the belly-button.",
+        "A paraumbilical hernia is an acquired hernia occurring predominantly in adults just superior or inferior to the umbilical cicatrix through a defect in the linea alba rather than through the infantile umbilical ring.",
+        null,
+        "Congenital umbilical hernia directly explains the exact central umbilical lump enlarging with crying in a 6-month-old infant."
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 2,
+      "q": "In Hirschsprung's disease, which statement is correct:",
+      "o": [
+        "Antenatal US shows polyhydramnios",
+        "It is a part of other anomalies known as VATER syndrome",
+        "Presents with neonatal abdominal distention & delayed passage of meconium",
+        "Presents with non-bile-stained vomiting",
+        "Presents with excessive salivation",
+        "Presents with crampy abdominal pain and palpable abdominal mass"
+      ],
+      "a": 2,
+      "e": "Hirschsprung's disease (aganglionic megacolon) results from failed craniocaudal migration of neural crest cells, leaving the distal rectum and variable colon devoid of Auerbach's and Meissner's plexus ganglion cells. Tonic contraction of the aganglionic distal segment causes functional lower intestinal obstruction, classically presenting with delayed passage of meconium beyond the first 24–48 hours of life and progressive neonatal abdominal distention.",
+      "x": [
+        "Antenatal ultrasound (US) showing polyhydramnios indicates proximal gastrointestinal obstruction (such as esophageal or duodenal atresia) impairing fetal swallowing of amniotic fluid, not distal colonic aganglionosis.",
+        "Vertebral, anal, tracheoesophageal, and renal (VATER/VACTERL) association accompanies esophageal atresia and anorectal malformations, whereas Hirschsprung's disease is linked to trisomy 21 (Down syndrome) and RET proto-oncogene mutations.",
+        null,
+        "Non-bile-stained projectile vomiting characterizes obstruction proximal to the ampulla of Vater—classic for infantile hypertrophic pyloric stenosis—whereas distal obstruction in Hirschsprung's disease causes bilious vomiting.",
+        "Excessive salivation and frothy drooling from birth are the hallmark presentation of esophageal atresia due to inability to swallow saliva past the blind upper pouch.",
+        "Paroxysmal crampy abdominal pain with a palpable sausage-shaped abdominal mass is the classic clinical presentation of ileocolic intussusception in older infants (6–36 months)."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "The most diagnostic investigation in Hirschsprung's disease is:",
+      "o": [
+        "Rectal biopsy",
+        "Barium enema",
+        "Abdominal ultrasonography",
+        "Plain X-ray",
+        "Digital rectal examination"
+      ],
+      "a": 0,
+      "e": "Rectal biopsy (typically suction rectal biopsy in neonates or full-thickness biopsy in older children) is the definitive gold-standard diagnostic test for Hirschsprung's disease. Histopathology confirms the diagnosis by demonstrating complete absence of ganglion cells in the submucosal (Meissner's) and myenteric (Auerbach's) plexuses along with hypertrophied extrinsic nerve fibers and increased acetylcholinesterase staining.",
+      "x": [
+        null,
+        "A contrast (barium) enema is a valuable screening study that may reveal a narrowed aganglionic rectum, funnel-shaped transition zone, and 24-hour contrast retention, but it can appear normal in newborns or total colonic aganglionosis and cannot replace tissue confirmation.",
+        "Abdominal ultrasonography cannot visualize enteric ganglion cells and is not used to diagnose Hirschsprung's disease; it is the test of choice for intussusception and pyloric stenosis.",
+        "Plain abdominal X-ray shows nonspecific distal bowel obstruction with dilated colonic loops and paucity of pelvic gas, which cannot distinguish Hirschsprung's disease from meconium plug syndrome or ileal atresia.",
+        "Digital rectal examination reveals a tight anal canal, an empty rectum, and a characteristic explosive gush of gas and stool on withdrawal ('blast sign'), providing a useful clinical clue rather than definitive confirmation."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2, 2024 Nov A1, 2025 Feb B2, 2026 A2",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Definitive treatment of Infantile (Idiopathic) Hypertrophic Pyloric Stenosis:",
+      "o": [
+        "Conservative management",
+        "Pyloromyotomy",
+        "Pyloroplasty",
+        "Gastrojejunostomy",
+        "Balloon dilatation"
+      ],
+      "a": 1,
+      "e": "Following preoperative intravenous fluid resuscitation and correction of hypochloremic, hypokalemic metabolic alkalosis, Ramstedt's extramucosal pyloromyotomy is the definitive curative treatment for infantile hypertrophic pyloric stenosis (IHPS). Dividing the hypertrophied circular muscle fibers longitudinally along the relatively avascular anterosuperior aspect of the pylorus until the intact mucosa bulges relieves gastric outlet obstruction permanently.",
+      "x": [
+        "Conservative medical management (such as atropine therapy) is ineffective as standard definitive treatment and risks prolonged starvation, aspiration, and severe electrolyte derangements.",
+        null,
+        "Pyloroplasty (such as Heineke-Mikulicz repair) enters the full-thickness lumen of the gastroduodenal wall and is used for adult peptic ulcer disease or gastric drainage after vagotomy, not infantile pyloric stenosis.",
+        "Gastrojejunostomy bypasses the duodenum and is reserved for irresectable adult gastric outlet obstruction (e.g., malignancy or chronic cicatricial peptic stenosis), carrying unacceptable ulcerogenic and nutritional complications in infants.",
+        "Endoscopic balloon dilatation fails to durably split the dense, concentric muscular hypertrophy of infantile pyloric stenosis and carries high rates of recurrence and duodenal perforation."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1",
+      "hy": 1,
+      "dg": "peds_gi"
+    },
+    {
+      "t": 2,
+      "q": "Contraindications of pneumatic reduction in an infant suspected to have intussusception include the following:",
+      "o": [
+        "Repetitive attacks of colics",
+        "Passage of red currant jelly stools",
+        "Air under diaphragm in abdominal X-ray",
+        "Palpable sausage-shaped mass",
+        "Constipation",
+        "Visible viable intussusceptum coming out from the anus"
+      ],
+      "a": 2,
+      "e": "Free air under the diaphragm on an abdominal radiograph indicates intestinal perforation with pneumoperitoneum. Insufflating pressurized air rectally in a perforated bowel forces enteric contents into the peritoneal cavity and worsens tension pneumoperitoneum and fecal peritonitis, so immediate surgical exploration is required instead.",
+      "x": [
+        "Intermittent drawing-up colicky pain every 15–30 minutes is the classic early presentation and does not preclude non-operative reduction.",
+        "Red currant jelly stools reflect mucosal venous congestion and sloughing, which alone is not an absolute contraindication unless accompanied by peritonitis, shock, or perforation.",
+        null,
+        "A palpable sausage-shaped abdominal mass is a standard diagnostic sign of ileocolic intussusception, not a contraindication to enema reduction.",
+        "Constipation reflects luminal obstruction by the intussusceptum and resolves once pneumatic reduction succeeds.",
+        "Prolapse of a viable intussusceptum through the anus indicates a long intussusception but is not itself a contraindication if the bowel is viable and the infant is stable without peritonitis."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "dg": "peds_gi"
+    },
+    {
+      "t": 2,
+      "q": "First line of management of intussusception:",
+      "o": [
+        "Air or contrast reduction enema",
+        "Surgical exploration",
+        "Admission under observation",
+        "Laparoscopic exploration",
+        "Antibiotics only"
+      ],
+      "a": 0,
+      "e": "In a hemodynamically stable infant without signs of peritonitis or bowel perforation, non-operative pneumatic (air) or hydrostatic (saline/water-soluble contrast) reduction enema under fluoroscopic or ultrasound guidance is the first-line treatment after intravenous fluid resuscitation. Controlled retrograde intraluminal pressure gently pushes the invaginated intussusceptum back through the ileocecal valve with high success rates (80–90%) and avoids laparotomy.",
+      "x": [
+        null,
+        "Immediate surgical exploration is reserved for unstable patients, suspected bowel gangrene or perforation (pneumoperitoneum/peritonitis), pathological lead points in older children, or failure of non-operative enema reduction.",
+        "Simple observation without reduction allows persistent mesenteric venous compression to progress rapidly from bowel edema to transmural ischemia, necrosis, and perforation.",
+        "Laparoscopic exploration is an operative option after failed enema reduction or in suspected lead points, not first-line therapy for uncomplicated ileocolic intussusception.",
+        "Antibiotics alone do not relieve the mechanical telescoping of the intestine and serve only as perioperative prophylaxis prior to reduction or laparotomy."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "Most common cause of intussusception in infants:",
+      "o": [
+        "Meckel's diverticulum",
+        "Idiopathic",
+        "Acute appendicitis",
+        "Submucous polyp",
+        "Submucous lipoma"
+      ],
+      "a": 1,
+      "e": "Approximately 75–90% of intussusception cases in infants (peak age 6–36 months) are idiopathic, with no discrete structural neoplasm or congenital anomaly identified. Most idiopathic episodes are triggered by lymphoid hyperplasia of Peyer's patches in the terminal ileum following an antecedent viral upper respiratory or enteric infection, which acts as a transient functional lead point.",
+      "x": [
+        "Meckel's diverticulum is the most common pathologic lead point in pediatric intussusception (especially in children older than 2–3 years), but pathologic lead points together account for only a minority of infantile cases.",
+        null,
+        "Acute appendicitis is an uncommon pathologic lead point for intussusception and typically affects older children rather than infants.",
+        "Submucous intestinal polyps (such as juvenile or Peutz-Jeghers polyps) represent rare pathologic lead points more typical of older children.",
+        "Submucous lipoma is a classic benign lead point causing intussusception in adults, not infants."
+      ],
+      "p": 1,
+      "s": "2025 May B1"
+    },
+    {
+      "t": 2,
+      "q": "Classical triad of intussusception is:",
+      "o": [
+        "Currant jelly stools, vomiting, abdominal distension",
+        "Abdominal pain, mass, jaundice",
+        "Constipation, vomiting, abdominal distension",
+        "Currant jelly stools, vomiting, diarrhea",
+        "Currant jelly stools, vomiting, fever"
+      ],
+      "a": 0,
+      "e": "Telescoping of the proximal bowel (intussusceptum) into the distal bowel (intussuscipiens) drags the mesentery inward, obstructing venous outflow and causing mucosal sloughing mixed with mucus (red currant jelly stools) alongside progressive mechanical obstruction marked by vomiting and abdominal distension. Clinically, these features typically follow intermittent drawing-up colicky abdominal pain and a right-sided sausage-shaped mass.",
+      "x": [
+        null,
+        "Abdominal pain, a palpable right upper quadrant mass, and jaundice constitute the classic clinical triad of a choledochal cyst, not intussusception.",
+        "Constipation, vomiting, and abdominal distension describe nonspecific mechanical intestinal obstruction without the hallmark mucosal hemorrhage (currant jelly stools) of intussusception.",
+        "Intussusception produces mechanical obstruction with mucoid bloody stools rather than watery diarrhea, which favors infectious gastroenteritis.",
+        "Fever is a late warning sign suggesting bowel ischemia, necrosis, or perforation rather than a component of the classic presenting triad."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final, 2026 Feb B1",
+      "hy": 1,
+      "dg": "peds_gi"
+    },
+    {
+      "t": 2,
+      "q": "Which of the following anomalies occurs with anorectal malformations (anorectal atresia)?",
+      "o": [
+        "TEF",
+        "Cleft lip",
+        "CDH",
+        "HD",
+        "DA"
+      ],
+      "a": 0,
+      "e": "Anorectal malformations (ARM) frequently occur as part of the vertebral, anal, cardiac, tracheoesophageal, renal, and limb (VACTERL) association caused by an early embryonic mesodermal developmental field defect. Consequently, every newborn with anorectal atresia must be actively screened for tracheoesophageal fistula (TEF) along with sacral/vertebral, cardiac, renal, and radial limb anomalies.",
+      "x": [
+        null,
+        "Cleft lip results from failed fusion of the maxillary and medial nasal prominences and is not a defining component of the VACTERL spectrum associated with anorectal malformations.",
+        "Congenital diaphragmatic hernia (CDH) results from failed closure of the pleuroperitoneal canal and is not part of the classic VACTERL association with anorectal atresia.",
+        "Hirschsprung's disease (HD) is a neurocristopathy strongly linked to trisomy 21 and RET mutations rather than a standard structural association of anorectal malformations.",
+        "Duodenal atresia (DA) is classically associated with trisomy 21 (Down syndrome) and annular pancreas rather than being a core VACTERL component alongside anorectal malformations."
+      ],
+      "p": 1,
+      "s": "2024 May B1"
+    },
+    {
+      "t": 3,
+      "q": "The first-line surgical intervention for biliary atresia:",
+      "o": [
+        "Choledochoduodenostomy",
+        "Kasai procedure",
+        "Choledochojejunostomy",
+        "Duodenoduodenostomy",
+        "None of the above"
+      ],
+      "a": 1,
+      "e": "Biliary atresia causes progressive inflammatory obliteration of the entire extrahepatic biliary tree, leaving no patent extrahepatic duct suitable for standard duct-to-bowel anastomosis. The Kasai procedure (hepatoportoenterostomy)—performed ideally before 60 days of life—excises the fibrotic extrahepatic biliary remnant flush with the porta hepatis and anastomoses a Roux-en-Y jejunal limb directly to the transected portal plate so microscopic bile ductules can drain into the intestine.",
+      "x": [
+        "Choledochoduodenostomy requires a dilated, patent common bile duct (such as in adult choledocholithiasis or distal benign stricture), which is absent in biliary atresia.",
+        null,
+        "Choledochojejunostomy likewise relies on an intact, patent extrahepatic bile duct and cannot bypass complete extrahepatic ductal obliteration.",
+        "Duodenoduodenostomy (Kimura diamond-shaped anastomosis) is the surgical repair for congenital duodenal atresia, not biliary atresia.",
+        "The Kasai hepatoportoenterostomy is the established first-line surgical intervention, with liver transplantation reserved for failed drainage or progressive biliary cirrhosis."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1, 2026 A2",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "A patient is known to have a choledochal cyst with extrahepatic dilatation. The next step is:",
+      "o": [
+        "Cholecystectomy and complete excision of the cyst",
+        "Choledochostomy (cholecystectomy), complete excision of the cyst, and hepaticojejunostomy",
+        "Liver transplant",
+        "Kasai procedure",
+        "Cholecystectomy and hepaticojejunostomy"
+      ],
+      "a": 1,
+      "e": "Extrahepatic choledochal cysts (most commonly Todani type I fusiform dilatation) arise from an anomalous pancreaticobiliary junction that allows pancreatic enzyme reflux, chronic biliary inflammation, stasis, and a high lifelong risk of cholangiocarcinoma. Definitive management therefore requires cholecystectomy, complete excision of the entire dilated cyst wall down to the pancreatic duct junction, and bilioenteric reconstruction via a Roux-en-Y hepaticojejunostomy.",
+      "x": [
+        "Excising the gallbladder and extrahepatic choledochal cyst without constructing a hepaticojejunostomy leaves the proximal hepatic ducts disconnected with no biliary drainage into the gastrointestinal tract.",
+        null,
+        "Liver transplantation is unnecessary for isolated extrahepatic choledochal cysts and is reserved only for diffuse unresectable intrahepatic disease (Caroli disease, Todani type V) complicated by recurrent cholangitis or secondary biliary cirrhosis.",
+        "The Kasai hepatoportoenterostomy is designed for obliterated extrahepatic ducts in neonatal biliary atresia, whereas choledochal cyst patients have a patent proximal common hepatic duct suitable for formal hepaticojejunostomy.",
+        "Performing cholecystectomy and hepaticojejunostomy without completely excising the cyst wall leaves abnormal dysplastic biliary mucosa behind, resulting in persistent bile stasis, recurrent cholangitis, stone formation, and high risk of cholangiocarcinoma."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final"
+    },
+    {
+      "t": 3,
+      "q": "The most common cause of direct hyperbilirubinemia in the first 3 months of life is:",
+      "o": [
+        "Spherocytosis",
+        "Biliary atresia",
+        "Choledochal cyst",
+        "Alpha-1 antitrypsin deficiency",
+        "The inspissated bile syndrome"
+      ],
+      "a": 1,
+      "e": "Biliary atresia is the leading cause of persistent direct (conjugated) hyperbilirubinemia during the first 3 months of life, affecting roughly 1 in 18,000 live births with a female predominance. Progressive fibro-inflammatory obliteration of the extrahepatic bile ducts blocks excretion of conjugated bilirubin into the duodenum, causing conjugated bilirubin to accumulate in serum (typically 50–80% of total bilirubin) and spill into the urine.",
+      "x": [
+        "Hereditary spherocytosis causes extravascular hemolysis with elevated unconjugated (indirect) hyperbilirubinemia rather than obstructive direct hyperbilirubinemia.",
+        null,
+        "Choledochal cyst can cause neonatal obstructive jaundice, but it is considerably less frequent than biliary atresia and demonstrates cystic biliary dilatation rather than ductal obliteration on ultrasound.",
+        "Alpha-1 antitrypsin deficiency is the most common genetic metabolic cause of neonatal cholestasis, yet overall it is less common than biliary atresia and must be excluded biochemically before surgery.",
+        "Inspissated bile syndrome is an uncommon, usually transient cholestasis following severe hemolysis, total parenteral nutrition, or cystic fibrosis rather than the leading cause of neonatal direct hyperbilirubinemia."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1, 2026 Feb B1",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "A 6-week-old newborn presents with persistent jaundice, dark urine, and pale stools. What is the most common cause?",
+      "o": [
+        "Spherocytosis",
+        "Biliary atresia",
+        "Choledochal cyst",
+        "Alpha-1 antitrypsin deficiency",
+        "The inspissated bile syndrome"
+      ],
+      "a": 1,
+      "e": "Persistent conjugated jaundice extending past 2 weeks of age accompanied by pale acholic stools (absence of stercobilinogen entering the gut) and dark urine (renal excretion of water-soluble conjugated bilirubin) is the classic presentation of biliary atresia, the commonest surgical cause of neonatal cholestasis in the first 3 months of life. Early recognition at 6 weeks is critical so intraoperative cholangiography and a Kasai hepatoportoenterostomy can be completed before 60 days of age.",
+      "x": [
+        "Hereditary spherocytosis produces unconjugated hemolytic jaundice with normal pigmented stools and no bilirubinuria because unconjugated bilirubin is albumin-bound and not filtered by the kidneys.",
+        null,
+        "Choledochal cyst occasionally presents in infancy with obstructive jaundice and acholic stools, but it is far less common than biliary atresia and usually presents later with pain, mass, and jaundice.",
+        "Alpha-1 antitrypsin deficiency causes neonatal hepatocellular cholestasis, but it is much less prevalent than biliary atresia as a cause of persistent 6-week cholestatic jaundice.",
+        "Inspissated bile syndrome causes transient biliary sludging secondary to severe hemolysis or prolonged parenteral nutrition and is far less common than biliary atresia."
+      ],
+      "p": 1,
+      "s": "2025 May B1, 2026 Feb B1",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Characteristic sign for duodenal atresia:",
+      "o": [
+        "Triple bubble sign",
+        "Double bubble sign",
+        "Multiple air-fluid levels",
+        "No aeration in abdominal X-rays",
+        "Full intestinal aeration"
+      ],
+      "a": 1,
+      "e": "Complete congenital duodenal atresia prevents swallowed air from passing beyond the proximal duodenum. An erect plain abdominal radiograph therefore shows two distinct air-fluid collections—the distended stomach on the left and the dilated proximal duodenal bulb on the right (the classic 'double bubble' sign)—with complete absence of distal bowel gas.",
+      "x": [
+        "A triple bubble sign reflects dilation of the stomach, duodenum, and proximal jejunum, which is characteristic of proximal jejunal atresia rather than duodenal atresia.",
+        null,
+        "Multiple air-fluid levels across dilated loops indicate distal small bowel (ileal) atresia or lower intestinal obstruction such as Hirschsprung's disease.",
+        "Complete absence of abdominal aeration (gasless abdomen) is characteristic of pure esophageal atresia without a distal tracheoesophageal fistula.",
+        "Full intestinal aeration throughout the small and large bowel rules out complete congenital duodenal atresia."
+      ],
+      "p": 1,
+      "s": "2024 May B1",
+      "hy": 1,
+      "dg": "peds_gi"
+    },
+    {
+      "t": 1,
+      "q": "Treatment of duodenal atresia is:",
+      "o": [
+        "Gastrojejunostomy",
+        "Duodenoduodenostomy",
+        "Duodenojejunostomy",
+        "Duodenoplasty"
+      ],
+      "a": 1,
+      "e": "After nasogastric decompression, fluid resuscitation, and screening for associated anomalies (particularly congenital heart defects), the gold-standard surgical repair for duodenal atresia is a Kimura diamond-shaped side-to-side duodenoduodenostomy. Anastomosing a transverse incision in the dilated proximal duodenum to a longitudinal incision in the collapsed distal duodenum creates a wide, physiologically aligned stoma that promotes rapid return of gastric emptying.",
+      "x": [
+        "Gastrojejunostomy bypasses the entire duodenum, impairs physiological duodenal signaling, and carries high risks of marginal peptic ulceration and blind-loop stasis in infants.",
+        null,
+        "Duodenojejunostomy is only a secondary alternative when mobilization of the distal duodenum is impossible, because it has higher rates of anastomotic dysfunction, blind-loop syndrome, and marginal ulceration than duodenoduodenostomy.",
+        "Simple duodenoplasty (web excision or tapering alone) is insufficient for complete atretic disruption and risks injuring the closely adjacent ampulla of Vater."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2"
+    },
+    {
+      "t": 1,
+      "q": "A mother who suffered from polyhydramnios has given birth to a baby who has Down syndrome. The baby has bilious vomiting. The plain abdominal X-ray shows a 'double-bubble' appearance, and the condition was suspected on prenatal ultrasound. Diagnosis is:",
+      "o": [
+        "IHPS",
+        "Jejunal atresia",
+        "Hirschsprung's disease",
+        "Infantile intussusception",
+        "Duodenal atresia"
+      ],
+      "a": 4,
+      "e": "Duodenal atresia arises from failure of embryonic vacuolization and recanalization of the solid duodenal cord around weeks 8–10 of gestation and is strongly associated with trisomy 21 (Down syndrome, ~30% of cases). Because ~85% of duodenal atresias lie distal to the ampulla of Vater, affected newborns present with maternal polyhydramnios, early bilious vomiting, and the pathognomonic radiographic double-bubble sign with absent distal gas.",
+      "x": [
+        "Infantile hypertrophic pyloric stenosis (IHPS) presents later (3–6 weeks of age) with non-bilious projectile vomiting and a single dilated gastric bubble without polyhydramnios or Down syndrome association.",
+        "Jejunal atresia results from an in-utero mesenteric vascular accident rather than Down syndrome and produces a triple-bubble or multiple dilated proximal small bowel loops on X-ray.",
+        "Hirschsprung's disease presents with delayed meconium passage and generalized colonic distension with multiple distal air-fluid levels rather than maternal polyhydramnios and a double-bubble sign.",
+        "Infantile intussusception occurs predominantly between 6 and 36 months of age with intermittent colic and red currant jelly stools, not at birth with a double-bubble radiograph.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Feb B2, 2026 Jul A1",
+      "hy": 1,
+      "dg": "peds_gi"
+    },
+    {
+      "t": 1,
+      "q": "A mother who suffered from polyhydramnios has given birth to a baby who has Down syndrome. The baby has bilious vomiting. The condition was suspected on prenatal ultrasound. Diagnosis is:",
+      "o": [
+        "IHPS",
+        "Jejunal atresia",
+        "Hirschsprung's disease",
+        "Infantile intussusception",
+        "Duodenal atresia"
+      ],
+      "a": 4,
+      "e": "The classic combination of maternal polyhydramnios (impaired fetal swallowing of amniotic fluid due to high gastrointestinal obstruction), Down syndrome (trisomy 21, present in roughly one-third of cases), prenatal ultrasound detection, and neonatal bilious vomiting establishes post-ampullary duodenal atresia. Complete obstruction distal to the ampulla of Vater allows bile to mix with gastric secretions while preventing distal passage.",
+      "x": [
+        "Infantile hypertrophic pyloric stenosis (IHPS) is an acquired postnatal hypertrophy presenting at 3–6 weeks with non-bilious vomiting, so it is neither detected on prenatal ultrasound nor linked to polyhydramnios.",
+        "Jejunal atresia stems from a localized fetal mesenteric ischemic event rather than trisomy 21 and typically presents with greater abdominal distension and multiple dilated bowel loops.",
+        "Hirschsprung's disease can occur in Down syndrome (~5%), but it causes low colonic obstruction with delayed meconium passage and generalized distension rather than maternal polyhydramnios detected antenatally.",
+        "Infantile intussusception is an acquired post-neonatal emergency peaking at 6–36 months of age, not a congenital anomaly seen on prenatal ultrasound.",
+        null
+      ],
+      "p": 1,
+      "s": "2026 May B2",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Newborn presented with bilious vomiting since day 1 with gastric distension:",
+      "o": [
+        "IHPS",
+        "Duodenal atresia",
+        "TEF",
+        "Malrotation"
+      ],
+      "a": 1,
+      "e": "Immediate onset of bilious vomiting from the first day of life accompanied by isolated upper abdominal (gastric) distension and a flat lower abdomen is the hallmark presentation of post-ampullary duodenal atresia. Because complete obstruction sits just distal to the ampulla of Vater, bile refluxes into the stomach immediately while air and fluid accumulate solely within the stomach and proximal duodenum.",
+      "x": [
+        "Infantile hypertrophic pyloric stenosis (IHPS) presents at 3–6 weeks of age—not day 1—with strictly non-bilious projectile vomiting because the obstruction is proximal to the ampulla of Vater.",
+        null,
+        "Esophageal atresia with tracheoesophageal fistula (TEF) presents from birth with frothy drooling, choking, and cyanosis during feeds rather than isolated bilious vomiting.",
+        "Intestinal malrotation with midgut volvulus typically presents days to weeks after birth with acute sudden-onset bilious emesis progressing rapidly to bowel ischemia, bloody stools, and cardiovascular collapse rather than simple isolated day-1 gastric distension."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "A 6-month-old boy has been diagnosed as having a reducible congenital inguinal hernia. There are no features of obstruction. The best management is:",
+      "o": [
+        "Observation and hernia repair at the age of 2 years",
+        "Emergency hernia repair (the patient shouldn't be sent back home with an unrepaired hernia)",
+        "Elective hernia repair at the earliest convenient list without using mesh",
+        "Elective hernia repair at the earliest convenient list, with the use of non-absorbable mesh",
+        "Elective hernia surgery at the earliest convenient list with the use of absorbable mesh"
+      ],
+      "a": 2,
+      "e": "Congenital pediatric inguinal hernias result from a patent processus vaginalis, never close spontaneously, and carry a high risk of incarceration during the first year of life. Because the hernia is currently reducible without obstruction, prompt elective herniotomy (high ligation of the sac alone without mesh) on the earliest convenient operating list prevents future strangulation while avoiding the unnecessary risks of emergency surgery.",
+      "x": [
+        "Deferring repair until age 2 years (appropriate for an uncomplicated umbilical hernia or simple hydrocele) exposes the infant to an unacceptable risk of bowel or testicular incarceration.",
+        "Immediate emergency surgery is required only for an irreducible, obstructed, or strangulated hernia; a freely reducible hernia is safely scheduled on the next elective pediatric list.",
+        null,
+        "Non-absorbable prosthetic mesh is contraindicated in infants because the posterior inguinal wall is anatomically intact and a rigid mesh impairs growth, causes chronic inflammation, and risks vas deferens injury.",
+        "Absorbable mesh is likewise unnecessary in pediatric congenital indirect hernias because simple high ligation of the patent processus vaginalis (herniotomy) suffices to cure the defect."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "Isolated lateral neck swellings include which of the following?",
+      "o": [
+        "Thyroid isthmus cyst",
+        "Thyroglossal duct cyst",
+        "Pharyngeal pouch",
+        "Branchial arch cyst",
+        "Submental dermoid cyst"
+      ],
+      "a": 3,
+      "e": "A branchial arch (cleft) cyst—most commonly derived from an un-obliterated second branchial cleft remnant—characteristically presents as a smooth, painless, fluctuant isolated lateral neck swelling along the anterior border of the sternocleidomastoid muscle at the junction of its upper and middle thirds. Its thick turbid fluid contains squamous epithelial debris and cholesterol crystals.",
+      "x": [
+        "A thyroid isthmus cyst sits directly in the anterior midline of the neck over the second to fourth tracheal rings and moves upward with swallowing.",
+        "A thyroglossal duct cyst is the most common congenital midline anterior neck mass, characteristically elevating with both swallowing and tongue protrusion.",
+        "A pharyngeal pouch (Zenker's diverticulum) is an acquired pulsion diverticulum of older adults originating in the posterior midline at Killian's dehiscence that only secondarily bulges toward the left side with dysphagia and gurgling regurgitation, not a classic isolated congenital lateral neck cyst.",
+        null,
+        "A submental dermoid cyst is a benign midline anterior neck swelling situated beneath the chin between the anterior bellies of the digastric muscles."
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 4,
+      "q": "Branchial cleft remnants most often present with which of the following problems?",
+      "o": [
+        "Airway obstruction",
+        "Hemorrhage",
+        "Malignant degeneration",
+        "Pain",
+        "Lateral neck swelling or discharge"
+      ],
+      "a": 4,
+      "e": "Branchial cleft anomalies (most frequently second branchial cleft remnants) present clinically according to their embryologic completeness: branchial cysts manifest as a painless lateral neck swelling at the anterior border of the sternocleidomastoid muscle, whereas branchial sinuses and fistulas present with persistent mucoid or purulent discharge from a pinpoint cutaneous opening along the lower third of the anterior sternocleidomastoid border.",
+      "x": [
+        "Airway obstruction is rare in branchial cleft anomalies and is far more typical of large cervical cystic hygromas, neck teratomas, or massive retrosternal goiters.",
+        "Spontaneous hemorrhage is not a typical presentation of branchial cleft remnants, though carotid vessels lie closely adjacent and must be protected during surgical excision.",
+        "True primary branchiogenic carcinoma is exceedingly rare; adult lateral neck cystic lesions initially suspected to be branchial cysts must be carefully evaluated to exclude cystic lymph node metastasis from occult oropharyngeal squamous cell carcinoma.",
+        "Branchial cysts are characteristically painless unless they become secondarily infected, which is not their usual initial presentation.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Mar B2"
+    },
+    {
+      "t": 4,
+      "q": "Orchiopexy for undescended testes is done ideally at what age?",
+      "o": [
+        "At birth",
+        "Before 6 months of age",
+        "Between 6 months and 9 months of age",
+        "Between 1-2 years of age",
+        "Between 2-3 years of age",
+        "At 4-5 years of age",
+        "At puberty"
+      ],
+      "a": 2,
+      "e": "Spontaneous descent of an undescended testis driven by the postnatal gonadotropin surge rarely occurs after 6 months of age, while prolonged exposure to higher extra-scrotal temperatures initiates progressive germ-cell degeneration between 6 and 12 months. Performing orchiopexy between 6 and 9 months of age (ideally completed by 12 months, and no later than 18 months per international urology guidelines) maximizes future spermatogenic potential, facilitates scrotal cancer surveillance, and avoids early neonatal anesthetic risk.",
+      "x": [
+        "Operating at birth is premature because many congenitally undescended testes (especially in preterm infants) descend spontaneously during the first 3–6 months of life and neonatal anesthesia carries higher morbidity.",
+        "Operating before 6 months of age does not allow adequate time for spontaneous descent during the physiological postnatal androgen surge.",
+        null,
+        "Waiting until 1–2 years of age exceeds the optimal 6–12-month window and permits avoidable thermal injury to developing spermatogonia.",
+        "Delaying surgery to 2–3 years of age results in measurable germ-cell depletion and worsened fertility outcomes.",
+        "Waiting until 4–5 years of age causes substantial seminiferous tubular atrophy and compromises long-term fertility.",
+        "Operating at puberty fails to salvage spermatogenesis and loses the reduction in relative testicular cancer risk achieved by prepubertal orchiopexy."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Which of the following is true regarding Bochdalek type of congenital diaphragmatic hernia (CDH)?",
+      "o": [
+        "Urgent surgical repair is indicated upon diagnosis.",
+        "Associated pulmonary hypoplasia leads to hypocarbia.",
+        "Most defects are on the right.",
+        "Pulmonary hypertension is a prominent feature.",
+        "The diaphragmatic defect is anteromedial."
+      ],
+      "a": 3,
+      "e": "In posterolateral Bochdalek congenital diaphragmatic hernia (CDH), herniated abdominal viscera compress the developing fetal lungs, producing ipsilateral pulmonary hypoplasia, reduced pulmonary vascular cross-sectional area, and muscular hyperplasia of pulmonary arterioles. The resulting severe persistent pulmonary hypertension drives right-to-left shunting across the ductus arteriosus and foramen ovale, which is the primary determinant of morbidity and mortality.",
+      "x": [
+        "Congenital diaphragmatic hernia is a physiologic emergency rather than an immediate surgical emergency; repair is delayed until hemodynamic and respiratory stabilization reduces pulmonary vascular resistance.",
+        "Pulmonary hypoplasia impairs alveolar gas exchange and ventilation, leading to carbon dioxide retention (hypercarbia) and respiratory acidosis rather than hypocarbia.",
+        "Approximately 80–85% of Bochdalek hernias occur on the left side because the liver acts as an anatomical barrier protecting the right pleuroperitoneal canal.",
+        null,
+        "An anteromedial retrosternal diaphragmatic defect characterizes a Morgagni hernia, whereas Bochdalek defects are posterolateral due to failed closure of the pleuroperitoneal canal."
+      ],
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A newborn is in severe respiratory distress and has a markedly scaphoid abdomen. Which of the following is true regarding this condition?",
+      "o": [
+        "A chest tube should be promptly placed.",
+        "The patient should be ventilated with bag-mask ventilation.",
+        "Overall survival is about 50%.",
+        "Ventilation with high-frequency oscillation is contraindicated.",
+        "Urgent thoracotomy is required."
+      ],
+      "a": 2,
+      "e": "Severe neonatal respiratory distress paired with a markedly scaphoid abdomen is the classic presentation of congenital diaphragmatic hernia (CDH), as abdominal viscera herniate into the hemithorax and compress the developing lungs. Accounting for all affected fetuses and severe pulmonary hypoplasia (including prenatally diagnosed losses), overall survival is historically around 50%, though survival among live-born infants reaching specialized centers with gentle ventilation and extracorporeal membrane oxygenation (ECMO) approaches 70–80%.",
+      "x": [
+        "Inserting a chest tube before excluding intrathoracic bowel can perforate herniated stomach or intestine (which mimic cystic air spaces or pneumothorax on chest radiograph) and worsen mediastinal shift.",
+        "Bag-mask positive-pressure ventilation is strictly contraindicated because it forces air into the intrathoracic stomach and bowel, causing catastrophic compression of the hypoplastic lungs; immediate endotracheal intubation and orogastric decompression are required.",
+        null,
+        "High-frequency oscillatory ventilation (HFOV) is not contraindicated and is frequently employed as lung-protective rescue ventilation to limit barotrauma while achieving permissive hypercapnia.",
+        "Urgent surgical repair is contraindicated prior to cardiorespiratory stabilization, and the standard operative exposure is an abdominal subcostal incision rather than an urgent thoracotomy."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "A full-term baby is born with drooling, coughing, and cyanosis after the first feeding, but these resolve quickly and spontaneously. The next step in management should be:",
+      "o": [
+        "Immediate intubation",
+        "Placement of orogastric tube",
+        "Two-view abdominal X-ray",
+        "Two-view chest X-ray",
+        "Upper gastrointestinal (UGI) contrast series"
+      ],
+      "a": 1,
+      "e": "Excessive frothy salivation (drooling) followed by coughing, choking, and transient cyanosis on the first feed is the classic presentation of esophageal atresia (EA). Gently advancing a radiopaque orogastric tube is the immediate next diagnostic step: in esophageal atresia the tube meets firm resistance at roughly 9–11 cm from the gums and is subsequently seen coiled in the blind upper esophageal pouch on a plain chest and abdominal radiograph.",
+      "x": [
+        "Because the infant's cyanosis and coughing resolved spontaneously and the airway is stable, immediate endotracheal intubation is unnecessary and risks inflating the stomach through a distal tracheoesophageal fistula.",
+        null,
+        "Obtaining an abdominal X-ray before placing a radiopaque orogastric tube misses the key diagnostic sign of tube coiling in the upper esophageal pouch, though a combined chest-abdomen film after tube insertion confirms both the pouch level and presence of distal gastric gas.",
+        "A standalone two-view chest X-ray without prior orogastric tube placement cannot reliably localize the blind proximal esophageal pouch.",
+        "An upper gastrointestinal (UGI) contrast series is contraindicated in suspected esophageal atresia because contrast instilled into the blind pouch spills directly into the trachea, causing severe aspiration pneumonitis."
+      ],
+      "dg": "peds_gi"
+    },
+    {
+      "t": 4,
+      "q": "Which of the following statements about inguinoscrotal swellings is false?",
+      "o": [
+        "A hydrocele is a patent processus vaginalis, as is a hernia.",
+        "Hernia is always indirect.",
+        "In incarcerated hernia, reduction should be attempted by taxis followed by operation 24 hours later.",
+        "A hydrocele always needs an operation."
+      ],
+      "a": 3,
+      "e": "Congenital pediatric hydroceles do not always require an operation because roughly 90–95% resolve spontaneously during the first 12–18 months of life as the narrow processus vaginalis obliterates and trapped fluid is resorbed. Surgical ligation is indicated only if a communicating hydrocele persists beyond 12–18 months of age or cannot be reliably differentiated from an inguinal hernia.",
+      "x": [
+        "True statement — both congenital hydroceles and pediatric indirect inguinal hernias result from persistence of the processus vaginalis, differing only by whether the narrow tract admits peritoneal fluid alone or abdominal viscera.",
+        "True statement — virtually all (>99%) inguinal hernias in infants and children are congenital indirect hernias traversing the deep inguinal ring through a patent processus vaginalis.",
+        "True statement — in an incarcerated pediatric inguinal hernia without signs of strangulation or peritonitis, gentle manual reduction (taxis) converts an urgent procedure on edematous cord structures into a safer semi-elective herniotomy 24–48 hours later.",
+        null
+      ]
+    },
+    {
+      "t": 2,
+      "q": "A 2-week-old boy presents with constipation and abdominal bloating. He failed to pass meconium on the first 2 days of life. Contrast enema demonstrates a slightly dilated sigmoid colon with a constricted rectum. What is the next most appropriate step in management?",
+      "o": [
+        "Rectal irrigations and IV antibiotics",
+        "Creation of a leveling ostomy",
+        "Suction rectal biopsy",
+        "Change to an elemental formula",
+        "Obtain a UGI contrast series with small bowel follow-through"
+      ],
+      "a": 2,
+      "e": "Delayed meconium passage beyond 48 hours, constipation, abdominal bloating, and a contrast enema showing a constricted rectum below a dilated sigmoid transition zone strongly indicate Hirschsprung's disease. Because this 2-week-old infant is stable without enterocolitis, a bedside suction rectal biopsy is the required gold-standard confirmatory step to document absence of submucosal ganglion cells and hypertrophied nerve fibers before definitive pull-through surgery.",
+      "x": [
+        "Rectal irrigations and intravenous (IV) antibiotics are emergency management for Hirschsprung-associated enterocolitis presenting with fever, explosive foul diarrhea, or sepsis, none of which are present here.",
+        "Creating a diverting leveling colostomy is never performed prior to histologic confirmation of aganglionosis and is reserved for refractory enterocolitis, severe obstruction, or unstable infants unsuitable for primary pull-through.",
+        null,
+        "Switching to an elemental formula treats cow's milk protein allergy rather than congenital colonic aganglionosis.",
+        "An upper gastrointestinal (UGI) contrast series evaluates proximal obstruction or intestinal malrotation, not distal colonic aganglionosis already localized on contrast enema."
+      ],
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "What is the operation for congenital hypertrophic pyloric stenosis called?",
+      "o": [
+        "Hartmann's",
+        "Whipple's",
+        "Heller's",
+        "Ramstedt's",
+        "Ivor-Lewis'"
+      ],
+      "a": 3,
+      "e": "Ramstedt's pyloromyotomy is the standard definitive operation for congenital (infantile) hypertrophic pyloric stenosis (CHPS). Performed after full fluid and electrolyte resuscitation, it consists of a longitudinal extramucosal incision through the hypertrophied circular muscle along the relatively avascular anterosuperior pyloric surface down to the bulging intact mucosa.",
+      "x": [
+        "Hartmann's procedure is a rectosigmoid resection with creation of an end colostomy and closure of the distal rectal stump, typically performed for complicated diverticulitis or obstructing left-sided colorectal malignancy.",
+        "Whipple's procedure (pancreaticoduodenectomy) removes the pancreatic head, duodenum, distal stomach, gallbladder, and common bile duct for periampullary or pancreatic head neoplasms.",
+        "Heller's cardiomyotomy divides the hypertrophied lower esophageal sphincter muscle fibers longitudinally for esophageal achalasia, not pyloric stenosis.",
+        null,
+        "The Ivor-Lewis operation is a two-stage laparotomy and right thoracotomy esophagectomy with intrathoracic esophagogastric anastomosis for middle or distal esophageal carcinoma."
+      ],
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "A 5-week-old boy has been vomiting intermittently for 2 weeks. This has become incessant for the past 24 hours. The vomitus is clear fluid. The infant seems hungry and takes his feed only to bring it up within a short while. The mother noticed some twitching of muscles. The baby is dehydrated. The paediatrician felt a lump in the upper abdomen when Jonathan was being fed by his mother.",
+      "o": [
+        "Congenital hypertrophic pyloric stenosis",
+        "Incarcerated inguinal hernia",
+        "Intussusception",
+        "Duodenal atresia"
+      ],
+      "a": 0,
+      "e": "A 5-week-old male infant with progressive clear (non-bilious) projectile vomiting who remains hungry immediately after emesis ('hungry vomiter') and has a palpable olive-like upper abdominal mass on a test feed is diagnostic of congenital hypertrophic pyloric stenosis (CHPS). Loss of hydrochloric acid in gastric emesis causes severe hypochloremic, hypokalemic metabolic alkalosis, which lowers serum ionized calcium and explains the observed muscle twitching (tetany).",
+      "x": [
+        null,
+        "Incarcerated inguinal hernia presents with bilious vomiting, abdominal distension, and an irreducible tender groin swelling rather than clear non-bilious vomiting and an upper abdominal olive mass.",
+        "Intussusception peaks later (6–36 months of age) with paroxysmal colicky pain, bilious vomiting, red currant jelly stools, and a right-sided sausage-shaped mass rather than clear postprandial emesis in a hungry 5-week-old.",
+        "Duodenal atresia presents on the first day of life (not at 3–5 weeks) with bilious vomiting in 85% of cases and no palpable pyloric mass."
+      ],
+      "dg": "peds_gi"
+    },
+    {
+      "t": 2,
+      "q": "An 11-month-old boy presents to the ED with crampy abdominal pain and vomiting for 24 hours. His exam and abdominal X-rays are normal. His complete blood count (CBC) is normal, and the electrolyte panel reflects slight dehydration. The most appropriate step in his management is:",
+      "o": [
+        "Intravenous (IV) fluid bolus and discharge from the ED",
+        "Abdominal ultrasound",
+        "Contrast enema",
+        "UGI contrast series",
+        "IV antibiotics and admission"
+      ],
+      "a": 1,
+      "e": "An 11-month-old infant with 24 hours of crampy abdominal pain and vomiting falls squarely within the peak age (6–36 months) for ileocolic intussusception, which cannot be excluded by a normal physical examination, normal complete blood count (CBC), or normal plain abdominal radiographs. Abdominal ultrasound (US) is the diagnostic modality of choice—non-invasive, radiation-free, and nearly 100% sensitive—to identify the classic 'target' or 'doughnut' sign before therapeutic enema reduction.",
+      "x": [
+        "Discharging the infant from the emergency department (ED) after an intravenous (IV) fluid bolus risks missed intussusception progressing to bowel ischemia, gangrene, and perforation at home.",
+        null,
+        "A therapeutic contrast or pneumatic enema should be performed after abdominal ultrasound confirms intussusception (and rules out alternative diagnoses), avoiding unnecessary invasive fluoroscopic radiation when the diagnosis is still unconfirmed.",
+        "An upper gastrointestinal (UGI) contrast series evaluates malrotation or proximal duodenal obstruction, whereas distal ileocolic intussusception is best diagnosed rapidly by abdominal ultrasound.",
+        "Admitting for intravenous antibiotics alone without diagnostic imaging delays detection and timely non-operative reduction of intussusception."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "A 3-year-old girl presents to the ED with crampy abdominal pain for 24 hours. The pain is increasing in frequency and duration. Ultrasound demonstrates a target sign. The most common pathologic lead point is:",
+      "o": [
+        "Appendix",
+        "Small bowel polyp",
+        "Ectopic pancreatic tissue",
+        "Meckel diverticulum",
+        "Intraluminal hematoma"
+      ],
+      "a": 3,
+      "e": "The ultrasound target sign confirms intussusception in this 3-year-old child presenting to the emergency department (ED). Whereas most infantile intussusceptions (<2 years) are idiopathic due to viral lymphoid hyperplasia of Peyer's patches, older children have a higher likelihood of an identifiable structural abnormality, with Meckel's diverticulum (an antimesenteric ileal remnant of the vitellointestinal duct) being the single most common pathologic lead point.",
+      "x": [
+        "An inverted or inflamed appendix can rarely act as a lead point for intussusception, but it is far less common than Meckel's diverticulum.",
+        "Small bowel polyps (such as Peutz-Jeghers hamartomas or juvenile polyps) are well-recognized pathologic lead points in older children, yet they occur less frequently than Meckel's diverticulum.",
+        "Ectopic pancreatic rest in the bowel wall is an exceedingly rare pathologic lead point for pediatric intussusception.",
+        null,
+        "Intraluminal or intramural bowel wall hematoma (as seen in Henoch-Schönlein purpura / immunoglobulin A vasculitis) causes ileoileal intussusception specifically in vasculitis patients rather than serving as the overall commonest pediatric pathologic lead point."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "A 10-month-old girl has been brought in with occasional vomiting for a couple of days. The parents noticed that the vomitus is sometimes green and at other times brownish. They feel that Mary-Ann is in pain intermittently, because she screams, flexing her knees and elbows, denoting spasms. They noticed that the nappy has bloodstained mucus. On examination she looks ill and dehydrated, and the right side of the abdomen feels empty.",
+      "o": [
+        "Congenital hypertrophic pyloric stenosis",
+        "Incarcerated inguinal hernia",
+        "Intussusception",
+        "Duodenal atresia"
+      ],
+      "a": 2,
+      "e": "Intermittent screaming episodes with flexion of the knees (colicky drawing-up spasms), progressive bilious to feculent vomiting, bloodstained mucus ('red currant jelly' stool), and emptiness in the right iliac fossa (Signe de Dance, as the cecum telescopes cranially into the transverse colon) in a 10-month-old infant are pathognomonic for ileocolic intussusception. Prompt intravenous resuscitation is mandatory, and because she appears toxic and ill after several days, surgical readiness is essential.",
+      "x": [
+        "Congenital hypertrophic pyloric stenosis presents much earlier (3–6 weeks of age) with clear non-bilious vomiting, an eager appetite, and a firm right upper quadrant olive mass without bloody stools.",
+        "Incarcerated inguinal hernia causes bilious vomiting and mechanical obstruction, but physical examination reveals an irreducible tender groin swelling rather than an empty right iliac fossa and red currant jelly mucus.",
+        null,
+        "Duodenal atresia manifests on the first day of life with immediate bilious vomiting and a double-bubble sign, not at 10 months of age with intermittent colic and bloodstained mucus."
+      ]
+    },
+    {
+      "t": 4,
+      "q": "A 6-month-old boy presents to the ED crying in pain and has bilious emesis. On exam, he has a distended abdomen, and there is a tender mass in the right groin. Appropriate management should be:",
+      "o": [
+        "Ultrasound of right groin",
+        "Bedside incision and drainage (I&D) of right groin",
+        "IV antibiotics",
+        "Attempt reduction",
+        "Operative exploration"
+      ],
+      "a": 3,
+      "e": "A 6-month-old infant presenting to the emergency department (ED) with crying, bilious emesis, abdominal distension, and a tender right groin swelling has an incarcerated indirect inguinal hernia. Because there are no overt signs of strangulation (such as overlying skin erythema, peritonitis, or septic shock), the appropriate initial step after analgesia and sedation is gentle manual reduction (taxis), which succeeds in over 80% of cases and allows a safer semi-elective herniotomy 24–48 hours later once tissue edema subsides.",
+      "x": [
+        "Obtaining a groin ultrasound delays decompression of a clinically obvious incarcerated hernia and risks progression to bowel and testicular ischemia.",
+        "Bedside incision and drainage (I&D) treats a superficial abscess and would catastrophically lacerate incarcerated bowel inside the hernia sac.",
+        "Intravenous (IV) antibiotics alone do not relieve the mechanical constriction at the inguinal ring; they are used only as an adjunct when strangulation or sepsis requires emergency laparotomy.",
+        null,
+        "Immediate operative exploration is indicated only if gentle manual reduction fails or if signs of strangulation, overlying skin erythema, peritonitis, or hemodynamic instability are present."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "A full-term, healthy newborn boy is noted to have imperforate anus. After 24 hours, no meconium is visualized in the perineal area. The most appropriate management should be:",
+      "o": [
+        "Observation for another 24 hours",
+        "Diverting ileostomy",
+        "Sigmoid colostomy",
+        "Primary repair through the perineum",
+        "Laparoscopic primary repair"
+      ],
+      "a": 2,
+      "e": "In a male newborn with imperforate anus (anorectal malformation), waiting 24 hours allows intraluminal gas to reach the distal rectum and reveal any low perineal fistula. When no meconium appears on the perineum after 24 hours (indicating an intermediate or high defect such as a rectourethral or recto-bladder neck fistula, verified if prone cross-table lateral X-ray shows rectal gas above the coccyx), initial management is a diverting proximal sigmoid colostomy to decompress the colon while preserving distal bowel length for staged posterior sagittal anorectoplasty (PSARP) 1–2 months later.",
+      "x": [
+        "Observing beyond 24 hours without decompression risks progressive bowel distension, vomiting, aspiration, and colonic perforation.",
+        "A diverting ileostomy sacrifices colonic water absorption, causes severe neonatal fluid and electrolyte losses, and fails to decompress distal colonic mucus effectively compared with a divided proximal sigmoid colostomy.",
+        null,
+        "Primary perineal anoplasty without a protective colostomy is suitable only for confirmed low perineal fistulas with visible meconium on the perineum, and attempting it blindly in a high anomaly risks severe urethral and sphincter injury.",
+        "Laparoscopic-assisted anorectoplasty is performed electively as a delayed definitive reconstruction after newborn stabilization, colostomy diversion, and distal colostogram mapping of the fistula, not blindly in a 24-hour-old neonate."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "A 1-week-old, full-term baby with abdominal distention, fever, tachycardia, and low urine output is transferred to the NICU. The patient has not passed meconium. He had a suction rectal biopsy showing aganglionosis. Digital rectal examination shows explosive, foul-smelling liquid stools. Despite broad-spectrum IV antibiotics and rectal irrigation, he is clinically deteriorating. The next step in management is:",
+      "o": [
+        "Perform contrast enema",
+        "Perform loop colostomy",
+        "Perform subtotal colectomy and ileostomy",
+        "Perform abdominal decompression for abdominal compartment syndrome",
+        "Add additional antifungal coverage"
+      ],
+      "a": 1,
+      "e": "This neonate in the neonatal intensive care unit (NICU) has severe Hirschsprung-associated enterocolitis (HAEC) and toxic megacolon—evidenced by confirmed aganglionosis, fever, tachycardia, oliguria, and explosive foul-smelling stools on digital rectal examination—that is worsening despite broad-spectrum intravenous (IV) antibiotics and rectal irrigations. Urgent creation of a diverting (leveling/loop) colostomy proximal to the transition zone (confirmed ganglionic by intraoperative frozen section) is required to achieve immediate colonic decompression and source control of sepsis.",
+      "x": [
+        "A contrast enema is strictly contraindicated during acute Hirschsprung-associated enterocolitis because intraluminal instillation across an inflamed, friable colon carries a high risk of free perforation.",
+        null,
+        "Subtotal colectomy with ileostomy is overly radical for a typical rectosigmoid Hirschsprung's segment and is considered only for total colonic aganglionosis or widespread transmural colonic necrosis.",
+        "Decompressive laparotomy for abdominal compartment syndrome does not address the underlying distal functional colonic obstruction and ongoing bacterial translocation without fecal diversion.",
+        "Adding antifungal coverage fails to relieve the mechanical stasis and intraluminal bacterial overgrowth driving septic shock in refractory enterocolitis."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "A 2-month-old infant has persistent jaundice. Ultrasonography fails to demonstrate a gallbladder. Technetium-99m iminodiacetic acid scanning with phenobarbital pretreatment reveals uptake in the liver but not in the intestine. α1-Antitrypsin and cystic fibrosis determination is normal. The most appropriate surgical management would be:",
+      "o": [
+        "Kasai operation (hepatoportoenterostomy)",
+        "Liver transplantation",
+        "Percutaneous transhepatic liver drainage",
+        "Endoscopic biliary stent placement",
+        "Choledochojejunostomy"
+      ],
+      "a": 0,
+      "e": "Persistent neonatal conjugated jaundice at 2 months of age with an absent gallbladder on ultrasound, normal alpha-1 antitrypsin and cystic fibrosis testing, and a hepatobiliary iminodiacetic acid (HIDA) scan showing normal hepatic uptake without intestinal excretion confirms biliary atresia. Because the infant is still within the critical 60-day surgical window before irreversible biliary cirrhosis supervenes, prompt intraoperative cholangiography followed by a Kasai operation (hepatoportoenterostomy) is the definitive first-line surgical treatment.",
+      "x": [
+        null,
+        "Liver transplantation is reserved for infants in whom the Kasai procedure fails to restore bile flow, who develop decompensated cirrhosis and portal hypertension, or who present too late (>90–120 days) with established end-stage cirrhosis.",
+        "Percutaneous transhepatic biliary drainage is technically impossible and futile in biliary atresia because the extrahepatic and hilar ducts are obliterated into solid fibrous cords without a dilated drainable biliary tree.",
+        "Endoscopic biliary stenting cannot traverse an obliterated fibrotic extrahepatic biliary tree and is technically unfeasible in small infants with biliary atresia.",
+        "Choledochojejunostomy requires a patent common bile duct and is therefore impossible when the entire extrahepatic biliary system is fibrotically obliterated."
+      ],
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "A full-term boy is noted to have facial features of trisomy 21 and bilious emesis. The rest of his exam is normal. Abdominal X-rays show a double-bubble sign with no distal gas. Which of the following is the best next step in management?",
+      "o": [
+        "Serial abdominal X-rays",
+        "UGI contrast study",
+        "Contrast enema",
+        "Operative exploration",
+        "Echocardiogram"
+      ],
+      "a": 4,
+      "e": "Bilious vomiting with a classic double-bubble sign and complete absence of distal bowel gas in a neonate with trisomy 21 (Down syndrome) is diagnostic of complete post-ampullary duodenal atresia. Unlike malrotation with midgut volvulus, uncomplicated duodenal atresia is not a strangulating surgical emergency; after nasogastric decompression and intravenous resuscitation, performing a preoperative echocardiogram is essential because congenital cardiac anomalies (such as atrioventricular septal defects) occur in roughly 20–40% of neonates with trisomy 21 and duodenal atresia and dictate safe perioperative anesthetic management.",
+      "x": [
+        "Serial abdominal X-rays add no diagnostic value once complete duodenal atresia is confirmed by a classic double-bubble sign with a gasless distal abdomen.",
+        "An upper gastrointestinal (UGI) contrast study is unnecessary when complete duodenal atresia is evident on plain film (and is reserved only when distal bowel gas is present to rule out partial obstruction from malrotation and midgut volvulus).",
+        "A contrast enema evaluates distal colonic obstruction such as Hirschsprung's disease or meconium ileus, not proximal duodenal atresia.",
+        "Rushing to immediate operative exploration before cardiopulmonary evaluation risks severe intraoperative hemodynamic collapse from an undiagnosed structural heart defect.",
+        null
+      ]
+    },
+    {
+      "t": 4,
+      "q": "A 3-week-old, ex-25-week premature boy is diagnosed with a left inguinal hernia while in the neonatal ICU (NICU). His current weight is 1 kg, and he requires supplemental oxygen. The hernia is easily reducible. The next appropriate step in management is:",
+      "o": [
+        "Ultrasound evaluation",
+        "Immediate open operative repair",
+        "Immediate laparoscopic repair",
+        "Observation and consider repair at the time of discharge",
+        "Delay repair until 1 year of age"
+      ],
+      "a": 3,
+      "e": "Although premature infants have a high incidence of inguinal hernia and incarceration, this 1 kg oxygen-dependent extreme preterm neonate in the neonatal intensive care unit (NICU) faces high risks of postoperative apnea, anesthetic instability, and injury to fragile spermatic cord tissues during immediate surgery. Because the hernia is easily reducible and the infant is continuously monitored in the unit, observation with planned elective repair just prior to hospital discharge (once weight gain and respiratory maturity are achieved) is the optimal strategy.",
+      "x": [
+        "Inguinal hernia is a clinical diagnosis; groin ultrasound is unnecessary when an easily reducible hernia is already identified on physical examination.",
+        "Immediate open repair in an oxygen-dependent 1 kg neonate exposes the infant to severe anesthetic morbidity, postoperative apnea, and high recurrence/cord-injury risk without an emergent indication.",
+        "Immediate laparoscopic repair carries the same prohibitive cardiopulmonary and anesthetic risks in a 1 kg preterm neonate requiring supplemental oxygen, compounded by carbon dioxide pneumoperitoneum.",
+        null,
+        "Delaying repair until 1 year of age after sending a premature infant home exposes the baby to a very high risk of unmonitored outpatient incarceration and strangulation."
+      ]
+    },
+    {
+      "t": 4,
+      "q": "A 2-year-old boy has been sent in as an emergency with vomiting for 24 hours. According to the parents, the vomitus was greenish to start with but over the past few hours has consisted of dirty brownish fluid. There has been no bowel action. On examination the child looks toxic and is dehydrated — sunken eyes, depressed fontanelles, loss of skin turgor. There is a tympanitic abdomen with a red, irreducible swelling in the left groin not noticed by the parents.",
+      "o": [
+        "Congenital hypertrophic pyloric stenosis",
+        "Incarcerated inguinal hernia",
+        "Intussusception",
+        "Duodenal atresia"
+      ],
+      "a": 1,
+      "e": "Bilious vomiting progressing to dirty brownish feculent emesis, absolute constipation, a tympanitic distended abdomen, severe dehydration, and a red, irreducible left groin swelling establish an incarcerated inguinal hernia that has progressed to strangulation and complete mechanical small bowel obstruction. Overlying skin erythema and systemic toxicity contraindicate manual taxis and mandate rapid intravenous resuscitation, broad-spectrum antibiotics, and emergency surgical exploration to assess bowel viability.",
+      "x": [
+        "Congenital hypertrophic pyloric stenosis occurs in infants aged 3–6 weeks (not 2 years) with clear non-bilious vomiting and an upper abdominal olive mass, never an erythematous groin swelling.",
+        null,
+        "Intussusception typically presents with intermittent colic, red currant jelly stools, and a right-sided abdominal mass, not an erythematous irreducible swelling in the left inguinal canal.",
+        "Duodenal atresia presents on day 1 of life with isolated upper abdominal distension and no groin mass."
+      ]
+    },
+    {
+      "t": 4,
+      "q": "The most important component of surgical repair in an infant with ultrasound-confirmed unilateral inguinal hernia is:",
+      "o": [
+        "A high ligation of the hernia sac",
+        "Obliterating the deep ring",
+        "Creating a tension-free repair with mesh",
+        "Releasing the anterior rectus sheath to allow a tension-free connection between the conjoint tendon and Cooper ligament",
+        "Identification of all nerves"
+      ],
+      "a": 0,
+      "e": "Pediatric inguinal hernias are almost exclusively congenital indirect hernias caused by failure of the processus vaginalis to obliterate, whereas the underlying transversalis fascia and posterior inguinal canal floor are strong and anatomically normal. Consequently, simple herniotomy—dissecting the sac cleanly off the spermatic cord vessels and vas deferens and performing a high ligation of the hernia sac flush with the deep inguinal ring—is both the key and sufficient step of repair.",
+      "x": [
+        null,
+        "Obliterating the deep inguinal ring would compress or transect the spermatic cord structures (vas deferens and testicular vessels), causing testicular ischemia and atrophy.",
+        "Tension-free mesh hernioplasty (Lichtenstein repair) is used for adult inguinal hernias with posterior wall weakness and is unnecessary and contraindicated in growing infants.",
+        "A Tanner relaxing incision of the anterior rectus sheath with Cooper's ligament repair (McVay herniorrhaphy) is an adult tissue reconstruction technique inappropriate for pediatric indirect herniotomy.",
+        "While careful dissection avoids injuring the ilioinguinal nerve, deliberate exposure of all three inguinal nerves is not the primary curative step compared with high ligation of the patent processus vaginalis."
+      ]
+    },
+    {
+      "t": 4,
+      "q": "A 4-year-old boy presents with a midline anterior neck cystic mass that moves up and down when he sticks his tongue out. The most appropriate management is:",
+      "o": [
+        "Observation",
+        "Incision and drainage",
+        "Hemithyroidectomy",
+        "Fine-needle aspiration",
+        "Surgical resection with removal of part of the hyoid bone"
+      ],
+      "a": 4,
+      "e": "A midline anterior neck cystic swelling in a 4-year-old child that elevates on tongue protrusion (as well as swallowing) is pathognomonic for a thyroglossal duct cyst, owing to embryonic attachment of the persistent tract to the foramen cecum at the tongue base. After ultrasound or thyroid scan confirms normal orthotopic thyroid tissue, definitive management is the Sistrunk operation—complete excision of the cyst, the entire tract up to the tongue base, and the central portion (middle third) of the hyoid bone—which lowers recurrence below 5%.",
+      "x": [
+        "Observation is inappropriate because thyroglossal duct cysts carry an almost inevitable risk of recurrent infection (which complicates later dissection and raises recurrence) as well as a small (~1%) risk of papillary carcinoma.",
+        "Incision and drainage leaves the epithelialized tract behind and creates a persistent acquired thyroglossal fistula; infected cysts should instead be treated with antibiotics (and aspiration if fluctuant) followed by formal Sistrunk excision once inflammation resolves.",
+        "Hemithyroidectomy removes normal lateral thyroid parenchyma unnecessarily and fails to excise the midline thyroglossal tract and central hyoid bone.",
+        "Fine-needle aspiration is not curative for a pediatric thyroglossal duct cyst because fluid rapidly re-accumulates from the intact secretory epithelial lining.",
+        null
+      ]
+    },
+    {
+      "t": 4,
+      "q": "A neonate is found to have bilateral undescended testes that are not palpable in the inguinal canal. Which of the following is true regarding this condition?",
+      "o": [
+        "A bilateral orchiopexy should be performed by 1 year of age.",
+        "Orchiopexy does not improve fertility potential.",
+        "Orchiopexy reduces the risk of malignancy in the testicles.",
+        "Chorionic gonadotropin does not aid in testicular descent.",
+        "The testicular arteries must be preserved during operation."
+      ],
+      "a": 0,
+      "e": "After first excluding a disorder of sex development (via karyotype and hormonal evaluation in any newborn with bilateral nonpalpable testes) and waiting until 6 months for possible spontaneous postnatal descent, bilateral orchiopexy (typically guided by diagnostic laparoscopy) should be completed by 1 year of age. Bringing the testes into the cooler scrotal environment between 6 and 12 months prevents progressive germ-cell degeneration and allows reliable scrotal physical examination.",
+      "x": [
+        null,
+        "Early orchiopexy before 1 year of age preserves germ-cell maturation into spermatogonia and significantly improves fertility potential compared with untreated bilateral cryptorchidism, which causes near-universal infertility.",
+        "Classic surgical teaching holds that orchiopexy does not eliminate the intrinsic baseline risk of testicular germ-cell neoplasia (its principal oncologic benefit is placing the testis in the scrotum for early palpation), although modern population studies show prepubertal repair lowers relative cancer risk compared with postpubertal surgery without normalizing it.",
+        "Human chorionic gonadotropin (hCG) stimulates Leydig cell testosterone release and can occasionally induce descent of low/retractile testes (as well as serving diagnostically to confirm functioning testicular tissue in bilateral nonpalpable testes), although primary hormonal therapy is no longer routinely recommended over surgery.",
+        "In high intra-abdominal undescended testes with short spermatic vessels, the testicular artery can be deliberately divided during a one- or two-stage Fowler-Stephens orchiopexy because collateral perfusion via the deferential artery sustains testicular viability."
+      ]
+    },
+    {
+      "t": 4,
+      "q": "Which of the following statements is false with regard to acute scrotal pain?",
+      "o": [
+        "Acute testicular pain can be from torsion of the testis, torsion of the hydatid of Morgagni, or acute epididymitis.",
+        "Pain of testicular torsion may originate in the groin or suprapubic area.",
+        "Doppler ultrasound should be done in suspected testicular torsion.",
+        "Incarcerated hernia may cause similar symptoms.",
+        "In case of any doubt, exploration of the scrotum must be carried out."
+      ],
+      "a": 2,
+      "e": "In clinically suspected testicular torsion, immediate emergency surgical scrotal exploration is mandatory and must never be delayed to obtain a Doppler ultrasound (US), because testicular salvage falls steeply after 4–6 hours of ischemia and Doppler studies can yield false-negative results in partial or intermittent torsion. While modern emergency guidelines allow rapid bedside color Doppler ultrasound in equivocal or low-to-intermediate suspicion cases only if immediately available without delaying theater, high clinical suspicion proceeds straight to surgery.",
+      "x": [
+        "True statement — the three classic causes of acute pediatric scrotal pain are testicular torsion, torsion of the appendix testis (hydatid of Morgagni), and acute epididymo-orchitis.",
+        "True statement — because the testis develops retroperitoneally and shares autonomic visceral innervation (T10–T11) with the lower abdomen and groin, testicular torsion frequently presents with referred lower abdominal, suprapubic, or inguinal pain.",
+        null,
+        "True statement — an incarcerated or strangulated indirect inguinal hernia descending into the scrotum produces acute inguinoscrotal pain, swelling, and vomiting that can closely mimic testicular torsion.",
+        "True statement — whenever clinical evaluation cannot reliably exclude testicular torsion, prompt surgical exploration of the scrotum (with bilateral orchiopexy if torsion is confirmed) is the safest approach to prevent irreversible testicular loss."
+      ],
+      "tag": "guide"
+    }
+  ]
+}

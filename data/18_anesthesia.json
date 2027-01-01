@@ -1,0 +1,629 @@
+{
+  "id": "anesth",
+  "title": "Anesthesia & Critical Care",
+  "col": "#0e7490",
+  "topics": [
+    "Preoperative Assessment & ASA",
+    "General Anesthesia & Airway Management",
+    "Regional Anesthesia",
+    "Pain, Opioids & Medical Comorbidities",
+    "ICU & Acid-Base Balance"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "A 20-year-old female non-smoker presented for laparoscopic cholecystectomy, otherwise medically free. Her ASA classification is:",
+      "o": [
+        "ASA 1",
+        "ASA 2",
+        "ASA 3",
+        "ASA 4",
+        "ASA 5"
+      ],
+      "a": 0,
+      "e": "American Society of Anesthesiologists (ASA) Physical Status Class 1 denotes a normal, healthy, non-smoking patient with no systemic medical disease and good exercise tolerance. Because this 20-year-old non-smoker is otherwise medically free apart from her localized surgical condition, she is ASA 1.",
+      "x": [
+        null,
+        "ASA 2 applies to patients with mild systemic disease without functional limitation (such as current smoking, obesity with body mass index 30–39.9, or well-controlled hypertension/diabetes).",
+        "ASA 3 denotes severe systemic disease that limits functional activity but is not a constant threat to life (such as poorly controlled hypertension or diabetes).",
+        "ASA 4 designates severe incapacitating systemic disease that poses a constant threat to life (such as recent myocardial infarction or symptomatic heart failure).",
+        "ASA 5 is reserved for a moribund patient not expected to survive beyond 24 hours without the operation."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A 55-year-old male patient, diabetic and hypertensive controlled on medical treatment, is classified as:",
+      "o": [
+        "ASA 1",
+        "ASA 2",
+        "ASA 3",
+        "ASA 4",
+        "ASA 5"
+      ],
+      "a": 1,
+      "e": "American Society of Anesthesiologists (ASA) Physical Status Class 2 describes a patient with mild systemic disease that does not produce substantive functional limitation. Well-controlled diabetes mellitus and well-controlled hypertension on medical therapy are classic examples of ASA 2.",
+      "x": [
+        "ASA 1 is restricted to completely healthy patients with no systemic disease or smoking history.",
+        null,
+        "ASA 3 applies when diabetes or hypertension is poorly controlled or accompanied by severe systemic disease limiting functional activity.",
+        "ASA 4 applies to severe life-threatening systemic disease such as unstable angina, symptomatic heart failure, or recent myocardial infarction.",
+        "ASA 5 applies to moribund patients unlikely to survive without emergency surgery (e.g., ruptured abdominal aortic aneurysm)."
+      ],
+      "p": 1,
+      "s": "2025 May B1, 2026 A2",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A 70-year-old female patient with renal impairment, congestive heart failure, and recent myocardial infarction is undergoing major abdominal surgery. Her ASA score is:",
+      "o": [
+        "ASA 1",
+        "ASA 2",
+        "ASA 3",
+        "ASA 4",
+        "ASA 5"
+      ],
+      "a": 3,
+      "e": "American Society of Anesthesiologists (ASA) Physical Status Class 4 denotes severe, incapacitating systemic disease that represents a constant threat to life. Recent myocardial infarction (<3 months), symptomatic congestive heart failure, and significant renal impairment place this patient squarely in ASA 4.",
+      "x": [
+        "ASA 1 represents a normal healthy patient without systemic comorbidities.",
+        "ASA 2 covers mild, well-controlled systemic disease without functional limitation.",
+        "ASA 3 encompasses severe systemic disease that limits activity without posing an ongoing constant threat to life (such as stable angina or chronic kidney disease on regular dialysis).",
+        null,
+        "ASA 5 is limited to moribund patients not expected to survive more than 24 hours without immediate operative intervention."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A 60-year-old obese male patient with uncontrolled hypertension and diabetes, and dyspnea on exertion but not at rest, is scheduled for a total knee replacement. He is classified as:",
+      "o": [
+        "ASA 1",
+        "ASA 2",
+        "ASA 3",
+        "ASA 4",
+        "ASA 5"
+      ],
+      "a": 2,
+      "e": "American Society of Anesthesiologists (ASA) Physical Status Class 3 designates a patient with severe systemic disease causing substantial functional limitation (here, dyspnea on exertion plus uncontrolled hypertension and diabetes) that is not immediately life-threatening at rest. Absence of rest dyspnea or acute instability distinguishes him from ASA 4.",
+      "x": [
+        "ASA 1 applies solely to healthy patients with no systemic illness.",
+        "ASA 2 applies to well-controlled hypertension or diabetes without functional limitation, not uncontrolled disease with exertional dyspnea.",
+        null,
+        "ASA 4 requires severe incapacitating disease that is a constant threat to life (such as dyspnea at rest from decompensated heart failure or recent myocardial infarction).",
+        "ASA 5 applies to moribund patients who will not survive without surgery."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A 20-year-old female non-smoker presented for elective inguinal hernia repair, not on any medications. Her ASA classification is:",
+      "o": [
+        "ASA 1",
+        "ASA 2",
+        "ASA 3",
+        "ASA 4",
+        "ASA 5"
+      ],
+      "a": 0,
+      "e": "A healthy 20-year-old non-smoker taking no chronic medications and presenting for an elective inguinal hernia repair has no systemic illness and meets all criteria for American Society of Anesthesiologists (ASA) Physical Status Class 1.",
+      "x": [
+        null,
+        "ASA 2 requires mild systemic disease, current smoking, obesity (body mass index 30–39.9), or controlled chronic conditions such as hypertension.",
+        "ASA 3 requires severe systemic disease with definite functional limitation.",
+        "ASA 4 requires severe systemic disease that poses a constant threat to life.",
+        "ASA 5 applies only to a moribund patient not expected to survive without surgery."
+      ],
+      "p": 1,
+      "s": "2026 Feb B1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Which of the following is classified as ASA III?",
+      "o": [
+        "A patient with a severe systemic (incapacitating) disease",
+        "A patient with mild systemic disease",
+        "A normal healthy patient",
+        "A patient with severe systemic disease not incapacitating that limits functional activity",
+        "A moribund patient who is not expected to survive for longer than 24 h, either with or without surgery"
+      ],
+      "a": 3,
+      "e": "American Society of Anesthesiologists (ASA) Physical Status Class III is defined as a patient with severe systemic disease that limits functional activity without being incapacitating or a constant threat to life (e.g., poorly controlled diabetes/hypertension, morbid obesity, or stable angina).",
+      "x": [
+        "A severe incapacitating systemic disease that is a constant threat to life defines ASA IV.",
+        "Mild systemic disease without substantive functional limitation defines ASA II.",
+        "A normal healthy patient defines ASA I.",
+        null,
+        "A moribund patient not expected to survive beyond 24 hours without operation defines ASA V."
+      ],
+      "p": 1,
+      "s": "2026 May B2",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A 45-year-old patient is planned for laparoscopic cholecystectomy. He has diabetes and hypertension; his blood glucose is normal and his blood pressure is 190/110 mmHg. He is classified as:",
+      "o": [
+        "ASA 1",
+        "ASA 2",
+        "ASA 3",
+        "ASA 4",
+        "ASA 5"
+      ],
+      "a": 2,
+      "e": "Although this patient's diabetes is currently normoglycemic, his blood pressure of 190/110 mmHg represents severely uncontrolled hypertension, which upgrades him from American Society of Anesthesiologists (ASA) Class 2 (controlled hypertension) to ASA Class 3 (severe systemic disease with poorly controlled hypertension). Elective surgery should also be deferred until blood pressure is optimized.",
+      "x": [
+        "ASA 1 applies only to healthy patients free of systemic illness.",
+        "ASA 2 applies when hypertension is well controlled on therapy, not at 190/110 mmHg.",
+        null,
+        "ASA 4 requires constant life-threatening organ failure or acute target-organ catastrophe (such as hypertensive encephalopathy, acute myocardial infarction, or decompensated heart failure).",
+        "ASA 5 applies to moribund patients expected to die within 24 hours without surgery."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A 55-year-old male patient is undergoing colonoscopy; he is hypertensive but controlled on medical treatment, with a blood pressure of 125/80 mmHg. This is classified as:",
+      "o": [
+        "ASA 1",
+        "ASA 2",
+        "ASA 3",
+        "ASA 4",
+        "ASA 5"
+      ],
+      "a": 1,
+      "e": "Well-controlled systemic hypertension (blood pressure 125/80 mmHg on antihypertensive therapy) without end-organ damage or functional impairment is a textbook mild systemic disease classified as American Society of Anesthesiologists (ASA) Physical Status Class 2.",
+      "x": [
+        "ASA 1 excludes patients with any chronic systemic medical diagnosis requiring daily medication.",
+        null,
+        "ASA 3 applies to uncontrolled hypertension or severe systemic disease limiting daily activity.",
+        "ASA 4 applies to severe life-threatening systemic disease.",
+        "ASA 5 applies to moribund patients unlikely to survive without emergency operation."
+      ],
+      "p": 1,
+      "s": "2026 Jul A1",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Predictors of difficult intubation include all the following except:",
+      "o": [
+        "Mallampati score",
+        "Measurements 3-3-2-1",
+        "Movement of the neck",
+        "Malformations of the skull or teeth",
+        "Hypertension"
+      ],
+      "a": 4,
+      "e": "Systemic hypertension affects perioperative hemodynamic stability and cardiovascular risk, but it does not alter upper airway anatomy or predict difficult direct laryngoscopy. Preoperative bedside prediction of difficult endotracheal intubation relies on the anatomical '4Ms' airway assessment.",
+      "x": [
+        "True statement — the Mallampati score grades oropharyngeal visibility (classes III–IV predict limited glottic visualization during laryngoscopy).",
+        "True statement — the 3-3-2-1 (or 3-3-2) finger-breadth rule evaluates mouth opening, thyromental distance, and hyoid-to-thyroid distance to gauge mandibular space for tongue displacement.",
+        "True statement — restricted atlanto-occipital neck extension prevents aligning the oral, pharyngeal, and laryngeal axes into the sniffing position.",
+        "True statement — craniofacial malformations, micrognathia, prominent incisors, or loose teeth physically obstruct laryngoscope insertion and glottic exposure.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Which of the following is an indicator of difficult intubation?",
+      "o": [
+        "Body mass index",
+        "Mallampati score",
+        "Weight",
+        "Hypertension"
+      ],
+      "a": 1,
+      "e": "The Mallampati score directly evaluates the size of the tongue relative to the oral cavity and visibility of the faucial pillars, soft palate, and uvula, making it a primary bedside airway predictor of difficult endotracheal intubation (the first 'M' of the 4Ms).",
+      "x": [
+        "Elevated body mass index (BMI) alone is far less specific for difficult laryngoscopy than dedicated anatomical airway scores unless accompanied by increased neck circumference or a short thick neck.",
+        null,
+        "Total body weight without assessing height, neck anatomy, or airway structures does not directly measure glottic accessibility.",
+        "Hypertension is a cardiovascular risk factor unrelated to anatomical airway difficulty."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "During general anesthesia, basic monitoring of the patient is done by all except:",
+      "o": [
+        "Temperature",
+        "Pulse",
+        "Capnography",
+        "Electroencephalogram",
+        "Pulse oximeter"
+      ],
+      "a": 3,
+      "e": "Electroencephalography (EEG) (or processed depth-of-anesthesia monitors such as bispectral index) is an advanced, specialized monitor reserved for selected neurosurgical, cardiac, or high-risk cases rather than routine basic intraoperative monitoring. Standard basic monitoring covers oxygenation (pulse oximetry), ventilation (capnography), circulation (electrocardiography, pulse, and blood pressure), and temperature.",
+      "x": [
+        "True statement — core body temperature monitoring via specialized thermistor probes is a basic monitor to detect perioperative hypothermia or malignant hyperthermia.",
+        "True statement — continuous pulse and cardiovascular monitoring (electrocardiography and arterial blood pressure) are mandatory basic monitors.",
+        "True statement — end-tidal carbon dioxide monitoring (capnography) is essential to confirm endotracheal intubation and assess continuous alveolar ventilation.",
+        null,
+        "True statement — pulse oximetry provides continuous noninvasive monitoring of arterial hemoglobin oxygen saturation and heart rate."
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 1,
+      "q": "Which of the following is used in short-term procedures under general anesthesia without a muscle relaxant?",
+      "o": [
+        "Tracheostomy tube",
+        "Endotracheal tube",
+        "Laryngeal mask",
+        "Nasal airway",
+        "Oropharyngeal tube"
+      ],
+      "a": 2,
+      "e": "A laryngeal mask airway (LMA) is a supraglottic device that forms a low-pressure seal around the laryngeal inlet without traversing the vocal cords, making it ideal for brief elective procedures under general anesthesia in fasted, spontaneously breathing patients without neuromuscular blockade. It avoids laryngoscopy trauma and reduces postoperative sore throat.",
+      "x": [
+        "A tracheostomy tube requires a surgical stoma in the anterior trachea and is reserved for prolonged mechanical ventilation or severe upper airway obstruction.",
+        "An endotracheal tube passes through the vocal cords into the trachea, typically requiring laryngoscopy and muscle relaxation (or deep anesthesia) and reserved for longer procedures, full stomachs, or positive-pressure airway protection.",
+        null,
+        "A nasopharyngeal airway relieves posterior tongue obstruction during bag-mask ventilation or sedation but cannot seal the airway for general anesthesia delivery.",
+        "An oropharyngeal (Guedel) airway prevents the tongue from obstructing the pharynx during mask ventilation but does not form a closed circuit for volatile anesthesia."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1"
+    },
+    {
+      "t": 1,
+      "q": "A 43-year-old patient is planned for surgery. He is diabetic and hypertensive, both well controlled. On examination he is found to be obese and has a short neck. Which one of these findings could be a limitation to airway management and intubation?",
+      "o": [
+        "Diabetes",
+        "Hypertension",
+        "Old age",
+        "Obese and short neck",
+        "No risk"
+      ],
+      "a": 3,
+      "e": "Obesity combined with a short, thick ('bull') neck restricts cervical extension, increases pharyngeal soft-tissue bulk, and reduces functional residual capacity, causing both difficult direct laryngoscopy and rapid oxygen desaturation during induction. This falls under airway obstruction/malformation in the preoperative 4Ms assessment.",
+      "x": [
+        "Well-controlled diabetes mellitus is not the primary anatomical limitation here (severe long-standing diabetes may rarely cause stiff-joint atlanto-occipital limitation, whereas the stem explicitly highlights obesity and a short neck).",
+        "Controlled hypertension affects cardiovascular management rather than mechanical laryngoscopic access.",
+        "At 43 years of age, the patient is not elderly, and age alone does not cause the anatomical airway obstruction described.",
+        null,
+        "Ignoring an obese, short-necked airway risks unexpected failed intubation and severe hypoxia."
+      ],
+      "p": 1,
+      "s": "2024 May B1",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "Which of the following is a complication of spinal and epidural anesthesia?",
+      "o": [
+        "Hypotension and tachycardia",
+        "Hypertension and tachycardia",
+        "Hypertension and bradycardia",
+        "Hypotension and bradycardia"
+      ],
+      "a": 3,
+      "e": "Neuraxial (spinal and epidural) anesthesia blocks preganglionic thoracolumbar sympathetic fibers, producing peripheral arteriolar and venous dilation that lowers venous return and systemic blood pressure. When the sympathetic block ascends to the T1–T4 cardiac accelerator fibers (and decreased right atrial filling triggers the Bezold-Jarisch reflex), compensatory tachycardia is lost and bradycardia develops alongside hypotension.",
+      "x": [
+        "High neuraxial sympathetic blockade impairs cardiac accelerator nerves (T1–T4), producing bradycardia rather than reflex tachycardia.",
+        "Sympathectomy causes vasodilation and reduced cardiac chronotropy, the opposite of hypertension and tachycardia.",
+        "Hypertension with bradycardia is Cushing's response to raised intracranial pressure, not neuraxial sympathetic blockade.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Final, 2025 Feb B2",
+      "hy": 1,
+      "dg": "spinal_anesth"
+    },
+    {
+      "t": 2,
+      "q": "The combination of spinal anesthesia + sedation is called:",
+      "o": [
+        "Regional anesthesia",
+        "Multimodal anesthesia",
+        "General anesthesia",
+        "Balanced anesthesia",
+        "Neuroleptanesthesia"
+      ],
+      "a": 1,
+      "e": "In the course classification of anesthetic techniques, combining distinct anesthetic modalities—such as regional or local analgesia plus sedation, regional plus light general anesthesia, or intravenous induction plus inhalational maintenance—is termed multimodal anesthesia. Adding light sedation to spinal anesthesia enhances patient comfort and anxiolysis while preserving the benefits of neuraxial block.",
+      "x": [
+        "Regional anesthesia alone refers to local anesthetic nerve or neuraxial blockade without systemic sedative agents.",
+        null,
+        "General anesthesia achieves unconsciousness, analgesia, and immobility centrally without relying on a spinal block.",
+        "Balanced anesthesia specifically refers to administering different targeted drugs for each individual component of general anesthesia (low-dose inhalational agent for hypnosis, opioid for analgesia, and neuromuscular blocker for relaxation).",
+        "Neuroleptanesthesia is an older technique combining a butyrophenone antipsychotic (droperidol) with a potent opioid (fentanyl) plus nitrous oxide."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2, 2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "When anesthetic solution is injected intrathecally (in CSF), this is called:",
+      "o": [
+        "General anesthesia",
+        "Spinal anesthesia",
+        "Epidural anesthesia",
+        "Combined spinal and epidural",
+        "Local anesthesia"
+      ],
+      "a": 1,
+      "e": "Spinal (subarachnoid) anesthesia is produced by injecting a small volume of local anesthetic directly into the cerebrospinal fluid (CSF) inside the intrathecal (subarachnoid) space, typically below the L2 vertebral level to avoid injuring the spinal cord conus medullaris. This produces rapid, dense sensory, motor, and sympathetic blockade.",
+      "x": [
+        "General anesthesia acts on the central nervous system via intravenous or inhalational agents to produce global unconsciousness.",
+        null,
+        "Epidural (extradural) anesthesia deposits local anesthetic outside the dura mater in the epidural space rather than inside the cerebrospinal fluid.",
+        "Combined spinal-epidural anesthesia intentionally places drugs in both the subarachnoid and epidural spaces, not solely intrathecally.",
+        "Local anesthesia typically refers to topical application or subcutaneous tissue infiltration around peripheral sensory nerve endings."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2",
+      "dg": "spinal_anesth"
+    },
+    {
+      "t": 0,
+      "q": "A patient is admitted to remove a lipoma under general anesthesia. Which of the following is the appropriate time for fasting before the operation?",
+      "o": [
+        "1-2 h",
+        "4-6 h",
+        "6-8 h",
+        "10-12 h",
+        "Never to fast"
+      ],
+      "a": 2,
+      "e": "Preoperative fasting minimizes gastric volume and acidity to prevent life-threatening pulmonary aspiration during induction of general anesthesia when protective laryngeal reflexes are abolished. Standard preoperative fasting for solid meals before elective surgery is 6–8 hours (6 hours for a light meal, up to 8 hours for heavy or fatty meals; clear liquids require 2 hours).",
+      "x": [
+        "Fasting for only 1–2 hours allows clearance of clear water only, leaving solid food in the stomach and creating a high aspiration risk.",
+        "Four hours suffices for breast milk in infants, whereas adult solid meals require at least 6–8 hours for reliable gastric emptying.",
+        null,
+        "Prolonged fasting of 10–12 hours is unnecessary and promotes dehydration, hypoglycemia, and perioperative discomfort.",
+        "Skipping preoperative fasting before elective general anesthesia exposes the patient to severe aspiration pneumonitis (Mendelson's syndrome)."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2, 2025 May B1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A patient has been on beta blockers for 1 year and is having surgery. What should be done?",
+      "o": [
+        "Continue beta blockers on the day of operation",
+        "Double beta blockers on the day of operation",
+        "Stop beta blockers 24 hours before",
+        "Shift to calcium channel blockers"
+      ],
+      "a": 0,
+      "e": "Chronic beta-blocker therapy must be continued up to and including the morning of surgery with a small sip of water. Abrupt discontinuation causes beta-receptor upregulation rebound, precipitating severe tachycardia, rebound hypertension, arrhythmias, and perioperative myocardial ischemia.",
+      "x": [
+        null,
+        "Doubling the maintenance dose preoperatively risks profound intraoperative bradycardia, hypotension, and heart block.",
+        "Stopping chronic beta blockers 24 hours before surgery provokes dangerous sympathetic rebound tachycardia and coronary ischemia.",
+        "Switching abruptly to a calcium channel blocker fails to prevent beta-blocker withdrawal rebound and introduces unpredictable hemodynamic interactions under anesthesia."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final"
+    },
+    {
+      "t": 3,
+      "q": "A 63-year-old female underwent an operation and received 8 mg morphine as an analgesic. A common complication in the perioperative period could be:",
+      "o": [
+        "Gastric mucosa ulceration",
+        "Respiratory depression",
+        "Renal impairment",
+        "Cardiac depression",
+        "All of the above"
+      ],
+      "a": 1,
+      "e": "Morphine activates central mu-opioid receptors in the brainstem medullary respiratory center, blunting its chemoreceptor responsiveness to rising arterial carbon dioxide tension. In an older postoperative patient (especially after a substantial 8 mg dose), this causes dose-dependent respiratory depression with bradypnea, hypercapnia, and hypoxemia.",
+      "x": [
+        "Gastric mucosal ulceration and bleeding are characteristic adverse effects of nonsteroidal anti-inflammatory drugs (NSAIDs), not opioid analgesics.",
+        null,
+        "Direct nephrotoxicity is associated with nonsteroidal anti-inflammatory drugs or aminoglycosides rather than morphine (though renal failure delays excretion of morphine-6-glucuronide).",
+        "Morphine causes minimal direct myocardial depression at analgesic doses (producing mainly mild venodilation via histamine release).",
+        "Because gastric ulceration, nephrotoxicity, and direct cardiac depression are not typical direct complications of morphine, 'All of the above' is incorrect."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1"
+    },
+    {
+      "t": 4,
+      "q": "Regarding acid-base status, the pH value of:",
+      "o": [
+        "7.31 is normal",
+        "7.39 is alkalosis",
+        "6.99 means that there is severe alkalosis",
+        "7.00 is normal",
+        "7.49 is alkalosis"
+      ],
+      "a": 4,
+      "e": "Normal arterial blood pH lies narrowly between 7.36 and 7.44 (7.40 ± 0.04; clinically 7.35–7.45). Any arterial pH above 7.44 indicates alkalemia (alkalosis), making 7.49 the only accurate statement.",
+      "x": [
+        "A pH of 7.31 is below the lower normal limit (7.36) and therefore represents acidosis, not normal acid-base balance.",
+        "A pH of 7.39 lies squarely within the normal physiological range (7.36–7.44).",
+        "A pH of 6.99 is profoundly low and signifies severe, life-threatening acidosis rather than alkalosis.",
+        "A pH of 7.00 is chemically neutral for pure water but represents severe, critical acidemia in human arterial blood.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Mar B2, 2025 Feb B2",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "Common complications in the ICU after cardiac surgery are all of the following except:",
+      "o": [
+        "Splenomegaly",
+        "Psychosis",
+        "Cerebral embolism (air, thrombus)",
+        "Renal dysfunction",
+        "Cardiac arrhythmias"
+      ],
+      "a": 0,
+      "e": "Splenomegaly is not a recognized acute postoperative complication of cardiac surgery in the intensive care unit (ICU). Post-cardiac surgical intensive care surveillance instead focuses on hemodynamic instability, arrhythmias, cardiac tamponade, thromboembolic or air-embolic neurologic injury, postoperative delirium/psychosis, and acute kidney injury.",
+      "x": [
+        null,
+        "True statement — intensive care unit (ICU) delirium and postoperative psychosis frequently follow cardiopulmonary bypass due to neuroinflammation, sleep disruption, and metabolic shifts.",
+        "True statement — aortic cannulation, valve manipulation, and cardiopulmonary bypass carry a well-known risk of cerebral air or thromboembolism.",
+        "True statement — low-output states, non-pulsatile bypass perfusion, and hemolysis commonly precipitate postoperative acute renal dysfunction.",
+        "True statement — atrial fibrillation, ventricular ectopy, and conduction blocks are among the commonest postoperative cardiac surgical complications."
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 4,
+      "q": "The most important equipment that distinguishes the ICU from intermediate care is:",
+      "o": [
+        "ECG monitor",
+        "Noninvasive blood pressure equipment",
+        "Pulse oximeter",
+        "Mechanical ventilators",
+        "All of the above"
+      ],
+      "a": 3,
+      "e": "While basic noninvasive monitoring (electrocardiography, pulse oximetry, and noninvasive blood pressure) is routinely available in intermediate/high-dependency step-down units, mechanical ventilators for invasive organ support of respiratory failure are the defining life-support capability that distinguishes a full intensive care unit (ICU) from intermediate care.",
+      "x": [
+        "Electrocardiography (ECG) telemetry monitors are standard equipment in intermediate care units as well as intensive care units.",
+        "Noninvasive automated blood pressure cuffs are routinely present in general wards and intermediate care units.",
+        "Pulse oximetry is universal across wards, recovery rooms, and intermediate care units.",
+        null,
+        "Because basic noninvasive monitors are shared with intermediate care units, only mechanical ventilation specifically separates full intensive care."
+      ],
+      "p": 1,
+      "s": "2024 May B1"
+    },
+    {
+      "t": 4,
+      "q": "A comatose patient in the ICU is likely to have which of the following complications?",
+      "o": [
+        "Hypertension",
+        "Weight gain",
+        "Polyuria",
+        "Bed sores"
+      ],
+      "a": 3,
+      "e": "Bed sores (pressure ulcers) are the most common complication of prolonged immobility in comatose intensive care unit (ICU) patients, resulting from sustained tissue ischemia over bony prominences (sacrum, heels, occiput). Prevention requires regular 2-hourly turning, pressure-relieving mattresses, skin hygiene, and adequate nutrition.",
+      "x": [
+        "Comatose intensive care patients are not characteristically prone to sustained hypertension as a complication of immobility (indeed sepsis or sedatives more often cause hypotension).",
+        "Critical illness induces hypercatabolism and malnutrition with lean muscle wasting rather than true weight gain.",
+        "Polyuria is not a typical complication of coma unless specific pathology such as diabetes insipidus or diuretic therapy is present.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Nov Final"
+    },
+    {
+      "t": 3,
+      "q": "Which drug antagonizes opioid-induced respiratory depression and requires continued monitoring because its effect wears off quickly?",
+      "o": [
+        "Flumazenil",
+        "Neostigmine",
+        "Naloxone",
+        "Atropine",
+        "Ketamine"
+      ],
+      "a": 2,
+      "e": "Naloxone is a pure competitive opioid receptor antagonist that rapidly reverses opioid-induced respiratory depression and sedation. Because naloxone has a shorter plasma half-life (30–60 minutes) than morphine and most other opioids, renarcotization and recurrent respiratory depression can occur as naloxone wears off, requiring close observation and repeat dosing if needed.",
+      "x": [
+        "Flumazenil is a competitive benzodiazepine receptor antagonist and has no reversal effect on opioid receptors.",
+        "Neostigmine is an acetylcholinesterase inhibitor used to reverse non-depolarizing neuromuscular blocking agents, not opioids.",
+        null,
+        "Atropine is an antimuscarinic agent used to treat bradycardia and dry airway secretions, not opioid toxicity.",
+        "Ketamine is an N-methyl-D-aspartate (NMDA) receptor antagonist used as an anesthetic and analgesic adjunct, not an opioid antagonist."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "A 58-year-old man with chronic renal failure on hemodialysis via a left forearm arteriovenous fistula is scheduled for general anesthesia. Which intraoperative precaution is essential?",
+      "o": [
+        "Place the blood pressure cuff on the left arm to monitor fistula patency",
+        "Avoid blood pressure measurement and intravenous cannulation in the fistula arm, and reduce anesthetic drug doses",
+        "Increase all induction drug doses because of uremic enzyme induction",
+        "Administer potassium-rich intravenous fluids routinely during surgery",
+        "Perform spinal anesthesia without checking coagulation status"
+      ],
+      "a": 1,
+      "e": "In patients with chronic renal failure, blood pressure cuffs and venipuncture must strictly avoid the limb carrying an arteriovenous (AV) fistula to prevent thrombosis, hematoma, or loss of dialysis access. Additionally, hypoalbuminemia and metabolic acidosis increase the unbound active fraction of intravenous anesthetics entering the brain, requiring reduced drug doses.",
+      "x": [
+        "Inflating a blood pressure cuff over an arteriovenous fistula compresses blood flow and risks catastrophic fistula thrombosis.",
+        null,
+        "Uremic patients require lower—not higher—doses of anesthetic agents due to hypoalbuminemia, reduced renal drug clearance, and heightened central nervous system sensitivity.",
+        "Patients with chronic renal failure are prone to life-threatening hyperkalemia, so potassium-containing fluids must be avoided unless documented hypokalemia is present.",
+        "Uremia impairs platelet function and dialysis patients receive heparin, so neuraxial anesthesia requires careful exclusion of coagulopathy beforehand."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "During general anesthesia maintenance in a patient with advanced liver cirrhosis, why should nitrous oxide be avoided?",
+      "o": [
+        "It directly triggers acute hepatic necrosis via toxic metabolites",
+        "It worsens hypoxemia in the presence of intrapulmonary shunts",
+        "It induces severe intraoperative hypertension",
+        "It blocks neuromuscular transmission irreversibly",
+        "It precipitates acute hepatorenal syndrome within minutes"
+      ],
+      "a": 1,
+      "e": "Patients with chronic liver disease frequently develop intrapulmonary vascular shunts (hepatopulmonary syndrome) and reduced lung volumes from ascites, lowering their oxygen reserve. Avoiding nitrous oxide (N2O) allows delivery of a higher inspired oxygen concentration and prevents diffusion hypoxia and worsening arterial hypoxemia.",
+      "x": [
+        "Direct immune-mediated hepatotoxicity is classically associated with halothane, not nitrous oxide.",
+        null,
+        "Nitrous oxide does not produce severe hypertension in cirrhotic patients, who typically exhibit a vasodilated hyperdynamic circulation.",
+        "Nitrous oxide is an inhaled analgesic/anesthetic gas that does not block neuromuscular junction receptors.",
+        "Hepatorenal syndrome is precipitated by hypotension, hypovolemia, and nephrotoxins rather than nitrous oxide exposure."
+      ]
+    },
+    {
+      "t": 3,
+      "q": "All of the following are contraindications to nonsteroidal anti-inflammatory drugs (NSAIDs) for postoperative pain control EXCEPT:",
+      "o": [
+        "Active peptic ulcer disease",
+        "Renal insufficiency",
+        "Aspirin- or NSAID-induced asthma",
+        "Third-trimester pregnancy",
+        "Controlled essential hypertension with normal renal function"
+      ],
+      "a": 4,
+      "e": "Controlled essential hypertension with intact renal function is not an absolute contraindication to short-term postoperative nonsteroidal anti-inflammatory drugs (NSAIDs), which provide opioid-sparing analgesia without respiratory depression. Conversely, active peptic ulceration, renal impairment, NSAID-exacerbated asthma, and third-trimester pregnancy are strict contraindications owing to cyclooxygenase inhibition.",
+      "x": [
+        "True statement — cyclooxygenase-1 inhibition depletes gastroprotective mucosal prostaglandins and precipitates upper gastrointestinal bleeding or perforation in active peptic ulcer disease.",
+        "True statement — inhibiting renal vasodilatory prostaglandins reduces afferent arteriolar perfusion and worsens acute kidney injury in renal insufficiency.",
+        "True statement — cyclooxygenase blockade shunts arachidonic acid toward leukotriene synthesis, triggering severe bronchospasm in aspirin/NSAID-sensitive asthmatics.",
+        "True statement — third-trimester nonsteroidal anti-inflammatory drugs risk premature closure of the fetal ductus arteriosus and oligohydramnios.",
+        null
+      ]
+    },
+    {
+      "t": 3,
+      "q": "Which postoperative analgesic modality is considered the gold standard allowing patients to self-titrate pain relief without analgesic gaps?",
+      "o": [
+        "Intramuscular opioids given on fixed 8-hourly schedules",
+        "Patient-controlled analgesia (PCA)",
+        "Oral paracetamol monotherapy",
+        "Topical local anesthetic cream",
+        "Single preoperative dose of benzodiazepine"
+      ],
+      "a": 1,
+      "e": "Patient-controlled analgesia (PCA) uses a programmable computerized pump (via intravenous or epidural routes) with a built-in lockout interval so patients can safely self-administer small incremental analgesic boluses as pain arises. It eliminates nursing administration delays ('analgesic gaps'), achieves higher patient satisfaction, and serves as the gold standard for postoperative pain titration.",
+      "x": [
+        "Fixed-interval intramuscular injections produce erratic peaks and troughs with painful delays between doses and higher sedation risks.",
+        null,
+        "Oral paracetamol alone is suitable for mild pain as part of multimodal analgesia but cannot adequately control severe postoperative pain.",
+        "Topical local anesthetics numb only superficial skin or mucous membranes and provide no relief for deep visceral or surgical wound pain.",
+        "Benzodiazepines provide anxiolysis and amnesia rather than analgesia."
+      ]
+    }
+  ]
+}

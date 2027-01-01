@@ -1,0 +1,199 @@
+{
+  "id": "cts",
+  "title": "Cardiothoracic Surgery",
+  "col": "#9f1239",
+  "topics": [
+    "Valve Replacement & Cardiac Operations",
+    "Thoracic Infections & Cardiac Approaches"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "Which of the following statements is false regarding valve replacement?",
+      "o": [
+        "Mitral valve replacement can be approached via median sternotomy or left thoracotomy",
+        "MRI is not contraindicated after metallic valve surgery",
+        "Metallic valve needs lifelong anticoagulation with warfarin to target INR between 2-3",
+        "Tissue valve is more suitable for old age",
+        "Life span of tissue valve is 7-10 years"
+      ],
+      "a": 0,
+      "e": "Mitral valve replacement is approached via a standard median sternotomy or a minimally invasive right thoracotomy (entering the left atrium from the right side behind the interatrial groove), not a left thoracotomy. A left thoracotomy is reserved for pulmonary resections (such as lobectomy or segmentectomy) or descending thoracic aortic operations rather than open-heart mitral valve replacement.",
+      "x": [
+        null,
+        "True statement — modern mechanical heart valves are fabricated from non-ferromagnetic pyrolytic carbon and titanium alloys, so magnetic resonance imaging (MRI) is not contraindicated.",
+        "True statement — mechanical valves are thrombogenic and require lifelong oral warfarin anticoagulation monitored by the international normalized ratio (INR), taught in the course as a target of 2–3 (modern cardiology guidelines specify 2.5–3.5 for mechanical mitral prostheses).",
+        "True statement — bioprosthetic (tissue) valves avoid lifelong anticoagulation and carry lower bleeding risk, making them preferable in elderly patients whose life expectancy matches valve durability.",
+        "True statement — biological tissue valves undergo progressive structural calcific degeneration and have a limited functional lifespan of roughly 7–10 years."
+      ],
+      "p": 1,
+      "s": "2025 Feb B2, 2025 May B1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "As regards mitral valve replacement, which of the following is false?",
+      "o": [
+        "A daily dose of Clexane is needed for life",
+        "MRI is not contraindicated in cases with mechanical mitral valve replacement",
+        "Tissue valve has less life span than metallic valves",
+        "Anticoagulation must be monitored by INR for life",
+        "Mitral valve replacement can be done through minimally invasive right thoracotomy"
+      ],
+      "a": 0,
+      "e": "Patients with mechanical mitral prostheses require lifelong oral vitamin K antagonist therapy (warfarin), not lifelong daily subcutaneous low-molecular-weight heparin (enoxaparin/Clexane). Low-molecular-weight heparin is used only briefly as perioperative bridging therapy when warfarin is paused or during specific periods of pregnancy.",
+      "x": [
+        null,
+        "True statement — modern mechanical prosthetic valves are non-ferromagnetic and safe for magnetic resonance imaging (MRI).",
+        "True statement — bioprosthetic tissue valves degenerate within roughly 7–10 years, whereas mechanical metallic valves are structurally durable for decades.",
+        "True statement — lifelong warfarin therapy after mechanical valve replacement must be monitored regularly with the international normalized ratio (INR) to balance thrombosis and bleeding risks.",
+        "True statement — besides median sternotomy, mitral valve replacement can be performed via a minimally invasive right thoracotomy to access the left atrium."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Which of the following statements is false regarding mechanical (metallic) valve?",
+      "o": [
+        "MRI is contraindicated for the first 6 months after surgery",
+        "Needs lifelong anticoagulation",
+        "Target INR is 2-3",
+        "Lives longer than tissue valve"
+      ],
+      "a": 0,
+      "e": "Magnetic resonance imaging (MRI) is not contraindicated at any time—including the first 6 months—after implantation of modern mechanical heart valves, because their pyrolytic carbon and titanium components experience negligible magnetic deflection or heating at standard clinical field strengths. Imaging should not be withheld when clinically indicated.",
+      "x": [
+        null,
+        "True statement — mechanical valves present a foreign, thrombogenic surface to circulating blood and mandate lifelong systemic oral anticoagulation with warfarin.",
+        "True statement — oral warfarin therapy is titrated to maintain a therapeutic international normalized ratio (INR) taught as 2–3 in the course (2.5–3.5 for mechanical mitral prostheses in modern guidelines).",
+        "True statement — mechanical prostheses offer far superior structural durability compared with biological tissue valves, which typically wear out after 7–10 years."
+      ],
+      "p": 1,
+      "s": "2024 Final, 2024 Mar B2, 2024 Aug A2, 2024 Nov A1, 2025 Nov Final, 2025 Oct A1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Which of the following statements is true regarding valve replacement?",
+      "o": [
+        "MRI is contraindicated after metallic valve surgery",
+        "Metallic valve needs lifelong anticoagulation with heparin",
+        "Tissue valve is best (suitable) for young age",
+        "Minimally invasive thoracotomy can be used for mitral valve replacement"
+      ],
+      "a": 3,
+      "e": "Mitral valve replacement can be performed through a minimally invasive right thoracotomy in addition to conventional median sternotomy, offering direct access to the left atrium with smaller incisions and faster recovery. Modern minimally invasive approaches avoid full sternal division while achieving equivalent valve exposure.",
+      "x": [
+        "Magnetic resonance imaging (MRI) is safe and not contraindicated after modern mechanical valve implantation because contemporary prostheses are non-ferromagnetic.",
+        "Mechanical valves require lifelong oral anticoagulation with warfarin, not lifelong parenteral heparin.",
+        "Tissue valves degenerate within 7–10 years and accelerate calcification in younger patients, so mechanical valves are preferred for young patients while tissue valves suit older patients.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 May B1",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "A 52-year-old man has persistent fever, dyspnea, and stony dullness 3 weeks after bacterial pneumonia. Chest imaging shows a thick visceral pleural peel trapping the right lung. What is the definitive surgical treatment?",
+      "o": [
+        "Sensitivity-appropriate oral antibiotics alone",
+        "Simple needle thoracocentesis only",
+        "Intrapleural thrombolytics alone",
+        "Video-assisted thoracoscopic surgery (VATS) or open decortication",
+        "Immediate pneumonectomy"
+      ],
+      "a": 3,
+      "e": "Three weeks after pneumonia, pleural empyema progresses to the Stage III chronic organizing phase, in which fibroblast and capillary ingrowth forms a dense collagen peel encasing the visceral pleura and trapping the underlying lung. Definitive treatment requires surgical decortication via video-assisted thoracoscopic surgery (VATS) or open thoracotomy to strip the constricting peel and allow full lung re-expansion.",
+      "x": [
+        "Antibiotics alone are effective only in Stage I (acute exudative phase, days 2–5), when pleural fluid is thin, non-loculated, and low in cellular content.",
+        "Needle thoracocentesis confirms pus and obtains cultures for sensitivity testing but cannot evacuate organized fibrin or remove a fibrous pleural peel.",
+        "Intrapleural thrombolytics help break down early fibrinous septations in Stage II empyema in poor surgical candidates, but they cannot dissolve mature Stage III collagen.",
+        null,
+        "Pneumonectomy is excessive and destructive because the underlying pulmonary parenchyma is viable once freed from the surrounding pleural peel."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Perforation of an untreated pleural empyema through an intercostal space to form a subcutaneous chest wall abscess is known as:",
+      "o": [
+        "Bronchopleural fistula",
+        "Fibrothorax",
+        "Empyema necessitans",
+        "Clagett window",
+        "Pancoast abscess"
+      ],
+      "a": 2,
+      "e": "Empyema necessitans occurs when pressurized pus inside an untreated pleural empyema tracks directly through the parietal pleura and intercostal muscles to present as a fluctuant subcutaneous chest wall abscess. Recognizing this direct chest wall extension prompts urgent surgical drainage and eradication of the underlying pleural sepsis.",
+      "x": [
+        "A bronchopleural fistula represents internal rupture of an empyema into a bronchus, causing expectoration of copious purulent sputum and persistent air leak rather than a subcutaneous chest wall mass.",
+        "Fibrothorax is dense pleural fibrosis and calcification that contracts the hemithorax and restricts lung expansion without pointing through the chest wall.",
+        null,
+        "A Clagett window is a surgically created open thoracostomy used for chronic pleural drainage when the lung fails to re-expand after decortication.",
+        "Pancoast refers to a superior pulmonary sulcus tumor invading the brachial plexus and sympathetic chain, not spontaneous chest wall rupture of an empyema."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "All of the following are indications for surgical intervention in lung abscess EXCEPT:",
+      "o": [
+        "Failed targeted antibiotic therapy",
+        "Persistent endobronchial obstruction",
+        "Formation of an empyema or bronchopleural fistula",
+        "Inability to rule out underlying malignancy",
+        "Uncomplicated primary lung abscess responding to initial antibiotics"
+      ],
+      "a": 4,
+      "e": "Approximately 90% of uncomplicated primary lung abscesses resolve completely with 6–8 weeks of targeted intravenous-to-oral antibiotic therapy combined with aggressive chest physiotherapy, without needing surgery. Operative resection or drainage is reserved for medical failure, structural complications, hemorrhage, or suspected obstructing neoplasm.",
+      "x": [
+        "True statement — persistence of sepsis or cavity enlargement despite adequate targeted antibiotic therapy warrants surgical drainage or resection.",
+        "True statement — persistent bronchial obstruction (from a foreign body or stricture) prevents internal drainage through the airway and requires intervention.",
+        "True statement — rupture into the pleural space creating an empyema or bronchopleural fistula requires surgical drainage and pleural management.",
+        "True statement — a cavitating pulmonary mass in which bronchogenic carcinoma cannot be excluded requires surgical resection for definitive diagnosis and cure.",
+        null
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Which surgical incision is best suited for minimally invasive isolated aortic valve replacement owing to the superficial position of the aortic valve?",
+      "o": [
+        "Left posterolateral thoracotomy",
+        "Mini-sternotomy",
+        "Subxiphoid laparotomy",
+        "Transverse cervical collar incision",
+        "Left anterolateral thoracotomy"
+      ],
+      "a": 1,
+      "e": "A mini-sternotomy (partial upper sternotomy) divides only the upper sternum directly over the superficial ascending aorta and aortic root, making it the preferred minimally invasive incision for isolated aortic valve replacement. It preserves lower sternal stability while maintaining rapid conversion access to full median sternotomy if needed.",
+      "x": [
+        "Left posterolateral thoracotomy is used for pulmonary resections (such as segmentectomy or lobectomy) and descending aortic procedures, not open-heart valve replacement.",
+        null,
+        "Subxiphoid approaches allow pericardial window drainage for tamponade but provide no exposure of the ascending aorta or aortic valve.",
+        "A transverse cervical collar incision exposes the thyroid and parathyroid glands in the neck, far superior to the aortic root.",
+        "Left anterolateral thoracotomy is used for emergency resuscitative thoracotomy or left ventricular apex access, whereas isolated aortic valve replacement requires upper sternal exposure."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "During cardiopulmonary bypass, antegrade cardioplegia solution (rich in potassium chloride) is infused into the ascending aorta just above the aortic valve. In which condition is antegrade cardioplegia contraindicated?",
+      "o": [
+        "Mitral stenosis",
+        "Aortic incompetence",
+        "Tricuspid regurgitation",
+        "Atrial septal defect",
+        "Patent foramen ovale"
+      ],
+      "a": 1,
+      "e": "Antegrade cardioplegia relies on a competent aortic valve to force potassium-rich arresting solution into the right and left coronary ostia after distal aortic cross-clamping. In aortic incompetence (regurgitation), the solution leaks backward across the incompetent valve into the left ventricle, causing dangerous ventricular distension and poor myocardial protection; retrograde cardioplegia via the coronary sinus (or direct coronary ostial cannulation) is required instead.",
+      "x": [
+        "Mitral stenosis restricts left atrial emptying into the left ventricle but leaves aortic valve competence intact, so antegrade aortic root cardioplegia effectively perfuses the coronary arteries.",
+        null,
+        "Tricuspid regurgitation affects the right atrioventricular valve and does not impair aortic root pressurization or antegrade coronary perfusion.",
+        "An atrial septal defect shunts blood between the atria and does not prevent aortic root cardioplegia from entering the coronary arteries.",
+        "A patent foramen ovale is an interatrial communication that has no effect on aortic valve competence during antegrade cardioplegia infusion."
+      ]
+    }
+  ]
+}

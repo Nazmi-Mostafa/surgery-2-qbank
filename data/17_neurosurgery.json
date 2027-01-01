@@ -1,0 +1,626 @@
+{
+  "id": "neuro",
+  "title": "Neurosurgery",
+  "col": "#3730a3",
+  "topics": [
+    "Head Injury, GCS & Skull Base Fractures",
+    "Intracranial Hemorrhage & Raised ICP",
+    "Spine Trauma, Cord Injury & Degenerative Disease",
+    "Hydrocephalus & Congenital Malformations"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "All of the following are symptoms and signs of basal skull fracture except:",
+      "o": [
+        "CSF rhinorrhea",
+        "Raccoon’s eye",
+        "Battle’s sign",
+        "Cranial nerve injury",
+        "Papilledema"
+      ],
+      "a": 4,
+      "e": "Papilledema is optic disc swelling caused by sustained or subacute elevation of intracranial pressure transmitted along the optic nerve sheath, rather than a direct localizing sign of an acute basal skull fracture. Acute skull base fractures instead manifest through dural tearing (cerebrospinal fluid leaks), venous blood tracking into periorbital or mastoid tissues, and cranial nerve injury traversing basal foramina.",
+      "x": [
+        "True statement — fractures of the anterior cranial fossa through the cribriform plate tear the adjacent dura and arachnoid, producing cerebrospinal fluid (CSF) rhinorrhea.",
+        "True statement — anterior cranial fossa fractures allow blood to track into the loose periorbital tissues, causing bilateral periorbital ecchymosis (raccoon's eyes).",
+        "True statement — middle or posterior fossa petrous temporal fractures cause delayed ecchymosis over the mastoid process (Battle's sign).",
+        "True statement — skull base fracture lines crossing basal foramina frequently injure cranial nerves I, II, VII, or VIII.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 1,
+      "q": "The most common source of bleeding in extradural hemorrhage is:",
+      "o": [
+        "Cavernous sinus",
+        "Anterior cerebral artery",
+        "Middle meningeal artery",
+        "Basilar artery",
+        "Vertebral artery"
+      ],
+      "a": 2,
+      "e": "Extradural (epidural) hematoma most commonly results from blunt lateral head trauma fracturing the thin squamous temporal bone at the pterion, which lacerates the underlying middle meningeal artery. Because bleeding is arterial and high-pressure, blood rapidly strips the dura from the inner table of the skull to form a biconvex lentiform hematoma.",
+      "x": [
+        "Cavernous sinus injury causes carotid-cavernous fistula or cavernous sinus thrombosis rather than typical convex epidural hematoma.",
+        "Anterior cerebral artery rupture typically produces subarachnoid or intraparenchymal hemorrhage within the interhemispheric fissure.",
+        null,
+        "Basilar artery injury causes catastrophic brainstem subarachnoid hemorrhage in the posterior fossa.",
+        "Vertebral artery injury is associated with cervical spine trauma and posterior circulation stroke rather than supratentorial extradural hematoma."
+      ],
+      "p": 1,
+      "s": "2024 Final, 2024 May B1, 2025 Feb B2, 2026 A2",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 0,
+      "q": "Which of the following is not assessed by the Glasgow Coma Scale?",
+      "o": [
+        "Degree of orientation",
+        "Eye opening",
+        "Pupil size",
+        "Verbal response",
+        "Motor response"
+      ],
+      "a": 2,
+      "e": "The classic Glasgow Coma Scale (GCS) evaluates exactly three behavioral domains—eye opening (E1–E4), verbal response (V1–V5), and best motor response (M1–M6)—for a total score from 3 to 15. Pupil size and reactivity are crucial adjuncts in neurological trauma assessment (and are incorporated only in the separate GCS-Pupils modification) but are not components of the standard Glasgow Coma Scale.",
+      "x": [
+        "Degree of orientation is directly evaluated within the verbal response domain of the Glasgow Coma Scale (oriented scores V5 versus confused V4).",
+        "Eye opening is the first core domain of the Glasgow Coma Scale, scored from 1 (none) to 4 (spontaneous).",
+        null,
+        "Verbal response is the second core domain of the Glasgow Coma Scale, scored from 1 (none) to 5 (oriented).",
+        "Best motor response is the third core domain of the Glasgow Coma Scale, scored from 1 (none) to 6 (obeys commands)."
+      ],
+      "p": 1,
+      "s": "2025 Jul A2, 2026 Jul A1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "According to the Glasgow Coma Scale (GCS), a patient with severe head injury should have a score of:",
+      "o": [
+        "More than 15",
+        "13-15",
+        "9-12",
+        "3-8",
+        "Less than 3"
+      ],
+      "a": 3,
+      "e": "Head injury severity is stratified by the Glasgow Coma Scale (GCS) into mild (13–15), moderate (9–12), and severe (3–8). A score of 8 or less signifies coma with loss of protective airway reflexes, mandating immediate endotracheal intubation and neurocritical care.",
+      "x": [
+        "The maximum possible Glasgow Coma Scale score is 15 (E4 + V5 + M6), so a score above 15 does not exist.",
+        "A score of 13–15 defines mild traumatic brain injury.",
+        "A score of 9–12 defines moderate traumatic brain injury.",
+        null,
+        "The minimum possible Glasgow Coma Scale score is 3 (E1 + V1 + M1), so a score below 3 cannot occur."
+      ],
+      "p": 1,
+      "s": "2025 May B1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "According to the Glasgow Coma Scale (GCS), a patient with severe head injury, his score should be:",
+      "o": [
+        "More than 15",
+        "14",
+        "11",
+        "8",
+        "2"
+      ],
+      "a": 3,
+      "e": "Severe traumatic brain injury is defined by a Glasgow Coma Scale (GCS) score of 3 to 8, so 8 is the only valid severe-range value among the choices. At or below a score of 8, patients are comatose and require definitive airway protection.",
+      "x": [
+        "The maximum Glasgow Coma Scale score is 15, making values above 15 impossible.",
+        "A score of 14 lies within the mild head injury range (13–15).",
+        "A score of 11 lies within the moderate head injury range (9–12).",
+        null,
+        "The lowest possible Glasgow Coma Scale score is 3 (E1 + V1 + M1), so 2 is an invalid score."
+      ],
+      "p": 1,
+      "s": "2025 May B1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "A patient is confused, does not open his eyes, and shows abnormal extension on painful stimuli. His GCS is:",
+      "o": [
+        "3",
+        "5",
+        "7",
+        "8",
+        "9"
+      ],
+      "a": 2,
+      "e": "Summing each Glasgow Coma Scale (GCS) subscore from the examination gives: no eye opening (E1) + confused conversation (V4) + abnormal decerebrate extension to pain (M2) = 7. A total score of 7 confirms severe head injury requiring airway protection.",
+      "x": [
+        "A score of 3 requires complete unresponsiveness across all domains (E1 + V1 + M1).",
+        "A score of 5 would occur if the patient made only incomprehensible sounds (V2) rather than confused speech (V4).",
+        null,
+        "A score of 8 would require abnormal decorticate flexion (M3) instead of abnormal extension (M2), or eye opening to pain (E2).",
+        "A score of 9 would require withdrawal from pain (M4) rather than abnormal extension (M2)."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 1,
+      "q": "Most common consequence after trivial hemorrhage in the elderly:",
+      "o": [
+        "Extradural",
+        "Acute subdural",
+        "Chronic subdural",
+        "Subarachnoid",
+        "Intracerebral"
+      ],
+      "a": 2,
+      "e": "Age-related cerebral atrophy widens the subdural space and stretches the cortical bridging veins draining into the dural venous sinuses. Consequently, even minor or forgotten head trauma tears these fragile veins, producing slow venous oozing that gradually expands over weeks into a chronic subdural hematoma.",
+      "x": [
+        "Extradural hematoma results from high-impact arterial injury (middle meningeal artery) associated with skull fractures and is rare in elderly patients because the dura adheres tightly to the aging skull.",
+        "Acute subdural hematoma follows high-energy trauma with rapid brain acceleration-deceleration and presents acutely within hours rather than insidiously after trivial injury.",
+        null,
+        "Non-traumatic subarachnoid hemorrhage is most often due to ruptured saccular (berry) aneurysms rather than trivial venous bleeding.",
+        "Spontaneous intracerebral hemorrhage in older adults is typically caused by chronic hypertension or cerebral amyloid angiopathy rather than minor trauma."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final, 2026 Feb B1",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 0,
+      "q": "Which of the following is a considerable (alarming red-flag) symptom after head trauma?",
+      "o": [
+        "Temporary (transient) confusion",
+        "Vomiting and worsening headache",
+        "Mild headache",
+        "Dizziness"
+      ],
+      "a": 1,
+      "e": "Repeated vomiting and a progressively worsening headache after head trauma are cardinal red-flag signs of rising intracranial pressure from an expanding intracranial hematoma or cerebral edema. They mandate urgent neuroimaging with non-contrast computed tomography (CT) of the brain and neurosurgical evaluation.",
+      "x": [
+        "Brief, self-limited confusion at the moment of impact is a common feature of uncomplicated mild concussion and does not by itself signify progressive mass effect.",
+        null,
+        "A mild, non-progressive headache is a frequent benign post-concussive symptom managed conservatively when no red flags are present.",
+        "Isolated mild dizziness after minor head impact is commonly due to benign post-concussive vestibular disturbance rather than an acute expanding intracranial lesion."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1"
+    },
+    {
+      "t": 0,
+      "q": "A patient who opens his eyes when pinched in the ear, speaks inappropriate words, and localizes pain has a GCS of:",
+      "o": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "a": 3,
+      "e": "Adding the three Glasgow Coma Scale (GCS) components yields: eye opening to painful stimulus (E2) + inappropriate words (V3) + localizing pain (M5) = 10. This score classifies the patient as having a moderate head injury (GCS 9–12).",
+      "x": [
+        "A score of 7 underestimates the motor and verbal responses (e.g., E2 + V2 + M3).",
+        "A score of 8 would correspond to a lower verbal or motor response, such as E2 + V2 + M4.",
+        "A score of 9 would result from withdrawal to pain (M4) rather than purposeful localization (M5).",
+        null,
+        "A score of 11 would require either confused sentences (V4) or eye opening to verbal command (E3)."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2, 2026 May B2",
+      "hy": 1,
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 0,
+      "q": "The following are usual manifestations of brain concussion except:",
+      "o": [
+        "Seizures",
+        "Momentary loss of consciousness",
+        "Posttraumatic amnesia",
+        "Equal and reactive pupils",
+        "Normal CT scan of the brain"
+      ],
+      "a": 0,
+      "e": "Seizures are not a typical feature of simple brain concussion; post-traumatic seizures raise suspicion for focal cortical contusion, intracranial hemorrhage, or depressed skull fracture requiring urgent evaluation. Simple concussion produces transient functional neurological disruption without macroscopic structural brain damage.",
+      "x": [
+        null,
+        "True statement — brief, momentary loss of consciousness or dazed confusion immediately following impact is a classic manifestation of concussion.",
+        "True statement — transient retrograde or anterograde post-traumatic amnesia commonly follows concussive head trauma.",
+        "True statement — because concussion causes no mass effect or uncal herniation, pupils remain equal and briskly reactive to light.",
+        "True statement — non-contrast computed tomography (CT) of the brain is normal in uncomplicated concussion because injury is functional rather than structural."
+      ],
+      "p": 1,
+      "s": "2024 May B1"
+    },
+    {
+      "t": 0,
+      "q": "A child came to the emergency room after head trauma. Which of the following is the appropriate management?",
+      "o": [
+        "The first step is to establish a patent airway",
+        "Discharge the patient",
+        "The ideal fluid for resuscitation is 0.45% saline and dextrose 5%",
+        "History of the cause is not important"
+      ],
+      "a": 0,
+      "e": "Following Advanced Trauma Life Support (ATLS) primary survey principles, the first priority in any pediatric head trauma patient is establishing a patent airway with cervical spine protection. Preventing hypoxia and hypercapnia immediately limits secondary ischemic brain injury and cerebral vasodilation.",
+      "x": [
+        null,
+        "Discharging a head-injured child without structured neurological assessment and risk stratification risks missing a delayed intracranial hematoma.",
+        "Hypotonic fluids (0.45% saline) and dextrose-containing solutions worsen cerebral edema and hyperglycemia-related secondary brain injury; isotonic crystalloid (0.9% normal saline) is preferred.",
+        "Mechanism of injury (such as fall height, high-speed collision, or suspected non-accidental trauma) is essential to estimate intracranial injury risk and guide computed tomography imaging."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1, 2026 Feb B1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Which of the following eye-opening responses receives the highest score on the Glasgow Coma Scale (GCS)?",
+      "o": [
+        "Spontaneous eye opening",
+        "Eye opening to verbal command",
+        "Eye opening to pain",
+        "No eye opening"
+      ],
+      "a": 0,
+      "e": "On the Glasgow Coma Scale (GCS), the eye-opening subscore ranges from 1 to 4, with spontaneous eye opening earning the highest score of E4. It demonstrates intact ascending reticular activating system arousal without external stimulation.",
+      "x": [
+        null,
+        "Eye opening to speech or verbal command scores E3, one point below spontaneous opening.",
+        "Eye opening only to painful stimuli scores E2, indicating depressed arousal.",
+        "Absence of eye opening despite painful stimulation receives the lowest score of E1."
+      ],
+      "p": 1,
+      "s": "2026 A2"
+    },
+    {
+      "t": 2,
+      "q": "Most initial management of spine injury in a severely polytraumatized patient should be:",
+      "o": [
+        "Securing patent airway and circulation",
+        "Spinal immobilization",
+        "Urine catheterization to assess for urine retention",
+        "CT brain to exclude associated brain injury",
+        "Complete blood count and coagulation profile"
+      ],
+      "a": 0,
+      "e": "In any severely polytraumatized patient, resuscitation follows the primary survey (ABCDE) sequence: securing a patent airway (while maintaining manual inline cervical spine stabilization) and supporting breathing and circulation take immediate priority over all secondary interventions. Hypoxia and hypotension rapidly aggravate secondary spinal cord ischemia.",
+      "x": [
+        null,
+        "Spinal immobilization is maintained concurrently during airway care and throughout transport, but treating immediate airway obstruction and shock (airway and circulation) is the foremost life-saving step.",
+        "Urinary catheterization is an adjunct performed after primary resuscitation to monitor urine output and relieve neurogenic bladder retention (after excluding urethral injury).",
+        "Computed tomography (CT) of the brain and spine is performed only once the patient's airway, breathing, and circulation are stabilized.",
+        "Laboratory tests such as complete blood count and coagulation studies are supportive adjuncts that must never precede primary ABCDE stabilization."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "Most initial management of spine injury in a severely polytraumatized patient should be:",
+      "o": [
+        "Securing patent airway",
+        "Spinal immobilization",
+        "Urine catheterization to assess for urine retention",
+        "CT brain to exclude associated brain injury",
+        "Complete blood count and coagulation profile"
+      ],
+      "a": 0,
+      "e": "According to the primary trauma survey (ABCDE), securing a patent airway (with simultaneous cervical spine protection) is the single highest initial priority in a severely polytraumatized patient. Airway obstruction causes fatal hypoxia within minutes and exacerbates secondary ischemic injury to both the brain and spinal cord.",
+      "x": [
+        null,
+        "Cervical and thoracolumbar immobilization must accompany handling, yet establishing an unobstructed airway remains the first step of the primary survey.",
+        "Urinary catheterization is a secondary resuscitation adjunct used after airway and hemodynamic stabilization.",
+        "Computed tomography (CT) scanning is delayed until the patient is resuscitated and hemodynamically stable.",
+        "Baseline blood tests are drawn during intravenous access after immediate life-threatening airway issues are addressed."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "All of the following are usual signs of acute hydrocephalus in adults except:",
+      "o": [
+        "Papilledema",
+        "Lateral rectus palsy",
+        "Tense anterior fontanelle",
+        "Cushing’s reflex",
+        "Deterioration of consciousness"
+      ],
+      "a": 2,
+      "e": "The anterior fontanelle normally ossifies and closes by 12–18 months of age, so a bulging or tense anterior fontanelle is strictly an infantile sign of raised intracranial pressure and cannot occur in adults. Because the adult skull is a rigid closed box, acute hydrocephalus manifests instead with severe intracranial hypertension signs.",
+      "x": [
+        "True statement — elevated intracranial pressure transmitted along the optic nerve sheath impairs axoplasmic flow and causes bilateral papilledema.",
+        "True statement — downward brainstem shift stretches the long intracranial course of the abducens nerve (cranial nerve VI), causing false-localizing lateral rectus palsy and diplopia.",
+        null,
+        "True statement — brainstem compression from acute intracranial hypertension triggers Cushing's reflex (hypertension, bradycardia, and irregular respiration).",
+        "True statement — acute ventricular dilatation and compression of the ascending reticular activating system lead to drowsiness, confusion, and progressive coma."
+      ],
+      "p": 1,
+      "s": "2024 Final"
+    },
+    {
+      "t": 3,
+      "q": "The most common cause of hydrocephalus is:",
+      "o": [
+        "Infection",
+        "Trauma",
+        "Neoplasm",
+        "Hemorrhage",
+        "Congenital"
+      ],
+      "a": 4,
+      "e": "Congenital anomalies—such as aqueductal stenosis, Chiari II malformation associated with myelomeningocele, and Dandy-Walker malformation—represent the most common overall cause of hydrocephalus, especially in the pediatric population. They obstruct cerebrospinal fluid (CSF) circulation pathways from birth or early infancy.",
+      "x": [
+        "Post-infectious hydrocephalus (e.g., following bacterial or tuberculous meningitis) is an important acquired cause due to arachnoid granulations scarring, but less common overall than congenital causes.",
+        "Post-traumatic hydrocephalus develops after severe head injury or traumatic subarachnoid bleeding, representing a smaller subset of cases.",
+        "Intracranial neoplasms cause obstructive acquired hydrocephalus by compressing the third ventricle, aqueduct, or fourth ventricle, rather than being the commonest overall etiology.",
+        "Intraventricular or subarachnoid hemorrhage causes acquired communicating or obstructive hydrocephalus by impairing cerebrospinal fluid reabsorption.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Aug A2, 2026 May B2",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "The most common cause of acquired hydrocephalus is:",
+      "o": [
+        "Neural tube defect",
+        "Arachnoid cyst",
+        "Aqueductal stenosis",
+        "Skull fracture",
+        "Brain tumour"
+      ],
+      "a": 4,
+      "e": "Among the listed options, a brain tumor is the acquired structural cause of hydrocephalus, obstructing cerebrospinal fluid (CSF) flow along the ventricular system (especially posterior fossa, pineal, or intraventricular masses) or compressing the aqueduct. The remaining classical structural options listed are congenital etiologies.",
+      "x": [
+        "Neural tube defects (such as myelomeningocele with Chiari II malformation) are congenital causes of hydrocephalus.",
+        "Arachnoid cysts are typically congenital developmental duplications of the arachnoid membrane.",
+        "Aqueductal stenosis is the classic congenital cause of non-communicating obstructive hydrocephalus.",
+        "An uncomplicated skull fracture does not directly obstruct cerebrospinal fluid circulation unless complicated by intracranial hemorrhage or meningitis.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Jul A2"
+    },
+    {
+      "t": 3,
+      "q": "Which of the following shunts is connected from the head to the abdomen in the treatment of hydrocephalus?",
+      "o": [
+        "Ventriculo-peritoneal shunt",
+        "Ventriculo-atrial shunt",
+        "Ventriculo-thoracic shunt",
+        "Lumbo-peritoneal shunt",
+        "Endoscopic third ventriculostomy (ETV)"
+      ],
+      "a": 0,
+      "e": "A ventriculoperitoneal (VP) shunt diverts excess cerebrospinal fluid (CSF) through a proximal ventricular catheter in the lateral ventricle, via a pressure-regulated valve, through a subcutaneously tunneled distal tubing into the peritoneal cavity of the abdomen for continuous absorption. It is the standard surgical diversion procedure for most forms of hydrocephalus.",
+      "x": [
+        null,
+        "A ventriculoatrial shunt drains cerebrospinal fluid from the lateral ventricle into the right atrium of the heart via the internal jugular vein.",
+        "A ventriculopleural (ventriculothoracic) shunt drains cerebrospinal fluid into the pleural cavity of the chest, used only when the peritoneum is unsuitable.",
+        "A lumboperitoneal shunt connects the lumbar subarachnoid space (not the cerebral ventricles in the head) to the peritoneal cavity and is limited to communicating hydrocephalus.",
+        "Endoscopic third ventriculostomy (ETV) creates an internal fenestration in the floor of the third ventricle into the interpeduncular cistern without any extracranial tubing."
+      ],
+      "p": 1,
+      "s": "2025 May B1, 2026 Jul A1",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "Most common surgery done for hydrocephalus in children:",
+      "o": [
+        "Craniotomy",
+        "Ventriculothoracic shunt",
+        "Ventriculoperitoneal shunt (VP shunt)",
+        "Repeated lumbar puncture"
+      ],
+      "a": 2,
+      "e": "A ventriculoperitoneal (VP) shunt is the most commonly performed operation for childhood hydrocephalus because the peritoneal cavity provides a large, reliable absorptive surface and accommodates extra coiled tubing as the child grows. It treats both communicating and non-communicating hydrocephalus safely.",
+      "x": [
+        "Craniotomy is performed to resect an obstructing tumor or evacuate a hematoma, not as the routine diversion surgery for hydrocephalus.",
+        "Ventriculothoracic (ventriculopleural) shunting is a second-line fallback reserved for patients with peritoneal adhesions or infection, as it carries a risk of symptomatic pleural effusion.",
+        null,
+        "Repeated lumbar puncture provides only temporary cerebrospinal fluid reduction in communicating hydrocephalus and is contraindicated in obstructive hydrocephalus due to herniation risk."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "Hydrocephalus is primarily due to:",
+      "o": [
+        "Imbalance between secretion and absorption of CSF",
+        "Impaired venous return of the brain",
+        "Compression on spinal cord",
+        "Compression on the brain"
+      ],
+      "a": 0,
+      "e": "Hydrocephalus results fundamentally from an imbalance between cerebrospinal fluid (CSF) production by the choroid plexus and its circulation or absorption by the arachnoid villi—most often due to obstructed outflow or impaired absorption, and rarely overproduction (choroid plexus papilloma). This net accumulation progressively dilates the cerebral ventricles.",
+      "x": [
+        null,
+        "Cerebral venous sinus thrombosis raises intracranial pressure via venous outflow congestion (pseudotumor cerebri) without typically producing primary ventricular enlargement.",
+        "Spinal cord compression produces myelopathy below the lesion rather than intracranial ventricular dilatation.",
+        "Compression of the brain parenchyma is a secondary consequence of ventricular expansion or mass lesions, not the primary mechanism of hydrocephalus."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1"
+    },
+    {
+      "t": 1,
+      "q": "Normal ICP:",
+      "o": [
+        "7-15 mmHg",
+        "16-19 mmHg",
+        "20-25 mmHg",
+        "25-30 mmHg"
+      ],
+      "a": 0,
+      "e": "Normal supine adult intracranial pressure (ICP) is 7–15 mmHg, maintained in equilibrium by the Monro-Kellie doctrine governing the fixed intracranial volume of brain parenchyma, blood, and cerebrospinal fluid. Sustained elevation above 20 mmHg defines pathological intracranial hypertension requiring active treatment.",
+      "x": [
+        null,
+        "Values of 16–19 mmHg are borderline elevated above normal adult physiological limits.",
+        "Pressures of 20–25 mmHg represent clinically significant raised intracranial pressure that warrants therapeutic intervention to preserve cerebral perfusion pressure.",
+        "Pressures of 25–30 mmHg represent severe intracranial hypertension with high risk of cerebral ischemia and brain herniation."
+      ],
+      "p": 1,
+      "s": "2024 Mar B2",
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 1,
+      "q": "All these measures could decrease ICP except:",
+      "o": [
+        "Elevation of the head of the bed >30 degrees",
+        "Decompressive craniectomy",
+        "CSF diversion",
+        "Osmotic agents such as mannitol",
+        "Increase central venous pressure"
+      ],
+      "a": 4,
+      "e": "Increasing central venous pressure (CVP) impedes cerebral venous drainage through the internal jugular veins, causing intracranial venous engorgement and raising rather than lowering intracranial pressure (ICP). By contrast, measures that promote venous outflow, draw out cerebral edema, remove cerebrospinal fluid, or expand cranial volume all effectively lower intracranial pressure.",
+      "x": [
+        "True statement — elevating the head of the bed to 30 degrees (with neutral neck alignment) uses gravity to enhance jugular venous return and reduce intracranial blood volume.",
+        "True statement — decompressive craniectomy removes a large bone flap to expand intracranial vault capacity and relieve refractory intracranial hypertension.",
+        "True statement — cerebrospinal fluid (CSF) diversion via an external ventricular drain directly reduces intracranial fluid volume.",
+        "True statement — osmotic agents such as intravenous mannitol draw free water out of brain parenchyma across an intact blood-brain barrier to reduce cerebral edema.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Nov A1, 2025 Feb B2",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Gold standard investigation for increased ICP:",
+      "o": [
+        "Lumbar puncture",
+        "X-ray",
+        "MRI",
+        "CT"
+      ],
+      "a": 3,
+      "e": "Non-contrast computed tomography (CT) of the brain is the immediate first-line imaging modality in suspected raised intracranial pressure (ICP) because it rapidly identifies mass lesions, acute hemorrhage, hydrocephalus, midline shift, and effacement of the basal cisterns before any invasive intervention. Direct pressure measurement requires an invasive intracranial pressure monitor (or lumbar puncture opening pressure only after computed tomography excludes a mass lesion), as performing a lumbar puncture in the presence of a mass risks fatal tonsillar herniation.",
+      "x": [
+        "Lumbar puncture directly measures cerebrospinal fluid opening pressure in communicating conditions such as idiopathic intracranial hypertension, but it is contraindicated before neuroimaging rules out a space-occupying lesion.",
+        "Plain skull X-ray detects vault fractures or chronic beaten-copper markings in children, not acute raised intracranial pressure or intracranial pathology.",
+        "Magnetic resonance imaging (MRI) offers superior parenchymal detail for tumors and venous thrombosis but is slower and less suitable than computed tomography for urgent acute assessment.",
+        null
+      ],
+      "p": 1,
+      "s": "2025 Nov Final",
+      "tag": "guide",
+      "dg": "ortho_neuro"
+    },
+    {
+      "t": 2,
+      "q": "A 32-year-old man sustains a thoracic stab wound causing hemisection of the spinal cord (Brown-Séquard syndrome). Which pattern of neurological deficits occurs below the lesion?",
+      "o": [
+        "Bilateral loss of motor function and pain with spared proprioception",
+        "Ipsilateral motor weakness and loss of proprioception with contralateral loss of pain and temperature",
+        "Greater weakness in the upper limbs than in the lower limbs",
+        "Isolated bilateral loss of proprioception and two-point discrimination with intact motor power",
+        "Contralateral motor weakness with ipsilateral loss of pain and temperature"
+      ],
+      "a": 1,
+      "e": "In spinal cord hemisection (Brown-Séquard syndrome), the corticospinal tract and dorsal columns have already crossed in the medulla or ascend uncrossed, producing ipsilateral motor paralysis and ipsilateral loss of proprioception and deep sensation below the lesion. Because spinothalamic fibers decussate within 1–2 segments of entering the cord, pain and temperature sensation are lost on the contralateral side below the injury.",
+      "x": [
+        "Bilateral motor paralysis and loss of pain/temperature with preserved dorsal column proprioception characterizes anterior cord syndrome.",
+        null,
+        "Disproportionately greater motor weakness in the upper limbs than the lower limbs defines central cord syndrome.",
+        "Isolated bilateral loss of proprioception and two-point discrimination with intact motor power describes posterior cord syndrome.",
+        "This reverses the anatomical crossing of the tracts: motor paralysis is ipsilateral (uncrossed below the medullary pyramids) while pain and temperature loss is contralateral."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "Which incomplete spinal cord syndrome characteristically produces greater motor weakness in the upper extremities than in the lower extremities?",
+      "o": [
+        "Anterior cord syndrome",
+        "Central cord syndrome",
+        "Posterior cord syndrome",
+        "Brown-Séquard syndrome",
+        "Cauda equina syndrome"
+      ],
+      "a": 1,
+      "e": "Central cord syndrome—typically caused by cervical hyperextension injury in older patients with cervical spondylosis—damages the central portion of the spinal cord. Because corticospinal fibers innervating the upper extremities lie more medially (centrally) than those serving the lower extremities, paresis is disproportionately worse in the arms and hands than in the legs, often accompanied by cape-like ('jacket') pain and temperature loss.",
+      "x": [
+        "Anterior cord syndrome injures the anterior corticospinal and spinothalamic tracts bilaterally, causing severe paraplegia or quadriplegia with preserved posterior column proprioception.",
+        null,
+        "Posterior cord syndrome damages only the dorsal columns, producing loss of proprioception and deep touch while motor power remains intact.",
+        "Brown-Séquard syndrome results from lateral cord hemisection, causing ipsilateral hemiparesis and proprioceptive loss with contralateral pain and temperature loss.",
+        "Cauda equina syndrome compresses lumbosacral nerve roots below the conus medullaris, producing lower motor neuron leg weakness and saddle anesthesia without upper limb involvement."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "A 46-year-old man presents with acute severe low back pain, perineal numbness (saddle anesthesia), bilateral lower limb weakness, and new urinary incontinence. What is the immediate priority in management?",
+      "o": [
+        "Strict bed rest and oral nonsteroidal anti-inflammatory drugs for 6 weeks",
+        "Elective lumbar physiotherapy and epidural steroid injection",
+        "Urgent magnetic resonance imaging (MRI) and emergency surgical decompression",
+        "Plain lumbosacral X-ray and outpatient follow-up in 2 weeks",
+        "Oral antibiotics and lumbar bracing"
+      ],
+      "a": 2,
+      "e": "Sudden-onset saddle anesthesia, bilateral lower motor neuron leg weakness, and bowel or bladder dysfunction define acute cauda equina syndrome from massive compression of the lumbosacral nerve roots below the conus medullaris (commonly by a central herniated disc). It is a true neurosurgical emergency requiring urgent magnetic resonance imaging (MRI) confirmation and immediate surgical decompression to prevent permanent sphincter and motor paralysis.",
+      "x": [
+        "Conservative therapy with bed rest and analgesics is reserved strictly for uncomplicated back pain or radiculopathy without progressive neurological deficits or sphincter compromise.",
+        "Elective physiotherapy and injections dangerously delay decompression and result in irreversible bladder and lower limb deficits.",
+        null,
+        "Plain X-rays cannot visualize herniated discs or neural compression, and deferring care for outpatient follow-up causes permanent neurological disability.",
+        "Antibiotics alone treat uncomplicated infection, whereas acute cauda equina compression (even from an epidural abscess) requires urgent surgical decompression."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "Complete spinal cord injury at or above T6 disrupts descending sympathetic outflow, producing neurogenic shock characterized by:",
+      "o": [
+        "Hypotension, tachycardia, and cold clammy extremities",
+        "Hypertension, bradycardia, and widened pulse pressure",
+        "Hypotension, bradycardia, and warm, dry, flushed skin below the lesion",
+        "Hypertension, tachycardia, and diaphoresis",
+        "Normal blood pressure with isolated flaccid paralysis and areflexia"
+      ],
+      "a": 2,
+      "e": "Complete spinal cord injury at or above T6 interrupts descending sympathetic tone to the vasculature and cardiac accelerator fibers (T1–T4), leaving unopposed parasympathetic vagal outflow. The resulting peripheral vasodilation and loss of compensatory sympathetic chronotropy produce neurogenic shock: hypotension accompanied by bradycardia, warm dry flushed skin below the injury, and sometimes priapism.",
+      "x": [
+        "Hypotension with compensatory tachycardia and cold, clammy, vasoconstricted skin is the classic picture of hypovolemic (hemorrhagic) shock.",
+        "Hypertension with bradycardia and irregular respiration describes Cushing's triad of raised intracranial pressure, not neurogenic shock.",
+        null,
+        "Hypertension and tachycardia reflect excessive sympathetic discharge (such as autonomic dysreflexia later in chronic cord injury), the opposite of acute neurogenic shock.",
+        "Transient flaccid paralysis, hypotonia, and areflexia below the injury without hemodynamic collapse describe spinal shock rather than neurogenic shock."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "All of the following are features of spinal shock EXCEPT:",
+      "o": [
+        "Temporary loss of all spinal cord reflex function caudal to the level of injury",
+        "Flaccid paralysis below the lesion",
+        "Hypotonia and areflexia",
+        "Typical duration of 24–72 hours before transition to spasticity",
+        "Immediate spastic paralysis with hyperreflexia at the moment of injury"
+      ],
+      "a": 4,
+      "e": "Spastic paralysis and hyperreflexia do not appear immediately at the onset of acute spinal cord trauma; they emerge only after spinal shock resolves and isolated lower spinal reflex arcs recover without supraspinal inhibition. During acute spinal shock (lasting typically 24–72 hours), neural circuits caudal to the injury exhibit complete temporary depression with flaccidity, hypotonia, and areflexia.",
+      "x": [
+        "True statement — spinal shock is a temporary physiological silencing of all motor, sensory, and reflex cord activity caudal to the injury site.",
+        "True statement — acute loss of alpha and gamma motor neuron excitability produces flaccid paralysis below the lesion during spinal shock.",
+        "True statement — skeletal muscle tone and deep tendon reflexes are abolished (hypotonia and areflexia) until reflex arcs recover.",
+        "True statement — spinal shock classically lasts 24–72 hours, after which upper motor neuron signs (spastic paresis and hyperreflexia) develop.",
+        null
+      ]
+    }
+  ]
+}

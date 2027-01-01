@@ -1,0 +1,244 @@
+{
+  "id": "peritoneum",
+  "title": "Peritoneum",
+  "col": "#4f46e5",
+  "topics": [
+    "Peritoneum & Secondary Peritonitis",
+    "Intraperitoneal Abscess, TB Peritonitis & Cysts",
+    "Mesenteric Lymphadenitis & Subphrenic Spaces"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "In a patient with acute generalized secondary peritonitis due to gastrointestinal perforation, which organism is most commonly isolated?",
+      "o": [
+        "Streptococcus pneumoniae",
+        "Staphylococcus epidermidis",
+        "Escherichia coli",
+        "Clostridium tetani",
+        "Neisseria gonorrhoeae"
+      ],
+      "a": 2,
+      "e": "Secondary bacterial peritonitis following hollow viscus perforation is polymicrobial and dominated by Gram-negative enteric bacilli, with Escherichia coli being the single most common causative organism. In severe intra-abdominal sepsis, Escherichia coli frequently acts synergistically with anaerobic Bacteroides fragilis, and both are commonly recovered from blood cultures.",
+      "x": [
+        "Streptococcus pneumoniae is a classic blood-borne pathogen of primary (spontaneous) bacterial peritonitis in young children, particularly girls or children with nephrotic syndrome, rather than gastrointestinal perforation.",
+        "Staphylococcus epidermidis is a skin commensal associated with indwelling peritoneal dialysis catheter infections rather than acute enteric perforation.",
+        null,
+        "Clostridium tetani is an anaerobic spore-forming bacillus that causes systemic neuromuscular rigidity from contaminated wounds rather than acute bacterial peritonitis.",
+        "Neisseria gonorrhoeae causes ascending pelvic peritonitis via the Fallopian tubes in women rather than generalized peritonitis from a perforated bowel."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "Four hours after sudden severe epigastric pain from a perforated duodenal ulcer, a patient's pain briefly lessens despite persistent guarding. This stage represents:",
+      "o": [
+        "Spontaneous sealing with complete resolution",
+        "Neutralizing peritonitis (intermediate latent interval)",
+        "Fulminant bacterial septic peritonitis",
+        "Paralytic ileus with mesenteric venous thrombosis",
+        "Localized subphrenic abscess formation"
+      ],
+      "a": 1,
+      "e": "After hollow viscus rupture, patients pass through three clinical phases: initial sudden pain from chemical peritonitis, a brief second phase of neutralizing peritonitis (intermediate latent interval), and a third phase of established bacterial septic peritonitis. During the second phase, alkaline peritoneal exudate dilutes and partially neutralizes spilled acidic gastric and duodenal secretions, creating a deceptive temporary lull in pain even while abdominal guarding and tachycardia persist.",
+      "x": [
+        "True spontaneous sealing rarely occurs in an uncontained perforation, and persistent abdominal wall guarding signals ongoing peritoneal irritation requiring urgent intervention rather than cure.",
+        null,
+        "Established bacterial septic peritonitis is the third phase that follows several hours later with worsening diffuse pain, board-like rigidity, fever, and hemodynamic collapse.",
+        "Mesenteric venous thrombosis causes subacute progressive pain out of proportion to examination findings rather than sudden epigastric pain followed by a transient neutralizing lull.",
+        "Subphrenic abscess is a later localized complication developing days after contamination, not within four hours of acute ulcer perforation."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "All of the following are recognized clinical features of generalized septic peritonitis EXCEPT:",
+      "o": [
+        "Board-like abdominal wall rigidity with rebound tenderness",
+        "Obliteration of liver dullness over the right costal margin in hollow viscus perforation",
+        "Fullness and tenderness in the rectovesical pouch or pouch of Douglas on digital rectal examination",
+        "Hyperactive high-pitched bowel sounds on auscultation",
+        "Hippocratic facies with hypotension and oliguria in late stages"
+      ],
+      "a": 3,
+      "e": "Generalized septic peritonitis induces reflex paralytic ileus from peritoneal inflammation and endotoxemia, producing diminished or completely absent bowel sounds (a silent abdomen) on auscultation. Hyperactive high-pitched bowel sounds are instead a hallmark of early mechanical intestinal obstruction as hyperperistalsis works against a luminal blockage.",
+      "x": [
+        "True statement — involuntary abdominal wall rigidity is the most constant physical sign of bacterial peritonitis, accompanied by diffuse tenderness, guarding, and rebound tenderness from parietal peritoneal irritation.",
+        "True statement — free intraperitoneal air from a perforated hollow viscus rises anteriorly between the liver and right abdominal wall, replacing normal hepatic dullness with resonance over the right costal margin.",
+        "True statement — purulent exudate gravitates into the dependent pelvic cul-de-sac, producing tenderness and boggy fullness anteriorly on digital rectal examination alongside an empty rectum.",
+        null,
+        "True statement — late untreated peritonitis progresses to septic shock and multi-system organ failure with hypotension, weak rapid pulse, cold extremities, oliguria, and sunken pinched Hippocratic facies."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "In a patient with generalized purulent secondary peritonitis requiring urgent surgery, which management principle is most appropriate?",
+      "o": [
+        "Delay laparotomy for 24–48 hours until broad-spectrum antibiotics sterilize the peritoneal cavity",
+        "Limit active preoperative resuscitation to 4–6 hours, then perform laparotomy for source control and peritoneal toilet",
+        "Administer a preoperative enema to decompress the distended colon and relieve paralytic ileus",
+        "Perform primary bowel anastomosis routinely after resection despite heavy purulent contamination",
+        "Place surgical drains solely in the anterior subcutaneous tissue rather than dependent peritoneal spaces"
+      ],
+      "a": 1,
+      "e": "Initial stabilization of generalized secondary peritonitis requires intensive care unit (ICU) monitoring, intravenous fluid resuscitation, broad-spectrum antibiotics, nasogastric decompression, and urinary output monitoring, but preoperative preparation must not exceed 4–6 hours to prevent progression to irreversible septic shock. Prompt exploratory laparotomy achieves definitive source control and thorough peritoneal toilet to halt ongoing contamination.",
+      "x": [
+        "Antibiotics alone cannot sterilize an ongoing intra-abdominal leak, and delaying operative source control for 24–48 hours dramatically increases mortality from progressive sepsis.",
+        null,
+        "Enemas and purgatives stimulate intestinal peristalsis, breaking down natural omental walling-off and disseminating localized infection throughout the peritoneal cavity.",
+        "In the presence of frank pus and severe bowel edema, a primary anastomosis carries a high risk of breakdown and leakage; resected bowel ends are safer exteriorized as a stoma with reconstruction deferred for roughly three months.",
+        "Intra-abdominal drains are placed beside the primary pathology and in the most dependent peritoneal recesses (the hepatorenal pouch of Morison and the pelvis) rather than merely subcutaneously."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "In spontaneous (primary) bacterial peritonitis affecting cirrhotic adults or young children, what is the cornerstone of management once secondary peritonitis is excluded?",
+      "o": [
+        "Systemic broad-spectrum antibiotics and treatment of the underlying condition",
+        "Immediate exploratory laparotomy with peritoneal toilet and dependent drainage",
+        "Repeated large-volume paracentesis alone without antimicrobial therapy",
+        "Diagnostic peritoneal lavage followed by prophylactic appendectomy"
+      ],
+      "a": 0,
+      "e": "Spontaneous (primary) bacterial peritonitis arises without an anatomical breach of the gastrointestinal tract—via hematogenous seeding or bacterial translocation into ascitic fluid in cirrhotic patients or young children (such as those with nephrotic syndrome). Once secondary surgical causes like bowel perforation are carefully ruled out, treatment is strictly non-operative with systemic broad-spectrum antibiotics and optimization of the underlying medical disorder.",
+      "x": [
+        null,
+        "Exploratory laparotomy is reserved for secondary bacterial peritonitis requiring surgical source control; unnecessary surgery in decompensated cirrhosis precipitates hepatic failure and high perioperative mortality.",
+        "Diagnostic paracentesis confirms infection by ascitic polymorphonuclear leukocyte count and culture, but draining fluid without systemic antimicrobial therapy fails to eradicate peritoneal sepsis.",
+        "Diagnostic peritoneal lavage (DPL) and prophylactic appendectomy expose patients with medical peritonitis to avoidable operative morbidity when a surgical source has already been excluded."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Eight days after appendectomy, a patient develops hectic fever, mucous diarrhea, tenesmus, and a boggy tender anterior rectal mass. What is the most likely diagnosis?",
+      "o": [
+        "Pseudomembranous colitis",
+        "Right subphrenic abscess",
+        "Postoperative paralytic ileus",
+        "Acute bacterial prostatitis",
+        "Pelvic abscess in the rectovesical pouch or pouch of Douglas"
+      ],
+      "a": 4,
+      "e": "The pelvis is the most common site of intra-abdominal abscess formation, especially following perforated appendicitis or salpingitis, and diarrhea in any postoperative abdominal patient mandates excluding a pelvic abscess. Pus pooled in the rectovesical pouch or pouch of Douglas irritates the adjacent rectal wall and bladder base to cause mucous diarrhea, tenesmus, and dysuria, with a boggy tender anterior fullness on digital rectal examination (DRE) treated by broad-spectrum antibiotics and ultrasound (US) or computed tomography (CT)-guided drainage (or transrectal drainage when pointing).",
+      "x": [
+        "Pseudomembranous colitis caused by Clostridioides difficile produces watery antibiotic-associated diarrhea and cramping without an extraluminal fluctuant mass indenting the anterior rectal wall.",
+        "Right subphrenic abscess irritates the right hemidiaphragm and phrenic nerve, manifesting with hiccoughs, shoulder-tip pain, and basal pleural findings rather than mucous diarrhea and a palpable rectal mass.",
+        "Postoperative paralytic ileus causes abdominal distension, absent bowel sounds, and absolute constipation rather than mucous diarrhea or a localized pelvic collection.",
+        "Acute bacterial prostatitis causes perineal pain and an exquisitely tender enlarged prostate gland itself, not a post-appendectomy fluctuant supraprostatic collection in the peritoneal cul-de-sac.",
+        null
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Which chest radiograph finding is most characteristic of a postoperative right subphrenic abscess presenting with persistent hectic fever and hiccoughs?",
+      "o": [
+        "Bilateral hilar lymphadenopathy with upper-lobe cavitation",
+        "Widened superior mediastinum with a left apical pleural cap",
+        "Elevated fixed right hemidiaphragm with a sympathetic pleural effusion",
+        "Hyperinflated flattened diaphragms with an enlarged retrosternal air space"
+      ],
+      "a": 2,
+      "e": "Normal cephalad peritoneal fluid currents toward the diaphragmatic lymphatics predispose infected fluid to collect beneath the diaphragm, where purulent irritation of the phrenic nerve (cervical nerve roots C3–C5) provokes hiccoughs and referred shoulder-tip pain. Diaphragmatic splinting and adjacent inflammation produce an elevated, immobile hemidiaphragm with basal atelectasis and a sympathetic pleural effusion on chest radiograph, confirmed on ultrasound (US) or computed tomography (CT) and treated with broad-spectrum antibiotics plus image-guided pigtail catheter drainage.",
+      "x": [
+        "Bilateral hilar lymphadenopathy and upper-lobe cavitary lesions characterize pulmonary tuberculosis or granulomatous lung disease rather than a postoperative subdiaphragmatic collection.",
+        "A widened superior mediastinum with an apical pleural cap indicates blunt thoracic aortic injury after high-energy deceleration trauma rather than intra-abdominal suppuration.",
+        null,
+        "Hyperinflated flattened diaphragms with increased retrosternal lucency reflect chronic air trapping in chronic obstructive pulmonary disease (COPD), not focal subphrenic inflammation."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Regarding tuberculous peritonitis, which pathological type is most common and which type classically causes intestinal obstruction?",
+      "o": [
+        "Ascitic type is most common; adhesive type classically causes intestinal obstruction",
+        "Adhesive type is most common; ascitic type classically causes intestinal obstruction",
+        "Encysted type is most common; ulcerative type is the usual initial presentation",
+        "Ulcerative type is most common; encysted type occurs solely as primary peritoneal disease"
+      ],
+      "a": 0,
+      "e": "Tuberculous peritonitis is always secondary to another tuberculous focus (most often pulmonary, ileocecal, mesenteric nodal, or tubal) and presents insidiously with low-grade fever, anorexia, weight loss, and abdominal distension. Pathologically, the ascitic type with abundant exudative fluid is the most common form, whereas the adhesive (plastic) type mats bowel loops and omentum together and classically leads to mechanical intestinal obstruction.",
+      "x": [
+        null,
+        "This reverses the two major presentations: the ascitic form predominates in frequency and causes diffuse abdominal distension, while dense fibrous adhesions in the adhesive form obstruct the bowel lumen.",
+        "The encysted (loculated) type typically develops secondarily from the ascitic form, and the ulcerative or fistulous type is a late complication of the adhesive form rather than an initial presentation.",
+        "The ulcerative type is an advanced complication of adhesive tuberculous peritonitis, and peritoneal tuberculosis is never truly primary because it always spreads from an extra-peritoneal or visceral tuberculous focus."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Which combination of physical signs constitutes Tillaux's triad in a patient with a mesenteric cyst?",
+      "o": [
+        "Fixed epigastric mass, transmitted aortic pulsations, and obliteration of liver dullness",
+        "Central fluctuant swelling near the umbilicus, mobility along the axis of the mesenteric root, and shifting dullness",
+        "Painless right hypochondrial mass, obstructive jaundice, and a positive Murphy sign",
+        "Central fluctuant swelling near the umbilicus, mobility perpendicular to the mesenteric root, and a crossing band of resonance",
+        "Tender suprapubic swelling, bilateral inguinal lymphadenopathy, and an absent cough impulse"
+      ],
+      "a": 3,
+      "e": "Mesenteric cysts—most commonly chylolymphatic cysts located in the small-bowel mesentery—present as a painless central fluctuant swelling near the umbilicus that moves freely across (perpendicular to), but not along, the oblique line of the mesenteric root. An overlying gas-filled bowel loop creates a diagnostic band of percussion resonance across the otherwise dull cyst; computed tomography (CT) confirms the lesion, which is treated by enucleation for chylolymphatic cysts or bowel resection-anastomosis for enterogenous cysts sharing the mesenteric blood supply.",
+      "x": [
+        "A fixed epigastric mass with transmitted pulsations suggests a pancreatic pseudocyst or retroperitoneal tumor overlying the aorta, while obliterated liver dullness indicates pneumoperitoneum.",
+        "Because the mesentery is anchored obliquely from the duodenojejunal flexure to the ileocecal junction, a mesenteric cyst moves at right angles to—not along—the mesenteric root, and does not produce free shifting dullness.",
+        "Painless jaundice with a palpable gallbladder describes Courvoisier's sign in periampullary malignancy, while Murphy sign reflects acute cholecystitis rather than a mesenteric cyst.",
+        null,
+        "A tender suprapubic mass without a cough impulse points toward a distended bladder, pelvic abscess, or irreducible abdominal wall lesion rather than a mobile central mesenteric cyst."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "Following an upper respiratory infection, an 8-year-old boy has intermittent pain, shifting tenderness medial to McBurney's point, and negative Rovsing sign. Best management is:",
+      "o": [
+        "Emergency open appendectomy with peritoneal lavage",
+        "Conservative supportive therapy with observation and analgesia",
+        "Urgent pneumatic enema reduction",
+        "Exploratory laparotomy with mesenteric lymph node excision"
+      ],
+      "a": 1,
+      "e": "This presentation is classic for acute nonspecific viral mesenteric lymphadenitis, which follows an upper respiratory tract infection (URTI) in children and mimics acute appendicitis. Unlike acute appendicitis (continuous pain, fixed McBurney tenderness, positive Rovsing sign), mesenteric lymphadenitis features periods of complete pain freedom, maximal tenderness above and medial to McBurney's point, and shifting tenderness toward the umbilicus on left lateral positioning (Klein sign) as the mesentery moves, so management is conservative with fluids, analgesia, and close observation.",
+      "x": [
+        "Emergency appendectomy is reserved for acute appendicitis or persistent diagnostic uncertainty with worsening localized peritonism, not classic self-limiting viral mesenteric lymphadenitis.",
+        null,
+        "Pneumatic enema reduction is the non-operative treatment for ileocolic intussusception, which typically affects infants with drawing-up colic, red currant jelly stools, and a sausage-shaped mass.",
+        "Operative excision of reactive mesenteric lymph nodes is unnecessary and exposes the child to surgical morbidity for a benign, self-resolving viral inflammation."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "In a supine patient, which intraperitoneal space in the upper abdomen is the most dependent site for fluid accumulation and surgical drain placement?",
+      "o": [
+        "Right posterior subhepatic space (hepatorenal pouch of Morison)",
+        "Left anterior subphrenic space",
+        "Right inframesocolic compartment",
+        "Left paracolic gutter",
+        "Left paravesical recess"
+      ],
+      "a": 0,
+      "e": "When a patient lies supine, the right posterior subhepatic space (hepatorenal pouch of Morison)—bounded anteriorly by the liver and gallbladder and posteriorly by the right kidney, right adrenal gland, and second part of the duodenum—is the deepest dependent peritoneal recess of the upper abdomen (paired with the rectovesical pouch or pouch of Douglas in the pelvis). Because blood, bile, and pus gravitate here and freely communicate with the right paracolic gutter laterally and the lesser sac medially, it is a primary site for intraoperative drain placement.",
+      "x": [
+        null,
+        "The left anterior subphrenic space sits anteriorly between the diaphragm, stomach, spleen, and anterior abdominal wall rather than forming a posterior gravity-dependent sump in the supine position.",
+        "The small right inframesocolic compartment is closed off inferiorly by the oblique root of the small-bowel mesentery and lies anterior to the deeper hepatorenal recess.",
+        "The left paracolic gutter is narrow and separated from the left subphrenic space by the phrenicocolic ligament, serving as a conduit rather than the most dependent upper abdominal sump.",
+        "The left paravesical recess is a lateral pelvic space rather than an upper abdominal recess, and in the pelvis the midline rectovesical pouch or pouch of Douglas is more dependent."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "All of the following structures directly bound the epiploic foramen of Winslow connecting the greater and lesser peritoneal sacs EXCEPT:",
+      "o": [
+        "Free border of the lesser omentum (hepatoduodenal ligament)",
+        "Inferior vena cava",
+        "Caudate lobe of the liver",
+        "First part of the duodenum",
+        "Transverse colon and middle colic vessels"
+      ],
+      "a": 4,
+      "e": "The transverse colon and transverse mesocolon (carrying the middle colic vessels) form the inferior floor of the lesser sac (omental bursa) and divide the greater sac into supramesocolic and inframesocolic compartments, but do not directly bound the epiploic foramen of Winslow. The epiploic foramen—the sole natural communication between the greater and lesser sacs—lies superiorly between the hepatoduodenal ligament anteriorly and the inferior vena cava posteriorly.",
+      "x": [
+        "True statement — the free right border of the lesser omentum (hepatoduodenal ligament) forms the anterior boundary of the epiploic foramen and houses the portal vein, hepatic artery, and common bile duct.",
+        "True statement — the retroperitoneal inferior vena cava (together with the right crus of the diaphragm) forms the posterior boundary of the epiploic foramen of Winslow.",
+        "True statement — the caudate lobe (specifically its caudate process) of the liver overhangs the epiploic foramen to form its superior boundary.",
+        "True statement — the superior (first) part of the duodenum forms the inferior boundary of the epiploic foramen.",
+        null
+      ]
+    }
+  ]
+}

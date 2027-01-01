@@ -1,0 +1,176 @@
+{
+  "id": "mis",
+  "title": "Minimal Invasive Surgery",
+  "col": "#075985",
+  "topics": [
+    "Principles, Pneumoperitoneum & Advantages",
+    "Complications, Contraindications & Robotic Surgery"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "During minimal invasive surgery like laparoscopic cholecystectomy, which gas is insufflated to achieve pneumoperitoneum?",
+      "o": [
+        "Filtered air",
+        "Carbon dioxide",
+        "Nitrous oxide",
+        "Helium",
+        "Nitrogen"
+      ],
+      "a": 1,
+      "e": "Carbon dioxide (CO2) is the standard insufflation gas for laparoscopic pneumoperitoneum because it is non-combustible (safe during electrocautery), colorless, inexpensive, and highly soluble in blood, enabling rapid absorption and pulmonary elimination. Its high blood solubility also limits the risk and severity of venous gas embolism compared with poorly soluble gases.",
+      "x": [
+        "Filtered air supports combustion during electrocautery and contains roughly 78% poorly soluble nitrogen, carrying an unacceptably high risk of fatal gas embolism.",
+        null,
+        "Nitrous oxide supports combustion when mixed with intra-abdominal bowel gases (such as methane or hydrogen) during diathermy, creating an explosion hazard despite causing less peritoneal irritation.",
+        "Helium is non-combustible and avoids hypercapnia, but its very low blood solubility increases the lethality of venous gas embolism and its high cost restricts use to rare selected cardiopulmonary cases.",
+        "Nitrogen is poorly soluble in blood, so inadvertent intravascular entry causes prolonged, potentially fatal gas embolism rather than rapid clearance via the lungs."
+      ],
+      "p": 1,
+      "s": "2024 Aug A2"
+    },
+    {
+      "t": 0,
+      "q": "Limitations of minimal access surgery:",
+      "o": [
+        "Good tactile feedback",
+        "Not depending on hand–eye coordination",
+        "Extraction of small specimens",
+        "Reliance on remote vision and operating"
+      ],
+      "a": 3,
+      "e": "Minimal access surgery relies on remote video-assisted vision (typically two-dimensional viewing with up to 20-times magnification) and long rigid instruments passed through fixed abdominal wall ports rather than direct visualization. This indirect operative interface narrows depth perception and forces the surgeon to rely on visual and instrument-transmitted feedback.",
+      "x": [
+        "Minimal access surgery causes loss of tactile feedback because long instruments prevent the surgeon from directly touching and palpating tissues or vessels.",
+        "Minimal access surgery is heavily dependent on hand–eye coordination, as the surgeon manipulates long instruments while watching a remote video monitor rather than looking directly at the hands.",
+        "Small specimens (such as an appendix or gallbladder) are easily removed through standard laparoscopic ports; the true limitation is extraction of large specimens, which may require incision extension or morcellation.",
+        null
+      ],
+      "p": 1,
+      "s": "2024 Aug A2"
+    },
+    {
+      "t": 0,
+      "q": "In all of the following cases open laparotomy may be preferred over laparoscopy EXCEPT:",
+      "o": [
+        "Obese patients",
+        "Cardiac patients (severe cardiomyopathy, severe coronary artery disease)",
+        "Previous multiple abdominal surgeries",
+        "Inadequate surgeon experience in laparoscopic surgery",
+        "Extensive intra-abdominal adhesions"
+      ],
+      "a": 0,
+      "e": "Obesity is the exception because it is not a reason to prefer open laparotomy; on the contrary, obese patients gain major advantages from laparoscopy through smaller incisions and sharply reduced wound infection, dehiscence, incisional hernia, postoperative pain, and deep venous thrombosis (DVT) rates. Although thicker abdominal walls require longer trocars and careful port placement, laparoscopy is the preferred approach even for bariatric procedures.",
+      "x": [
+        null,
+        "True statement — increased intra-abdominal pressure from carbon dioxide (CO2) pneumoperitoneum compresses the inferior vena cava, lowers venous return and cardiac output, and increases afterload, which patients with severe cardiac disease may not tolerate.",
+        "True statement — multiple prior abdominal operations create dense scar tissue and bowel-to-wall adhesions, raising the risk of visceral injury during trocar entry and increasing the likelihood of needing laparotomy.",
+        "True statement — laparoscopic surgery requires specialized psychomotor skills and safe tissue handling; when surgeon experience is inadequate for a complex case, open laparotomy is safer.",
+        "True statement — extensive intra-abdominal adhesions obliterate the peritoneal working space, distort anatomical planes, and heighten perforation risk, making them a relative contraindication to laparoscopy."
+      ],
+      "p": 1,
+      "s": "2024 Final",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Which of the following is the primary reason advanced cardiorespiratory disease is a contraindication to laparoscopic surgery?",
+      "o": [
+        "High risk of port-site herniation after trocar removal",
+        "Inability to tolerate carbon dioxide pneumoperitoneum due to decreased venous return",
+        "Increased intraoperative heat loss compared with open laparotomy",
+        "Loss of tactile feedback during adhesiolysis",
+        "Higher incidence of postoperative wound infection"
+      ],
+      "a": 1,
+      "e": "Creating a carbon dioxide (CO2) pneumoperitoneum raises intra-abdominal pressure, which compresses the inferior vena cava, reduces venous return and cardiac preload, and elevates the diaphragm to restrict ventilation while increasing carbon dioxide absorption. Patients with advanced cardiopulmonary compromise cannot compensate for these hemodynamic and respiratory loads, making open surgery or alternative management safer.",
+      "x": [
+        "Port-site herniation is a rare local mechanical complication (mainly with ports ≥10 mm) and is unrelated to cardiopulmonary tolerance.",
+        null,
+        "Laparoscopy actually decreases intraoperative heat loss because the peritoneal cavity is not exposed to ambient room air.",
+        "Loss of tactile feedback is a technical limitation for the surgeon during dissection, not a physiological contraindication in cardiopulmonary disease.",
+        "Laparoscopy reduces rather than increases wound infection rates due to smaller incisions and minimal tissue trauma."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "A 45-year-old woman undergoing laparoscopic cholecystectomy develops sudden severe hypotension, hypoxia, and an abrupt drop in end-tidal carbon dioxide shortly after Veress needle insufflation begins. What is the most likely diagnosis?",
+      "o": [
+        "Port-site herniation",
+        "Hollow viscus perforation",
+        "Carbon dioxide embolism",
+        "Diathermy thermal bowel injury",
+        "Subcutaneous emphysema"
+      ],
+      "a": 2,
+      "e": "Carbon dioxide (CO2) embolism is a rare but potentially fatal complication of pneumoperitoneum, usually caused by inadvertent placement of the Veress needle into a major vein or open venous sinus during initial insufflation. Gas enters the right ventricle and pulmonary outflow tract to create a 'gas lock' that blocks pulmonary blood flow, causing sudden severe hypotension, hypoxia, an abrupt fall in end-tidal carbon dioxide (ETCO2), and a classic mill-wheel cardiac murmur.",
+      "x": [
+        "Port-site herniation is a delayed postoperative mechanical complication (mainly at trocar sites ≥10 mm) presenting with a bulge or bowel obstruction, not sudden intraoperative circulatory collapse during insufflation.",
+        "Hollow viscus perforation by a Veress needle or trocar causes enteric spillage and peritonitis (often recognized later postoperatively) rather than abrupt right-heart outflow obstruction and immediate end-tidal carbon dioxide collapse.",
+        null,
+        "Diathermy thermal injury occurs during active electrocautery dissection and typically presents days later with delayed bowel necrosis and peritonitis, not immediately upon Veress needle insufflation.",
+        "Subcutaneous emphysema results from extraperitoneal gas tracking into soft tissue, producing palpable crepitus and a gradual rise—not an abrupt drop—in end-tidal carbon dioxide."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Which of the following statements regarding complications of laparoscopic surgery is FALSE?",
+      "o": [
+        "Hollow viscus perforation by a Veress needle or trocar leads to peritonitis",
+        "Solid organ or major vascular injury during trocar entry causes hemorrhage",
+        "Port-site hernia develops most commonly at trocar sites measuring 10 mm or larger",
+        "Inadvertent thermal organ damage from diathermy is a recognized intraoperative hazard",
+        "Postoperative intra-abdominal adhesions are more frequent than after open laparotomy"
+      ],
+      "a": 4,
+      "e": "Laparoscopic surgery decreases—rather than increases—the incidence of postoperative intra-abdominal adhesions compared with open laparotomy. By avoiding exposure of abdominal viscera to room air, eliminating bulky retractors, and minimizing serosal drying and manual tissue handling, laparoscopy causes far less peritoneal trauma and fewer subsequent adhesions.",
+      "x": [
+        "True statement — inadvertent perforation of bowel or stomach during Veress needle or trocar insertion spills luminal contents into the peritoneal cavity and causes chemical or bacterial peritonitis.",
+        "True statement — laceration of the liver, spleen, aorta, inferior vena cava, or iliac vessels during blind access produces immediate intra-abdominal or retroperitoneal hemorrhage.",
+        "True statement — although rare overall, port-site herniation occurs predominantly at trocar defects ≥10 mm, which is why formal fascial closure is recommended for these sites.",
+        "True statement — stray electrical current, insulation failure, or direct thermal spread during monopolar diathermy can cause unrecognized visceral burns and delayed perforation.",
+        null
+      ]
+    },
+    {
+      "t": 1,
+      "q": "In which of the following patients with an abdominal malignancy is diagnostic staging laparoscopy contraindicated?",
+      "o": [
+        "A patient with locally advanced esophageal carcinoma without distant metastases on imaging",
+        "A patient with gastric adenocarcinoma requiring peritoneal washing for cytology",
+        "A patient with pancreatic carcinoma and a suspicious hepatic surface nodule needing biopsy",
+        "A patient with widely disseminated peritoneal and hepatic metastases already proven on imaging",
+        "A fit patient with hepatobiliary malignancy in whom staging will guide resectability"
+      ],
+      "a": 3,
+      "e": "Diagnostic staging laparoscopy is contraindicated when disseminated metastatic disease is already established or when the procedure is unlikely to alter the plan of care (as well as in patients unfit for general anesthesia or already requiring an open palliative operation). Performing laparoscopy in proven widespread metastases exposes the patient to anesthetic and operative risks without changing management.",
+      "x": [
+        "Locally advanced esophageal carcinoma without radiologically proven distant spread is a standard indication for staging laparoscopy to detect occult peritoneal or hepatic metastases before major resection.",
+        "Obtaining ascitic fluid or peritoneal washing for cytological examination in gastric carcinoma is one of the primary diagnostic aims of staging laparoscopy.",
+        "Direct visualization and targeted biopsy of suspicious hepatic or peritoneal lesions in pancreatic cancer is a core indication for staging laparoscopy to confirm preoperative imaging findings.",
+        null,
+        "Assessing local and distant spread in a fit patient with hepatobiliary malignancy directly determines resectability and prevents unnecessary non-therapeutic laparotomy."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "Compared with conventional laparoscopy, robotic surgery offers the surgeon which major ergonomic and technical advantage?",
+      "o": [
+        "Stereoscopic three-dimensional vision, tremor elimination, and articulated wrist movement",
+        "Direct tactile sensation allowing manual palpation of deep vascular structures",
+        "Fully autonomous dissection without requiring direct supervision by the surgeon",
+        "Routine performance of abdominal operations without creating a pneumoperitoneum",
+        "Elimination of preoperative theatre scheduling and specialized equipment setup"
+      ],
+      "a": 0,
+      "e": "Robotic surgical systems provide superior high-magnification stereoscopic (three-dimensional) visualization, electronic filtration that eliminates physiological hand tremor, and an articulated 'robotic wrist' offering multiple degrees of freedom. Together, these capabilities allow greater precision and complex intracorporeal suturing or dissection inside narrow anatomical spaces such as the pelvis or mediastinum.",
+      "x": [
+        null,
+        "Robotic platforms still lack true direct manual tactile feedback, requiring the surgeon to judge tissue tension primarily from high-definition visual cues.",
+        "A surgical robot is a tele-control human-machine cooperation system that translates the surgeon's console movements strictly under direct human supervision rather than operating autonomously.",
+        "Intra-abdominal robotic procedures still require carbon dioxide (CO2) pneumoperitoneum and trocar ports to maintain an adequate operative working space.",
+        "Robotic cases actually demand rigorous preoperative planning to ensure dedicated operating theatre time, docking logistics, and specialized facilities."
+      ]
+    }
+  ]
+}

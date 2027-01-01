@@ -1,0 +1,352 @@
+{
+  "id": "appendix",
+  "title": "Appendix",
+  "col": "#115e59",
+  "topics": [
+    "Anatomy & Acute Appendicitis",
+    "Complicated Appendicitis & Appendectomy",
+    "Appendiceal Neoplasms & Carcinoid"
+  ],
+  "qs": [
+    {
+      "t": 0,
+      "q": "Which of the following is true regarding the location of the appendix?",
+      "o": [
+        "The base of the appendix can always be found at the confluence of the cecal taeniae",
+        "The tip of the appendix is found in the pelvis in the majority of cases",
+        "The appendix is often retrocecal and extraperitoneal",
+        "After the fifth gestational month of pregnancy, the appendix is shifted posteriorly and laterally by the gravid uterus",
+        "The position of the tip of the appendix does not determine the symptoms of the patient with appendicitis"
+      ],
+      "a": 0,
+      "e": "Although the appendiceal tip has a highly variable anatomic position, the base of the appendix is constant on the posteromedial wall of the cecum where the three longitudinal taeniae coli converge. Following the anterior taenia coli distally is therefore the most reliable intraoperative landmark to locate a hidden, retrocecal, or subserosal appendix.",
+      "x": [
+        null,
+        "The retrocecal position is the most common location of the appendiceal tip (approximately 65–74% of cases), whereas the pelvic position is second most common (approximately 21–30%).",
+        "While the appendix is most frequently retrocecal in position, it is usually intraperitoneal within the retrocecal fossa with its own mesoappendix rather than extraperitoneal (which occurs in only a small minority of cases).",
+        "After the fifth month of pregnancy, the enlarging gravid uterus displaces the cecum and appendix superiorly (cephalad) and laterally toward the right upper quadrant, not posteriorly.",
+        "The position of the appendiceal tip strongly shapes the clinical presentation: a pelvic tip irritates the bladder or rectum (causing dysuria or diarrhea), a retrocecal tip irritates the psoas muscle or ureter, and a subhepatic tip mimics acute cholecystitis."
+      ],
+      "p": 1,
+      "s": "2025 Oct A1, 2026 May B2, 2024 Mar B2",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Patient presents with acute appendicitis and generalized peritonitis. Ideal incision for this patient will be:",
+      "o": [
+        "Right paramedian incision",
+        "Lower midline incision",
+        "Grid-iron incision",
+        "Lanz incision",
+        "Muscle cutting incision"
+      ],
+      "a": 1,
+      "e": "Generalized peritonitis from perforated acute appendicitis requires rapid abdominal access for appendectomy, thorough four-quadrant peritoneal toilet, and drainage. A lower midline incision passes through the avascular linea alba, provides wide bilateral exposure of the peritoneal cavity, and can be extended superiorly if another perforated viscus is discovered.",
+      "x": [
+        "A right paramedian incision takes longer to open and close, risks injuring nerves or epigastric vessels around the rectus sheath, and offers inferior access to the left abdominal quadrants compared with a midline incision.",
+        null,
+        "A grid-iron (McBurney) muscle-splitting incision is confined to the right iliac fossa for uncomplicated open appendectomy and cannot achieve adequate four-quadrant lavage in generalized peritonitis.",
+        "A Lanz incision is a cosmetic transverse skin-crease modification of the right iliac fossa muscle-splitting approach, suitable only for uncomplicated localized appendicitis.",
+        "A muscle-cutting (Rutherford-Morison) incision divides the lateral abdominal wall muscles to improve right-sided exposure for a difficult retrocecal appendix or localized abscess, but still fails to expose the entire peritoneal cavity."
+      ],
+      "p": 1,
+      "s": "2024 Nov A1",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Occurrence of pain in the right iliac fossa when the left iliac fossa is palpated in a case of acute appendicitis is called:",
+      "o": [
+        "Psoas sign",
+        "Blumberg sign",
+        "Rovsing sign",
+        "Obturator sign"
+      ],
+      "a": 2,
+      "e": "Rovsing sign is defined as referred pain in the right iliac fossa elicited by deep palpation of the left iliac fossa. Pressing on the left lower abdomen shifts mobile bowel loops and distends the cecum with retrograde colonic gas, stretching the inflamed parietal peritoneum overlying the appendix in the right iliac fossa.",
+      "x": [
+        "Psoas sign is right lower quadrant pain provoked by passive extension of the right thigh (while lying on the left side) or flexion against resistance, indicating a retrocecal appendix irritating the iliopsoas muscle.",
+        "Blumberg sign is direct rebound tenderness elicited by sudden release of deep hand pressure over the inflamed right iliac fossa (McBurney point), reflecting localized parietal peritonitis.",
+        null,
+        "Obturator sign (Zachary Cope sign) is hypogastric or right lower quadrant pain provoked by passive internal rotation of a flexed right hip, indicating a pelvic appendix irritating the obturator internus muscle."
+      ],
+      "p": 1,
+      "s": "2026 Jul A1"
+    },
+    {
+      "t": 1,
+      "q": "A 26-year-old male presented with a 4-day history of pain in the right-sided lower abdomen with frequent vomiting. The patient's general condition is fair and clinically generalized peritonitis was evident on abdominal examination. Most appropriate management for this case would be:",
+      "o": [
+        "Immediate appendectomy",
+        "Ochsner-Sherren regimen",
+        "Exploratory laparotomy",
+        "US-guided drainage",
+        "Open drainage via muscle-cutting incision"
+      ],
+      "a": 2,
+      "e": "A 4-day history of right lower abdominal pain progressing to clinically evident generalized peritonitis indicates free appendiceal perforation with diffuse intraperitoneal contamination. Following prompt resuscitation with intravenous fluids and broad-spectrum antibiotics, exploratory laparotomy (via a lower midline incision) is required to perform appendectomy, comprehensive four-quadrant peritoneal toilet, and drainage while excluding other causes of diffuse peritonitis.",
+      "x": [
+        "Standard localized appendectomy through a right iliac fossa incision provides inadequate exposure for diffuse four-quadrant contamination and prevents thorough peritoneal lavage.",
+        "The Ochsner-Sherren conservative regimen is reserved strictly for a localized, well-walled-off appendicular mass (phlegmon) without diffuse peritonitis or sepsis, and is contraindicated once generalized peritonitis develops.",
+        null,
+        "Ultrasound (US)-guided percutaneous drainage is indicated for a localized, radiologically confirmed appendicular abscess or postoperative fluid collection, not diffuse generalized peritonitis.",
+        "Open extraperitoneal drainage via a right iliac fossa muscle-cutting incision addresses a localized appendicular abscess adherent to the abdominal wall when percutaneous drainage fails, not diffuse peritoneal soilage."
+      ],
+      "p": 1,
+      "s": "2024 May B1, 2025 Feb B2",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "A young man presented with a typical picture of acute suppurative appendicitis. During appendectomy, the appendix was found perforated at its tip with pus collection around the caecum. The surgeon did appendectomy and peritoneal toilet but closed the McBurney incision without a drain. One week later, the patient had fever and increased operative site pain. Ultrasonography showed about 150 mL localized intraperitoneal collection. Best line of treatment is:",
+      "o": [
+        "Re-open the wound and insert a drain",
+        "Give IV antibiotics for 7 days and wait for spontaneous resolution",
+        "Send the patient for sonographic-guided drainage with insertion of a pigtail catheter",
+        "Insert a needle at the right iliac fossa and aspirate the collection",
+        "None of the above"
+      ],
+      "a": 2,
+      "e": "Fever and worsening operative-site pain one week after perforated appendectomy with ultrasonography confirming a 150 mL localized intraperitoneal collection indicate a postoperative intra-abdominal abscess without diffuse peritonitis. Alongside intravenous (IV) broad-spectrum antibiotics, image-guided percutaneous drainage with indwelling pigtail catheter placement achieves continuous, minimally invasive source control while avoiding the morbidity of re-operation.",
+      "x": [
+        "Re-opening the operative wound carries high risks of bowel injury, fecal fistula, and wound dehiscence; surgical re-exploration is reserved for diffuse peritonitis or collections inaccessible to or failing percutaneous drainage.",
+        "Intravenous antibiotics alone may resolve very small collections (under 3 cm), whereas a substantial 150 mL purulent collection requires mechanical catheter drainage to achieve definitive source control.",
+        null,
+        "Blind needle aspiration in the right iliac fossa risks iatrogenic bowel perforation, and single-pass aspiration without leaving an indwelling catheter frequently allows the abscess to re-accumulate.",
+        "Sonographic-guided percutaneous pigtail catheter drainage is the established first-line therapy for this localized postoperative abscess, so none of the above does not apply."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "A 26-year-old male presented with a 4-day history of pain in the right-sided lower abdomen with frequent vomiting. The patient's general condition is fair and clinically a tender lump was felt in the right iliac fossa. Most appropriate management for this case would be:",
+      "o": [
+        "Immediate appendectomy",
+        "Ochsner-Sherren regimen",
+        "Exploratory laparotomy",
+        "US-guided drainage",
+        "Open drainage via muscle-cutting incision"
+      ],
+      "a": 1,
+      "e": "A 4-day history of right lower abdominal pain with a fair general condition and a palpable tender mass in the right iliac fossa is classic for an appendicular mass (phlegmon), where the greater omentum and adjacent bowel loops have walled off the inflamed appendix. Initial conservative management using the Ochsner-Sherren regimen—semi-sitting bed rest, nasogastric decompression for vomiting, intravenous fluids, broad-spectrum antibiotics, and serial charting of vital signs, tenderness, and mass size—resolves roughly 90% of cases safely before interval appendectomy 4–6 weeks later.",
+      "x": [
+        "Immediate appendectomy in a dense, friable inflammatory phlegmon risks cecal or ileal perforation, severe bleeding, spread of localized sepsis into generalized peritonitis, and postoperative fecal fistula.",
+        null,
+        "Exploratory laparotomy is indicated for generalized peritonitis, intestinal obstruction, or clinical deterioration during conservative treatment, not for a stable localized appendicular mass.",
+        "Ultrasound (US)-guided drainage is used when imaging demonstrates a liquefied purulent collection (appendicular abscess) rather than a solid inflammatory phlegmon.",
+        "Open drainage via a muscle-cutting incision is reserved for a localized appendicular abscess when percutaneous drainage is unavailable or fails, and attempting it on a solid mass yields no pus while risking bowel injury."
+      ],
+      "p": 1,
+      "s": "2024 May B1"
+    },
+    {
+      "t": 2,
+      "q": "Primary appendicular carcinoid tumour less than 2 cm is treated by:",
+      "o": [
+        "Appendectomy alone",
+        "Appendectomy with adjuvant chemotherapy",
+        "Appendectomy with adjuvant radiotherapy",
+        "Right hemicolectomy",
+        "Extended right hemicolectomy"
+      ],
+      "a": 0,
+      "e": "Small primary appendiceal carcinoid (well-differentiated neuroendocrine) tumors less than 2 cm rarely metastasize to regional lymph nodes, so course teaching establishes a binary 2 cm threshold where tumors under 2 cm are cured by appendectomy alone. Under modern guidelines such as the National Comprehensive Cancer Network (NCCN) and Sabiston, appendectomy alone remains standard for tumors under 1 cm and uncomplicated 1–2 cm lesions, whereas right hemicolectomy is advised for 1–2 cm tumors with high-risk features (appendiceal base involvement, positive margins, mesoappendiceal invasion exceeding 3 mm, or lymphovascular invasion).",
+      "x": [
+        null,
+        "Well-differentiated localized appendiceal carcinoid tumors are slow-growing and poorly responsive to cytotoxic drugs; adjuvant chemotherapy is not indicated after complete resection.",
+        "Adjuvant radiotherapy has no role in localized appendiceal neuroendocrine tumors and carries substantial risk of radiation enteritis.",
+        "Right hemicolectomy with ileocolic lymphadenectomy is classically indicated for tumors larger than 2 cm (or 1–2 cm lesions with adverse features such as base involvement or deep mesoappendiceal invasion).",
+        "Extended right hemicolectomy resects the middle colic territory and transverse colon, which is used for transverse or hepatic flexure colonic carcinomas rather than appendiceal carcinoid."
+      ],
+      "p": 1,
+      "s": "2025 May B1",
+      "hy": 1,
+      "tag": "guide"
+    },
+    {
+      "t": 2,
+      "q": "Most common tumor of the appendix:",
+      "o": [
+        "Carcinoid tumor",
+        "Mucinous cystadenoma",
+        "Adenocarcinoma",
+        "Serous cystadenoma"
+      ],
+      "a": 0,
+      "e": "Carcinoid tumor—a well-differentiated neuroendocrine neoplasm arising from subepithelial enterochromaffin (Kulchitsky) cells—is classically the most common primary neoplasm of the appendix, accounting for the majority of appendiceal tumors. Roughly 70–75% arise in the distal tip and are discovered incidentally on histopathology after appendectomy.",
+      "x": [
+        null,
+        "Mucinous cystadenoma (low-grade appendiceal mucinous neoplasm) is an important cause of appendiceal mucocele and, if ruptured, pseudomyxoma peritonei, but is classically less common than carcinoid tumor.",
+        "Primary appendiceal adenocarcinoma is rare (accounting for well under 1% of gastrointestinal malignancies) and behaves aggressively like colonic cancer.",
+        "Serous cystadenoma is a benign cystic neoplasm classically arising in the ovary or pancreas, not a characteristic primary appendiceal neoplasm."
+      ],
+      "p": 1,
+      "s": "2025 Nov Final, 2026 A2",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "A patient underwent classic appendectomy. The pathology reported a solid 4 cm nodule present in the middle of the appendix. Histopathology reported that this was a carcinoid tumour. CT scan was then done which showed no abnormality. The proper treatment at this stage is:",
+      "o": [
+        "No further action is needed",
+        "Do laparoscopic exploration and take biopsies of any suspicious lymph nodes",
+        "Schedule the patient for right hemicolectomy",
+        "Give somatostatin for 6 months then repeat the CT scan",
+        "Send the patient for adjuvant chemotherapy"
+      ],
+      "a": 2,
+      "e": "Appendiceal carcinoid tumors larger than 2 cm—here measuring 4 cm—carry a substantial risk (approximately 20–40%) of regional mesenteric lymph node metastasis. Because a normal staging computed tomography (CT) scan excludes gross distant spread but cannot detect microscopic nodal involvement, formal oncologic right hemicolectomy with ileocolic lymphadenectomy is mandatory.",
+      "x": [
+        "Observation after appendectomy alone is adequate only for small (under 1–2 cm), low-risk tip carcinoids, not a 4 cm tumor with high nodal metastatic potential.",
+        "Laparoscopic sampling of only visibly enlarged lymph nodes misses occult micrometastases and fails to provide formal anatomic ileocolic lymphadenectomy.",
+        null,
+        "Somatostatin analogues (such as octreotide) control hormonal symptoms of metastatic carcinoid syndrome or stabilize unresectable disease, not curative primary management of a resectable 4 cm lesion.",
+        "Adjuvant systemic chemotherapy is ineffective for localized well-differentiated neuroendocrine tumors and cannot substitute for surgical nodal clearance."
+      ],
+      "p": 1,
+      "s": "2024 Final, 2024 Aug A2",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Which of the following statements regarding the appendix is false?",
+      "o": [
+        "The average length of an adult appendix is 9 cm.",
+        "The blood supply to the appendix is from the appendicular artery, a branch of the ileocolic artery.",
+        "Innervation of the appendix is derived from the somatic nervous system.",
+        "The appendix contains large amounts of lymphoid aggregates, but it has no significant exocrine function.",
+        "The lymphatic drainage of the appendix goes through the ileocolic nodes."
+      ],
+      "a": 2,
+      "e": "This statement is false because the appendix is a midgut viscus supplied by the visceral autonomic nervous system—sympathetic fibers from the superior mesenteric plexus (thoracic spinal segments T10–T11) and parasympathetic fibers from the vagus nerve—rather than somatic nerves. This autonomic innervation explains why early acute appendicitis causes dull, poorly localized periumbilical pain before transmural inflammation irritates the somatically innervated overlying parietal peritoneum.",
+      "x": [
+        "True statement — the adult appendix averages approximately 8–10 cm (commonly cited as 9 cm) in length, though individual lengths vary widely from 2 to 20 cm.",
+        "True statement — the appendicular artery is a terminal end-artery arising from the ileocolic branch of the superior mesenteric artery and running within the free edge of the mesoappendix.",
+        null,
+        "True statement — the appendiceal submucosa is rich in gut-associated lymphoid follicles (most prominent in childhood and adolescence), while its epithelium produces small amounts of mucus without meaningful digestive exocrine function.",
+        "True statement — appendiceal lymphatics travel along the appendicular vessels in the mesoappendix to drain into the ileocolic lymph nodes and subsequently the superior mesenteric nodal chain."
+      ]
+    },
+    {
+      "t": 0,
+      "q": "A 27-year-old man is suspected of having acute appendicitis. On physical examination his abdomen is soft and non-distended. He does not have pain with coughing or reproduction of tenderness in the right lower quadrant when palpated in the left lower quadrant. He experiences abdominal pain during extension of the right thigh while lying on his left side. He does not have pain with passive rotation of his right hip in a flexed position. Where do you suspect the location of the tip of his appendix to be?",
+      "o": [
+        "Displaced to the right upper quadrant",
+        "Extraperitoneal and lying anterior to the cecum",
+        "In the pelvis",
+        "In the left lower quadrant",
+        "Retrocecal over the psoas muscle"
+      ],
+      "a": 4,
+      "e": "Abdominal pain elicited by passive extension of the right thigh while lying on the left side is a positive psoas sign, caused by stretching of the right iliopsoas muscle directly irritated by an overlying retrocecal inflamed appendix. Because the air-filled cecum shields a retrocecal appendix from the anterior parietal peritoneum, anterior peritoneal signs such as Dunphy sign (pain with coughing), Rovsing sign (left-to-right cross-tenderness), and anterior guarding are frequently absent.",
+      "x": [
+        "A subhepatic appendix displaced to the right upper quadrant (as in an undescended cecum or late pregnancy) produces right upper quadrant tenderness mimicking acute cholecystitis rather than an isolated psoas sign.",
+        "An appendix lying anterior to the cecum (pre-ileal or paracecal) is intraperitoneal and directly contacts the anterior parietal peritoneum early, producing prominent anterior tenderness, guarding, and positive Dunphy and Rovsing signs.",
+        "A pelvic appendix irritates the obturator internus muscle—producing a positive obturator sign on passive internal rotation of the flexed hip (explicitly negative here)—as well as suprapubic pain, dysuria, or rectal tenderness on digital rectal examination.",
+        "A left lower quadrant appendix occurs rarely in situs inversus totalis or intestinal malrotation and produces left-sided abdominal pain rather than a right-sided psoas sign.",
+        null
+      ]
+    },
+    {
+      "t": 0,
+      "q": "Which of the following statements regarding the pathogenesis of appendicitis is false?",
+      "o": [
+        "The antimesenteric border has the poorest blood supply and is usually the site of the perforation.",
+        "Fecaliths are commonly responsible for appendicitis in children.",
+        "Viral or bacterial infections can precede an episode of appendicitis.",
+        "Obstruction of venous outflow and then arterial inflow results in gangrene.",
+        "Obstruction of the lumen may occur as a result of inspissated stool or a foreign body."
+      ],
+      "a": 1,
+      "e": "This statement is false because in children and adolescents, appendiceal luminal obstruction is most commonly caused by submucosal lymphoid follicular hyperplasia (often triggered by antecedent viral or bacterial infections), reflecting abundant pediatric gut-associated lymphoid tissue. Fecaliths (inspissated stool) are instead the predominant cause of obstructive appendicitis in adults.",
+      "x": [
+        "True statement — the appendicular artery runs along the mesenteric border in the mesoappendix, leaving the opposite antimesenteric border with the poorest terminal collateral perfusion and thus most prone to ischemic necrosis and perforation.",
+        null,
+        "True statement — antecedent viral or bacterial respiratory and gastrointestinal infections stimulate appendiceal lymphoid hyperplasia, narrowing and obstructing the lumen to precipitate acute appendicitis.",
+        "True statement — ongoing mucosal secretion within an obstructed lumen elevates intraluminal pressure first above low-pressure venous outflow (causing venous engorgement and edema) and subsequently above arterial inflow, leading to transmural ischemia and gangrene.",
+        "True statement — besides lymphoid hyperplasia, luminal obstruction can be precipitated by inspissated stool (fecalith), foreign bodies (such as fruit seeds or barium), parasites, or rarely appendiceal or cecal tumors."
+      ]
+    },
+    {
+      "t": 1,
+      "q": "A 27-year-old man has a 1-day history of right lower quadrant pain and leukocytosis. Probable non-perforated acute appendicitis is diagnosed. What is the best antibiotic and surgical management for this patient?",
+      "o": [
+        "Operate and then await the results of peritoneal fluid cultures to tailor the selection of antibiotics.",
+        "Administer cefazolin perioperatively to reduce the risk of wound infection and then operate.",
+        "Begin ceftriaxone and metronidazole (Flagyl), monitor the patient with serial abdominal examinations, and operate if he fails to improve.",
+        "Administer ceftriaxone and metronidazole (Flagyl) and proceed with surgery.",
+        "Begin clindamycin perioperatively, because Bacteroides fragilis is the most common organism involved in acute appendicitis, and proceed with surgery."
+      ],
+      "a": 3,
+      "e": "Acute appendicitis involves polymicrobial colonic flora dominated by aerobic gram-negative bacilli (especially Escherichia coli) and obligate anaerobes (especially Bacteroides fragilis). Administering broad-spectrum preoperative antibiotics covering both gram-negative enterics (ceftriaxone) and anaerobes (metronidazole) before incision significantly lowers surgical site infection and postoperative abscess rates, followed by prompt appendectomy as definitive treatment.",
+      "x": [
+        "Withholding antibiotics until peritoneal fluid cultures return forfeits the critical preoperative prophylactic window before surgical incision, and routine cultures are unnecessary in uncomplicated non-perforated appendicitis.",
+        "Cefazolin (a first-generation cephalosporin) targets gram-positive skin flora and lacks reliable coverage against Bacteroides fragilis and enteric gram-negative rods involved in appendicitis.",
+        "Although non-operative antibiotics-first therapy can be considered in selected uncomplicated cases without an appendicolith, prompt appendectomy remains the definitive standard of care to avoid recurrence and missed progression to perforation.",
+        null,
+        "Clindamycin covers anaerobes such as Bacteroides fragilis and gram-positive cocci but provides no activity against aerobic gram-negative enteric bacilli like Escherichia coli, making anaerobic monotherapy inadequate."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "Which of the following is true regarding appendiceal carcinoid tumors?",
+      "o": [
+        "Carcinoid tumor is the second most common tumor of the appendix.",
+        "For tumors greater than 2 cm, a formal right hemicolectomy is indicated.",
+        "All tumors less than 2 cm that do not involve the appendiceal base can be treated with an appendectomy alone.",
+        "Nearly 75% of appendiceal carcinoid tumors are located in the proximal one-third of the appendix.",
+        "Carcinoid tumors arise from the smooth muscle within the appendiceal wall."
+      ],
+      "a": 1,
+      "e": "Appendiceal carcinoid tumors larger than 2 cm have a high incidence (roughly 20–40%) of regional mesenteric lymph node metastasis, so formal oncologic right hemicolectomy with ileocolic lymphadenectomy is indicated for resectable non-metastatic lesions exceeding 2 cm.",
+      "x": [
+        "Carcinoid (well-differentiated neuroendocrine) tumor is classically the most common—not the second most common—primary neoplasm of the appendix.",
+        null,
+        "Not all tumors under 2 cm sparing the base are cured by appendectomy alone; intermediate 1–2 cm tumors with high-risk features (such as mesoappendiceal invasion exceeding 3 mm, lymphovascular invasion, positive margins, or high grade) require formal right hemicolectomy.",
+        "Approximately 70–75% of appendiceal carcinoid tumors arise in the distal one-third (tip) of the appendix rather than the proximal one-third (base involvement accounts for fewer than 10%).",
+        "Carcinoid tumors are neuroendocrine neoplasms arising from subepithelial enterochromaffin (Kulchitsky) cells, whereas tumors of smooth muscle origin are leiomyomas or leiomyosarcomas."
+      ],
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "When a mucocele of the appendix is found at the time of surgery, which of the following is an appropriate initial therapy?",
+      "o": [
+        "Incisional biopsy with subsequent appendectomy if malignancy is confirmed by frozen section",
+        "Routine right hemicolectomy with lymph node dissection",
+        "Needle aspiration of cystic fluid for cytologic examination",
+        "Appendectomy",
+        "Closure and observation"
+      ],
+      "a": 3,
+      "e": "An appendiceal mucocele is a gross finding of cystic mucin distension caused by benign retention cysts, mucosal hyperplasia, low-grade mucinous neoplasms, or mucinous adenocarcinoma. Appropriate initial surgical therapy is a careful, atraumatic appendectomy removing the entire specimen intact with its mesoappendix—strictly avoiding rupture and peritoneal mucin spillage that could seed pseudomyxoma peritonei—followed by full histopathologic assessment to determine if subsequent right hemicolectomy is required.",
+      "x": [
+        "Incisional biopsy breaches the distended appendiceal wall, spilling neoplastic mucin into the peritoneal cavity (risking pseudomyxoma peritonei) while leaving the diseased appendix in situ.",
+        "Routine right hemicolectomy is overtreatment for an incidental mucocele without confirmed invasive adenocarcinoma, cecal base involvement, or nodal disease, because most mucoceles are benign or low-grade lesions cured by complete appendectomy.",
+        "Needle aspiration punctures the cyst wall, risking intraperitoneal mucin extravasation and peritoneal seeding, while acellular mucin cytology has poor diagnostic sensitivity.",
+        null,
+        "Simply closing the abdomen and observing leaves a potentially neoplastic mucocele behind with ongoing risk of spontaneous rupture and pseudomyxoma peritonei."
+      ]
+    },
+    {
+      "t": 2,
+      "q": "Which of the following is true regarding adenocarcinoma of the appendix?",
+      "o": [
+        "Appendectomy is an adequate treatment for tumors less than 1 cm without lymph node involvement and clear margins.",
+        "Fifty percent of patients have metastatic disease at the time of diagnosis.",
+        "Right hemicolectomy is required for all appendiceal adenocarcinomas.",
+        "A second primary adenocarcinoma is rarely found elsewhere in the gastrointestinal tract at the time of diagnosis.",
+        "Adenocarcinoma is the most common tumor of the appendix."
+      ],
+      "a": 1,
+      "e": "Primary appendiceal adenocarcinoma behaves aggressively and frequently presents late—often masquerading as acute appendicitis—so approximately 50% of patients already have nodal, peritoneal, or distant metastatic disease at diagnosis. The appendix's narrow lumen and thin wall permit early transmural invasion, perforation, and dissemination into adjacent structures and the peritoneal cavity.",
+      "x": [
+        "Unlike small carcinoid tumors under 1 cm, invasive appendiceal adenocarcinoma carries a high risk of lymphatic metastasis regardless of size, so appendectomy alone is oncologically inadequate for resectable invasive disease.",
+        null,
+        "Although formal oncologic right hemicolectomy is the standard curative operation for resectable invasive appendiceal adenocarcinoma of any size, it is not indicated for every case—specifically not as routine surgery in unresectable distant metastatic disease (or noninvasive mucosal carcinoma in situ), so full staging must precede resection.",
+        "Patients with appendiceal adenocarcinoma have a notably elevated rate (approximately 15–35%) of synchronous or metachronous second primary malignancies, particularly colorectal adenocarcinoma elsewhere in the gastrointestinal tract, making full colonoscopy mandatory.",
+        "Carcinoid (neuroendocrine) tumor is classically the most common primary appendiceal neoplasm, whereas adenocarcinoma is rare."
+      ]
+    }
+  ]
+}
