@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Surgery Interactive Q-Bank</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230a5c6b'/%3E%3Cpath d='M16 7v18M7 16h18' stroke='%235eead4' stroke-width='3.2' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='2.5' fill='%23f59e0b'/%3E%3C/svg%3E">
-<meta name="description" content="Surgery Interactive Q-Bank by Dr. Nazmi Mostafa — 20 surgical chapters covering gastrointestinal, hepatobiliary, hernia, pediatric, orthopedic, neurosurgical, anesthesia, urology, and cardiothoracic MCQs with mock exam simulator, global search, diagrams gallery, option strike-through, personal notes, and offline saved progress.">
+<meta name="description" content="Surgery Interactive Q-Bank by Dr. Nazmi Mostafa — 8 surgical chapters (GIT with 13 topics, Hernia, Inguinoscrotal, Orthopedic, Pediatric, Neurosurgery, Anaesthesia, and Cardiothoracic Surgery) with embedded teaching figures, mock exam simulator, global search, diagrams gallery, option strike-through, personal notes, and offline saved progress.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <script id="theme">try{var t=localStorage.getItem('surgTheme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -437,12 +437,13 @@ button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,t
 .dghint{font-size:12px;color:var(--mut);text-align:right;margin:2px 0 4px}
 
 .figs{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 18px}
-.figs figure{margin:0;flex:1 1 220px;max-width:460px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px}
-.figs img{display:block;width:100%;height:auto;border-radius:8px;cursor:zoom-in}
-.figs figcaption{font-size:13px;color:var(--mut);text-align:center;margin-top:6px}
-.exp .figs{margin:12px 0 4px}
+.figs figure{margin:0;flex:1 1 200px;max-width:440px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px}
+.figs img{display:block;width:100%;height:auto;border-radius:8px;cursor:zoom-in;background:#fff}
+.figs figcaption{font-size:12.5px;line-height:1.45;color:var(--mut);text-align:center;margin-top:6px}
+.exp .figs{margin:14px 0 6px}
 .zoom{position:fixed;inset:0;z-index:50;background:#000d;display:grid;place-items:center;padding:18px;cursor:zoom-out}
 .zoom img,.zoom .zsvg{max-width:94vw;max-height:90vh;border-radius:14px;box-shadow:0 24px 60px #0009}
+.zoom img{background:#fff;padding:6px}
 .zoom .zsvg{width:min(960px,94vw);background:var(--dg-bg);padding:8px;border:1px solid var(--dg-line)}
 .zoom .zsvg svg{display:block;width:100%;height:auto}
 
@@ -747,8 +748,9 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const L='ABCDEFGH';
 const COL=Object.fromEntries(D.map(c=>[c.id,c.col]));
 
-// 20 custom surgical line icons + virtual hub icons
+// Custom surgical line icons + virtual hub icons
 const ICO={
+  git:'<path d="M9.5 3v3.2c-2.6-.3-4.5 1.5-4.5 4.3 0 3 2.2 5 5.2 5h4.3a2.2 2.2 0 0 1 0 4.4H8.5a2 2 0 0 0-2 2"/><path d="M13 3v2.8c0 1.8 1 2.8 2.8 3.2 1.8.4 3.2 1.7 3.2 3.8 0 1.6-.8 2.9-2 3.6"/>',
   esoph:'<path d="M9.5 3v4.5c0 1.2.8 1.8.8 3s-.8 1.8-.8 3v4c0 1.8-1 2.8-2.5 3.5M14.5 3v4.5c0 1.2-.8 1.8-.8 3s.8 1.8.8 3v4c0 1.8 1 2.8 2.5 3.5"/><path d="M8 10.5h8M8 16.5h8"/>',
   stomach:'<path d="M10.5 3v4c-2.8-.6-5.5 1.4-5.5 5 0 4.5 3.4 8 8 8 3 0 5-1.6 6-3.8l1.8-.6M13.5 3v3.5c0 2.2 1.2 3.8 3.2 4.2 1.8.3 3.3 1.4 3.3 3.5"/>',
   bariatric:'<path d="M9 3v14c0 2 1.6 3.5 3.6 3.5H15"/><path d="M13 3v12.5c0 1 .8 1.5 2 1.5"/><path d="M9 7.5c-3 0-5 2.4-5 5.2s1.8 4.8 4.2 5" stroke-dasharray="2.2 2.2"/><path d="M17 7l3 3-3 3"/>',
@@ -1407,7 +1409,7 @@ const why=(q,p)=>{
  return `<details class="why"${isRight?'':' open'}><summary>The other options <small>(${cnt} distractor${cnt>1?'s':''}${isRight?' · tap to expand':''})</small></summary><ul>${[...m].map(([r,a])=>`<li${a.includes(p)?' class="mine"':''}><span>${a.map(i=>L[i]).join(', ')}</span><i>${esc(r[0].toUpperCase()+r.slice(1))}</i></li>`).join('')}</ul></details>`;
 };
 const dgm=q=>q.dg&&DGN[q.dg]&&DG[q.dg]?`<details class="dgf"><summary>Diagram: ${esc(DGN[q.dg])}</summary><div class="dgbox" data-dg="${esc(q.dg)}" title="Click to enlarge diagram">${DG[q.dg]}</div><p class="dghint">Click diagram to enlarge</p></details>`:'';
-const figs=(q,w)=>{const f=(q.im||[]).filter(x=>x.w===w);return f.length?`<div class="figs">${f.map(x=>`<figure><img src="${esc(x.f)}" alt="${esc(x.c||'Figure for this question')}" loading="lazy">${x.c?`<figcaption>${esc(x.c)}</figcaption>`:''}</figure>`).join('')}</div>`:''};
+const figs=(q,w)=>{const f=(q.im||[]).filter(x=>x.w===w);return f.length?`<div class="figs">${f.map(x=>`<figure><img src="${esc(x.f)}" alt="${esc(x.c||'Figure for this question')}">${x.c?`<figcaption>${esc(x.c)}</figcaption>`:''}</figure>`).join('')}</div>`:''};
 const badges=(q,showCh)=>(showCh?`<span class="tag chb" style="background:${COL[q._c]}">${esc(q._ch.title)}</span> `:'')+(q.hy?'<span class="tag hy">High-yield</span> ':'')+(q.px?'<span class="tag prev">Previous exam</span> ':'<span class="tag prac">Practice</span> ')+(q.tag&&TAG[q.tag]?`<span class="tag ${q.tag}">${TAG[q.tag]}</span> `:'');
 
 let G=(window.gsap&&!RM())?window.gsap:null;
@@ -1527,7 +1529,7 @@ function achCheck(){const s=stats();store._ach=store._ach||{};const nu=[];ACH.fo
 
 function tileWidth(id,idx){
  if(D.length===20)return ({liver:'w3',gallbladder:'w3',pancreas:'w4',hernia:'w3',peds:'w3',ortho:'w3',neuro:'w3'})[id]||'w2';
- if(D.length===8)return idx<2?'w3':'w2';
+ if(D.length===8)return idx===0?'w4':'w2';
  return (D.length%3===2&&idx<2)||(D.length%3===1&&idx<4)?'w3':'w2';
 }
 
