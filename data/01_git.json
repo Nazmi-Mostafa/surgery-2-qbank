@@ -8769,5 +8769,890 @@
         "Robotic cases actually demand rigorous preoperative planning to ensure dedicated operating theatre time, docking logistics, and specialized facilities."
       ]
     }
+  ],
+  "es": [
+    {
+      "t": 1,
+      "q": "Enumerate 4 causes of gastric outlet obstruction (pyloric obstruction).",
+      "ans": [
+        "1. Idiopathic Hypertrophic Pyloric Stenosis (IHPS)",
+        "2. Complicated peptic ulcer disease",
+        "3. Cancer pylorus (Distal gastric cancer)",
+        "4. Cancer head pancreas"
+      ],
+      "p": 1,
+      "s": "2024"
+    },
+    {
+      "t": 1,
+      "q": "Mention clinical picture of gastric cancer.",
+      "ans": [
+        "Gastric cancer symptoms are vague and nonspecific, so that the majority of patients are diagnosed at an advanced stage",
+        "## A. Symptoms:",
+        "1. Dyspepsia. Any newly developed dyspepsia that is not responding to medical treatment after the age of 40 years should be seriously investigated to exclude gastric cancer",
+        "2. Anorexia, vomiting and epigastric pain",
+        "3. Unexplained fatigue and weight loss",
+        "4. GIT bleeding: Hematemesis and melena",
+        "5. Proximal tumors can present with dysphagia",
+        "6. Distal tumors may present as gastric outlet obstruction",
+        "7. Late presentation by:",
+        "  - Obstructive jaundice",
+        "  - Ascites",
+        "  - Trousseau's sign (Superficial migratory thrombophlebitis)",
+        "  - Troisier's sign (Left supraclavicular LN)",
+        "  - Krukenberg tumor",
+        "## B. Signs:",
+        "1. Usually signs cannot be elicited",
+        "2. Rarely palpable epigastric mass",
+        "3. Signs of metastases: Palpable supraclavicular (Virchow) lymph nodes, or palpable periumbilical (Sister Mary Joseph) nodule may be present"
+      ],
+      "p": 1,
+      "s": "2024",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Mention treatment of early gastric cancer (Tis & T1N0M0).",
+      "ans": [
+        "Early gastric cancer is: Tis & T1N0M0",
+        "- Tis: Tumour not invading the submucosa",
+        "- T1: Tumor invading the submucosa but is not reaching the muscle layer",
+        "## Management:",
+        "1. Early disease (Tis): can be offered endoscopic mucosal resection with close endoscopic surveillance",
+        "2. Local disease limited to (T1 N0 M0): should be offered surgical resection with regional lymph node dissection in a fit patient",
+        "## Principles of surgery for T1N0M0:",
+        "1. Tumours of the upper 2/3 (body and fundus): total radical gastrectomy and lymphadenectomy",
+        "2. Tumours of the distal 1/3 and antrum: subtotal radical gastrectomy and lymphadenectomy The Japanese introduced the concept of extended nodal dissection (R>N) e.g. R1 gastrectomy for N0 nodal affection",
+        "## Adjuvant therapy for T1N0M0 patients:",
+        "- Chemotherapy: 5-fluorouracil/leucovorin or taxane and radiation therapy after potentially curative resection improves median survival and is the current standard of care"
+      ],
+      "s": "Mock"
+    },
+    {
+      "t": 1,
+      "q": "What is the cause and treatment of stress peptic ulcer?",
+      "ans": [
+        "## Cause:",
+        "- These are acute gastric erosions caused by exposure to stressful conditions such as:",
+        "1. Major surgery",
+        "2. Major acute illness",
+        "3. Extensive burns",
+        "4. Sepsis",
+        "5. Head injury",
+        "  - Ischemia of the gastric mucosa is the inciting event",
+        "  - For example:",
+        "1. Curling ulcer: is stress ulceration that occurs in patients with major burns",
+        "2. Cushing ulcer: is stress ulceration occurring in patients with head injury",
+        "## Treatment:",
+        "- Prophylaxis: Antacids, H2 blockers or PPI can be given in patients exposed to stressful condition to avoid the development of stress ulcers",
+        "- Treatment: is the same as treatment of acute gastritis",
+        "1. The underlying problems (e.g., sepsis) should be corrected",
+        "2. Proton pump inhibitors, H2 antagonists intravenously",
+        "3. Mucosal coating agents",
+        "4. Resuscitation and blood transfusion",
+        "5. Bleeding can be controlled by endoscopic measures",
+        "6. Total gastrectomy is rarely indicated in life threating haematemesis that is not controlled by medical treatment",
+        "7. Medical treatment is continued for 4-6 weeks after the acute attack"
+      ],
+      "s": "Mock"
+    },
+    {
+      "t": 1,
+      "q": "A middle-aged male patient presents with a 10-year history of recurrent epigastric pain. He now reports sudden severe abdominal pain for 12 hours. The pain became generalized and is associated with abdominal distention. He has been taking NSAIDs for 2 weeks. On examination, abdomen is rigid with marked tenderness.\nA. What is the most probable diagnosis?\nB. What is the most important diagnostic investigation?\nC. Outline the management.\nD. Mention complications of the underlying disease.",
+      "ans": [
+        "## Q1: What is the most probable diagnosis?",
+        "- The most likely diagnosis is an acutely perforated peptic ulcer causing generalized peritonitis. The patient has a long history of recurrent epigastric pain suggestive of peptic ulcer disease, with recent NSAID use which increases the risk of ulcer perforation. Sudden onset of severe abdominal pain that becomes generalized, abdominal distension, toxic appearance and a rigid \"board-like\" abdomen are classical for perforation of a peptic ulcer with chemical then bacterial peritonitis.",
+        "## Q2: What is the most important diagnostic investigation?",
+        "- The most important diagnostic investigation is an erect plain X-ray of the abdomen and chest to detect free air under the diaphragm.",
+        "## Q3: Outline the management.",
+        "- Management starts with aggressive resuscitation: nasogastric (Ryle's) tube insertion for decompression, large-bore IV cannula for fluids and electrolytes, urinary catheter, broad-spectrum IV antibiotics and analgesia.",
+        "- Once the patient is hemodynamically stabilized, urgent surgery is performed: laparotomy with peritoneal toilet, identification of the perforation and simple closure (with an omental patch) plus drainage.",
+        "- Postoperatively, anti-ulcer medical therapy (e.g. proton pump inhibitor, H. pylori eradication if present) is given to treat the underlying peptic ulcer disease and prevent recurrence.",
+        "## Q4: Mention the complications of the underlying primary disease",
+        "- Complications of the underlying primary disease (peptic ulcer): perforation, acute or chronic bleeding, fibrous contracture leading to deformity and gastric outlet obstruction, and malignant transformation (mainly in gastric ulcers)."
+      ],
+      "p": 1,
+      "s": "2025"
+    },
+    {
+      "t": 1,
+      "q": "Mention 3 causes of pyloric stenosis.",
+      "ans": [
+        "1. Scaring of chronic peptic ulcer",
+        "2. Gastric Cancer in the pyloric region",
+        "3. Postoperative adhesions",
+        "4. congenital hypertrophic pyloric stenosis (CHIPS)"
+      ],
+      "p": 1,
+      "s": "2024"
+    },
+    {
+      "t": 1,
+      "q": "Mention 4 indications of surgery in bleeding peptic/duodenal ulcer.",
+      "ans": [
+        "1. Massive haemorrhage:",
+        "  - Hemodynamically unstable patient despite resuscitation",
+        "  - Need for >6 units of blood in 24 hours",
+        "2. Rebleeding after initial control",
+        "3. Older aged patient",
+        "4. Ominous signs on endoscopy:",
+        "  - Presence of spurting vessel in ulcer crater",
+        "  - Fresh clot covering the ulcer crater",
+        "  - Visible vessel",
+        "  - Vessel with pseudoaneurysm"
+      ],
+      "p": 1,
+      "s": "2024, 2023",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Mention 4 complications of peptic ulcer.",
+      "ans": [
+        "- Acute complications :",
+        "  - Bleeding",
+        "  - Perforation",
+        "- Chronic complications :",
+        "1. Pyloric Stenosis = Gastric outlet Obstruction ( in case of DU)",
+        "2. Hourglass stomach ( in case of GU)",
+        "3. Recurrent ulcer",
+        "4. Malignancy (in GU)"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Regarding carcinoma of the stomach, Enumerate the gross pathology and microscopic picture.",
+      "ans": [
+        "## Gross pathology:",
+        "1. Cauliflower mass",
+        "2. Malignant ulcer",
+        "3. Malignant stricture especially if it affects narrow parts of the stomach like the cardia and pylorus",
+        "4. Lienitis plastica in which the tumour diffusely infiltrates the wall of the stomach changing it into a thick, tough, rigid, narrow bag Microscopic picture: Adenocarcinoma of the stomach is classified according to its histologic characteristics into:",
+        "1. Intestinal type:",
+        "  - This is well-differentiated, glandular tumor found most commonly in the distal stomach.",
+        "  - It probably arises in areas of intestinal metaplasia",
+        "  - It commonly presents in the form of mass or ulcer",
+        "2. Diffuse type:",
+        "  - This is poorly differentiated, small cell infiltrating tumor with submucosal infiltration and it is found most commonly in the proximal stomach.",
+        "  - The tumour infiltrates deeply into the stomach without forming obvious mass",
+        "  - It spreads widely in the gastric wall. Diffuse gastric carcinoma has a higher incidence of lymph node metastasis than does the intestinal type"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 11,
+      "q": "A 43-year-old male came complaining of pain in the right iliac fossa for the last 3 days. This pain was preceded by sudden-onset severe epigastric pain 3 days ago. The patient has a history of recurrent epigastric pain taking antacids. On examination, board-like rigidity and right iliac fossa tenderness are present.\nA. What is the most probable diagnosis?\nB. What are the possible differential diagnosis?",
+      "ans": [
+        "## QA: What is the most probable diagnosis?",
+        "A case of perforated peptic ulcer (The sudden severe epigastric pain followed by generalized peritoneal irritation (tenderness and rigidity) in patient with history of recurrent epigastric pain relieved by antacids for 2 years suggests a pre-existing peptic ulcer that has now perforated.)",
+        "## QB: What are the possible differential diagnosis?",
+        "- Other causes of acute abdomen as:",
+        "1. Acute pancreatitis",
+        "2. Acute appendicitis",
+        "3. mesenteric vascular occlusion",
+        "4. Acute cholecystitis",
+        "5. Acute Meckel's diverticulitis",
+        "6. Myocardial infarction"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 0,
+      "q": "Enumerate extra-abdominal signs of GERD.",
+      "ans": [
+        "1. Non allergic asthma and cough: 20% (Chronic cough is the most common extra-esophageal manifestation of GERD)",
+        "2. Hoarseness",
+        "3. Pharyngitis",
+        "4. Chest pain: Squeezing/burning, substernal, radiates to back, neck, jaw, arms lasting from minutes to hours",
+        "  - Occurring after meals, awakens patient from sleep, and exacerbated by emotional stress",
+        "  - It can easily be mistaken for angina or even myocardial infarction",
+        "5. Dental erosions",
+        "6. Globus: Lump in throat irrespective of swallowing"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "What are the complications of para-esophageal hiatus hernia?",
+      "ans": [
+        "1. Perforation",
+        "2. Strangulation.",
+        "3. Gangrene → mediastinitis.",
+        "4. Empyema."
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 0,
+      "q": "A 67-year-old male came complaining of progressive dysphagia over the last 6 months. Dysphagia started to solid food, but now he can barely swallow his saliva. He reported progressive fatigue and 10 kg weight loss over the last 3 months.\nA. What is the most probable diagnosis?\nB. What are the complications?\nC. Enumerate 3 investigations for this patient.\nD. How would you treat this patient?",
+      "ans": [
+        "## a) What is the most probable diagnosis?",
+        "Carcinoma of the esophagus as this is a case of an old age male presenting with progressive dysphagia more to solids than fluids and the patient is associated with bad general condition in the form of wight loss and anemia",
+        "## b) What are the complications?",
+        "1. Odynophagia",
+        "2. Malnutrition and cachexia",
+        "3. Hematemesis",
+        "4. Hoarseness of voice from recurrent laryngeal nerve infiltration",
+        "5. Respiratory tract infections, cough (aspiration or trachea-esophageal fistula)",
+        "6. Erosion of the pleura and pneumonia",
+        "7. Lung and liver metastases",
+        "8. Virchow’s lymph node in the left supraclavicular fossa",
+        "## c) Enumerate 3 investigations for this patient:",
+        "1. Esopgago-Gastro-Duodenoscopy (Upper GIT endoscopy): diagnostic to identify exact site of the tumour and multiple biopsies are taken of any suspicious areas",
+        "2. Barium swallow: Malignant Stricture (characterized by being irregular, anywhere, with shouldering & rat tail appearance).",
+        "3. CT scanning of chest and abdomen: To asses",
+        "  - Local invasion of surroundings",
+        "  - Metastases to regional LN",
+        "  - Metastases to liver or lungs",
+        "4. Endoscopic ultrasound (EUS):",
+        "  - Demonstrates depth of invasion (T stage)",
+        "  - Also LN infiltration (N stage) can be determined and EUS-guided LN biopsy can be taken",
+        "5. Staging laparoscopy for lower third tumors:",
+        "  - Can show peritoneal or visceral metastases not seen on CT scan",
+        "6. Some units employ staging thoracoscopy to assess the pleural cavity for the same reasons",
+        "7. PET scan: for distant metastases",
+        "## d) How would you treat this patient?",
+        "- The choice of treatment depends on the patient’s fitness (chest and heart) and the stage",
+        "- ECG, echocardiography, cardiopulmonary exercise testing and pulmonary function test to assess patient fitness",
+        "## I. If my aim is curative treatment for my patient:",
+        "1. Neoadjuvant therapy: chemoradiotherapy before surgery in an attempt to shrink or downsize the tumor",
+        "2. Adjuvant therapy: Chemo+/-radiotherapy following surgery has a role in some patients",
+        "3. Surgery (Esophagectomy): For curable resectable lower two third tumours.",
+        "4. Esophagectomy includes excision of esophagus with 10 cm safety margin followed by reconstruction.",
+        "5. Types of esophagectomy:",
+        "  - McKeown operation: three phase operation for tumours above the level of the carina and here anastomosis is done in the neck",
+        "  - Ivor-Lewis operation: two phase operation for tumours below the level of the carina and here anastomosis is done in the chest",
+        "  - One–field esophagectomy: Laparotomy only for tumours of the abdominal oesophagus",
+        "6. Organs of reconstruction after esophagectomy:",
+        "  - Stomach pull-up is the preferred organ for reconstruction: created gastric tube suuplied by the gastroepiploic arcade",
+        "  - Colon: Based on arch of Riolan can reach the neck",
+        "  - Jejunum: Reaches only below the carina",
+        "## II. If my aim is palliative treatment for my patient:",
+        "## Indications for palliative treatment:",
+        "1. Systemic advanced disease with metastases",
+        "2. Bad general condition",
+        "3. Poor pulmonary function test",
+        "4. Locally advanced tumor with infiltration of big vessels or trachea",
+        "5. Cancer cervical esophagus as radiotherapy is the main treatment and not surgery",
+        "Methods of palliation: Stent insertion is now the most preferable and applied palliation for dysphagia due to obstructing tumours",
+        "- A “Self Expanding Metal Stent” is applied endoscopically through the tomour after dilatation of the lumen surrounded by the tumour.",
+        "- Radiotherapy can be given normally in its presence"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 0,
+      "q": "Mention 4 warning signs in GERD.",
+      "ans": [
+        "1. Dysphagia (difficulty swallowing)",
+        "2. Unintentional weight loss",
+        "3. Evidence of GI bleeding (hematemesis, melena, or anemia)",
+        "4. Recurrent vomiting",
+        "5. Odynophagia (painful swallowing)"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 2,
+      "q": "Mention 6 complications of gastric bypass bariatric procedure.",
+      "ans": [
+        "1. Dumping syndrome.",
+        "2. Nutritional deficiencies: vitamin B12, iron, calcium, and other micronutrients.",
+        "3. Anastomotic leak.",
+        "4. Marginal ulcer.",
+        "5. Internal hernia.",
+        "6. Anastomotic stricture.",
+        "7. Postoperative bleeding (staple lines or anastomotic sites).",
+        "8. Gallstone formation associated with rapid weight loss."
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "Mention 6 complications of sleeve gastrectomy bariatric procedure.",
+      "ans": [
+        "1. Staple-line leak.",
+        "2. Postoperative bleeding.",
+        "3. Stricture/stenosis of the sleeve.",
+        "4. New or worsening GERD.",
+        "5. Nutritional deficiencies, including vitamin B12 deficiency.",
+        "6. Thrombotic complications: DVT/pulmonary embolism; porto-mesenteric venous thrombosis may also occur.",
+        "7. Inadequate weight loss or weight regain."
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 4,
+      "q": "Discuss lines of treatment for acute calculous cholecystitis vs acute non-calculous cholecystitis.",
+      "ans": [
+        "## A. Acute calculous cholecystitis",
+        "Definitive treatment is cholecystectomy.",
+        "1. Early cholecystectomy (preferred): within 3 days of admission. It is not unduly difficult before dense fibrous adhesions develop, avoids complications of conservative management, and requires one admission with early return to work.",
+        "2. Initial conservative treatment followed by delayed cholecystectomy (after 6 weeks):",
+        "  - Nil by mouth (NPO) and IV fluids.",
+        "  - IV antibiotics effective against Gram-negative bacilli (e.g., ampicillin or a cephalosporin).",
+        "  - Analgesics such as pethidine or NSAIDs.",
+        "  - Monitor pulse, temperature, tenderness and rigidity.",
+        "  - If the attack subsides, elective cholecystectomy is performed after 6 weeks.",
+        "  - If the patient deteriorates, perform urgent cholecystectomy if safely feasible, or cholecystostomy if dense inflammation/adhesions make removal unsafe, followed by later definitive surgery.",
+        "## B. Acute acalculous cholecystitis",
+        "A rare but serious condition, often in critically ill patients. Urgent cholecystectomy or ultrasound-guided percutaneous",
+        "## cholecystostomy."
+      ],
+      "s": "Mock"
+    },
+    {
+      "t": 4,
+      "q": "Enumerate types, etiology, and treatment of Common Bile Duct (CBD) stones.",
+      "ans": [
+        "## Types and etiology",
+        "1. Primary CBD stones (rare): form within the CBD; often brown pigment stones. Predisposing factors include prolonged bile stasis (benign stricture, choledochal cyst, sclerosing cholangitis), infection and a foreign body (e.g., stent).",
+        "2. Secondary CBD stones (most common): arise in the gallbladder and migrate through the cystic duct to the CBD.",
+        "## Treatment",
+        "1. Primary stones: treat the cause, e.g., choledochal cyst excision followed by Roux-en-Y hepaticojejunostomy, or treatment of a benign biliary stricture by ERCP/stenting or biliary reconstruction as indicated.",
+        "2. Secondary stones: ERCP with endoscopic sphincterotomy and stone extraction, followed by laparoscopic cholecystectomy.",
+        "3. If ERCP fails: surgical CBD exploration and stone removal (open or laparoscopic). CBD management according to diameter:",
+        "  - CBD >1.5 cm: choledochoduodenostomy.",
+        "  - CBD <1.5 cm: close over a T-tube (removal after 14 days) or perform primary closure if there is no distal obstruction."
+      ],
+      "s": "Mock"
+    },
+    {
+      "t": 4,
+      "q": "Enumerate the causes of obstructive jaundice.",
+      "ans": [
+        "Y5 Your Mock done in week 6",
+        "## A. Benign obstructive jaundice:",
+        "1. Calcular obstructive jaundice",
+        "2. Post operative: Missed CBD stone or injury or ligation to CHD or CBD with leading to biliary stricture",
+        "3. Chronic pancreatitis",
+        "4. Sclerosing cholangitis",
+        "5. Parasitic disease",
+        "6. Mirrizi syndrome",
+        "7. Congenital biliary atresia and choledochal cyst",
+        "## B. Malignant obstructive jaundice:",
+        "1. Cancer head pancreas",
+        "2. Cholangiocarcinoma",
+        "3. Malignant mass in porta hepatis"
+      ],
+      "s": "Mock"
+    },
+    {
+      "t": 3,
+      "q": "A female patient presents with right hypochondrial discomfort. She has been taking oral contraceptive pills. She reports only mild dyspepsia. On imaging, a 6 cm lesion is found in the right lobe of the liver. Liver function tests are within normal limits.\nA. What is the most likely diagnosis?\nB. Discuss complications.\nC. What is the treatment?",
+      "ans": [
+        "## QA: What is the most likely diagnosis? Justify",
+        "- The most likely diagnosis is hepatocellular adenoma.",
+        "- Hepatic adenoma typically occurs in women of reproductive age on oral contraceptive pills and often presents with vague right hypochondrial discomfort or is discovered incidentally on imaging, with normal liver function tests.",
+        "## QB: Discuss the complications of this disease.",
+        "- Complications: spontaneous rupture with hemorrhage leading to hemoperitoneum and hypovolemic shock, may present with sudden severe right upper abdominal pain and collapse.",
+        "- A low risk of malignant transformation into hepatocellular carcinoma, especially in larger lesions.",
+        "## QC: What is the treatment of this condition?",
+        "- Elective localized hepatic resection is recommended due to the risk of hemorrhage and potential malignant change."
+      ],
+      "p": 1,
+      "s": "2025"
+    },
+    {
+      "t": 3,
+      "q": "Enumerate 3 possible curative modalities in treatment of HCC.",
+      "ans": [
+        "1. Liver transplantation",
+        "2. Liver resection",
+        "3. Ablation either Radio frequency ablatio (RFA) or Microwave ablation"
+      ],
+      "p": 1,
+      "s": "2024, 2023",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "A 46-year old man with recurrent right upper quadrant pain after fatty meal for 6 months, presents with itching and dark urine.\nA. What are the investigations done?\nB. Mention the complications of this condition.\nC. Mention the treatment of this condition.",
+      "ans": [
+        "## Diagnosis/context: Calculous obstructive jaundice, likely CBD stones associated with gallbladder disease.",
+        "## A. Investigations",
+        "1. Laboratory: LFTs (raised direct bilirubin, ALP and GGT), PT/INR, CBC, renal function and electrolytes; serum amylase/ lipase when pancreatitis is suspected.",
+        "2. Abdominal ultrasound: gallstones and dilated intra-/extrahepatic bile ducts; may detect CBD stones.",
+        "3. MRCP or EUS: define the level/cause of obstruction and confirm suspected CBD stones when necessary.",
+        "4. ERCP: primarily therapeutic when ductal stones are confirmed or biliary drainage is needed.",
+        "## B. Complications",
+        "1. Ascending cholangitis (which can progress to sepsis).",
+        "2. Acute biliary pancreatitis.",
+        "3. Bleeding tendency due to reduced vitamin K absorption.",
+        "4. Secondary biliary cirrhosis with prolonged obstruction.",
+        "5. Severe infection and associated renal dysfunction in complicated cases.",
+        "## C. Treatment",
+        "1. Initial preparation: IV fluids and correction of dehydration/electrolyte abnormalities; correct coagulopathy, including vitamin K deficiency if present; antibiotics if infection/cholangitis is suspected.",
+        "2. Definitive duct clearance: ERCP with sphincterotomy and stone extraction; drainage urgently if cholangitis/ obstruction warrants it.",
+        "3. Gallbladder management: laparoscopic cholecystectomy after duct clearance when suitable.",
+        "4. If ERCP fails: further endoscopic techniques or surgical CBD exploration as appropriate."
+      ],
+      "p": 1,
+      "s": "2024, 2023",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "A 58-year-old male patient with history of HCV 10 years ago. On follow up, abdominal ultrasound shows a 3 cm solid hepatic focal lesion with elevated AFP.\nA. What is the most likely malignant diagnosis?\nB. How can you confirm diagnosis?\nC. How to assess this patient?\nD. What are the options curative treatment?",
+      "ans": [
+        "## a) What is your likely diagnosis for this lesion?",
+        "- A case of hepatocellular carcinoma",
+        "## b) What is the confirmatory investigation?",
+        "- Triphasic CT scan abdomen : hepatocellular carcinoma shows early arterial phase enhancement, followed by washout with loss of the enhancement in delayed phase (This is Radiological Hallmark of HCC)",
+        "## c) How to assess this patient?",
+        "1. Stage of the underlying liver disease: Child – Pugh classification:",
+        "  - Child A: 5-6",
+        "  - Child B: 7-9",
+        "  - Child C: 10-15",
+        "2. Extent of the tumour: Extent of the tumour: number, size and site of the tumour by:",
+        "  - Triphasic CT Abdomen",
+        "  - And extra hepatic spread determined by: CT Chest, bone scan or PET CT scan",
+        "3. Fitness of the patient:",
+        "  - General condition of the patient (assessed by cardiological and chest evaluation",
+        "  - ECHO, chest X ray, pulmonary function tests",
+        "  - Other preoperative evaluation as renal function tests",
+        "4. Portal hypertension",
+        "  - Platelet count < 100.000 /ml",
+        "  - Esophageal varices",
+        "  - Splenomegaly and ascites",
+        "  - Hepatic vein pressure gradient (HVPG) more than 10 mmHg (it is the most accurate method) but it is not done in all cases except when there is a doubt",
+        "## d) Mention curative treatment options for this patient",
+        "## Curative treatments include:",
+        "1. Liver transplantation",
+        "2. Liver resection",
+        "3. Radiofrequency ablation (RFA) or microwave ablation (MWA)"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 4,
+      "q": "Mention 4 complications of gall bladder stones.",
+      "ans": [
+        "## A. Complications in the gallbladder:",
+        "1. Obstruction of the cystic duct or neck of gall bladder leading to",
+        "  - Mucocele of the gall bladder if the contents remain sterile",
+        "  - Or If infected, the result is acute calcular cholecystitis with or without empyema, gangrene or perforation",
+        "2. Chronic calcular cholecystitis",
+        "3. Carcinoma of the gall bladder",
+        "## B. Complications caused by migration of stones:",
+        "1. Migration to CBD:",
+        "  - Calcular obstructive jaundice",
+        "  - Cholangitis and cholangitic abscesses of the liver",
+        "  - Acute pancreatitis",
+        "2. Migration to the duodenum through a fistula leading to gallstone ileus and intestinal obstruction (a rare complication)"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "Mention 3 complications of common bile duct stones.",
+      "ans": [
+        "1. Bleeding tendency: due to decrease Vit K absorption",
+        "2. Ascending cholangitis up to septicemia",
+        "3. Acute pancreatitis: stone in lower CBD → bile flow to pancreas → digests itself",
+        "4. Septicemia & hepatorenal failure: absence of bile salts → absorption of bacterial endotoxins → renal vasoconstriction & glomerular and peritubular fibrin deposition → renal failure → shortly after liver failure",
+        "5. Biliary cirrhosis"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "Female patient presents with recurrent right upper quadrant abdominal pain aggravated by fatty meals and radiates to the right shoulder. She also reports episodes of epigastric pain radiating to the back. On examination, she has tenderness in the right upper quadrant and tenderness on her epigastrium. Discuss how you would differentiate between acute calculous cholecystitis and acute pancreatitis.",
+      "ans": [
+        "## Q1: Discuss how you would differentiate between acute calculous cholecystitis and acute pancreatitis to reach the correct diagnosis.",
+        "| | Acute calculous cholecystitis | Acute pancreatitis | | :--- | :--- | :--- | | Pain | the pain classically starts as biliary colic and then localizes to the right hypochondrium often after fatty meals, and may radiate to the right shoulder or back | Severe, constant epigastric pain radiating straight to the back, often relieved by leaning forward, and is frequently associated with marked vomiting and systemic toxicity. | | Examination | shows maximal tenderness, guarding and sometimes a palpable mass in the right hypochondrium, with fever | marked epigastric tenderness and rigidity with less localized right upper quadrant signs, and may show signs of shock or multi-organ failure in severe attacks . | | Specific",
+        "## signs | Murphy's sign (inspiratory arrest on deep palpation in the right upper quadrant) is characteristically positive in acute cases . | Grey-Turner and Cullen's signs may appear in severe hemorrhagic pancreatitis . | | Investigations |",
+        "Ultrasound is the investigation of choice in acute cholecystitis, demonstrating gallstones, gallbladder wall thickening and pericholecystic fluid; serum amylase in isolated cholecystitis is normal or only mildly elevated . | marked elevation of serum amylase or lipase (three times normal) with imaging evidence of pancreatic inflammation confirms acute pancreatitis . |"
+      ],
+      "p": 1,
+      "s": "2025"
+    },
+    {
+      "t": 5,
+      "q": "Mention 4 classical clinical presentations of pancreatic head adenocarcinoma.",
+      "ans": [
+        "1. Progressive painless obstructive jaundice",
+        "2. Courvoisier's sign (palpable, non-tender gallbladder in a jaundiced patient)",
+        "3. Significant unintentional weight loss and anorexia",
+        "4. Trousseau's sign (migratory superficial thrombophlebitis)",
+        "5. Dark urine, pale stools, pruritus"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 5,
+      "q": "A 69-year old male presents with progressive painless jaundice, dark urine and pale stools, weight loss. Examination reveals palpable non-tender gallbladder. Ultrasound shows a dilated extra and intra hepatic bile duct.\nA. What is the most likely diagnosis and explain?\nB. How can you confirm the diagnosis?\nC. What is the treatment?",
+      "ans": [
+        "## A. Most likely diagnosis and rationale",
+        "## Malignant obstructive jaundice, most likely carcinoma of the head of pancreas (or a periampullary tumour). Progressive painless jaundice, pale stools, dark urine, weight loss, a palpable non-tender gallbladder and dilated bile ducts support this diagnosis (Courvoisier sign).",
+        "## B. Confirmation",
+        "Pancreatic-protocol contrast-enhanced CT for diagnosis/staging and resectability; MRI/MRCP if needed. EUS with tissue sampling can be used when histological confirmation is required, especially before non-surgical systemic treatment.",
+        "## C. Treatment",
+        "1. Resectable and fit: pancreaticoduodenectomy (Whipple procedure) after staging.",
+        "2. Borderline resectable: multidisciplinary assessment; systemic/neoadjuvant treatment may be considered before resection according to the treatment plan.",
+        "3. Unresectable/metastatic: biliary stenting by ERCP if obstructed/symptomatic, plus oncological/palliative management (e.g., chemotherapy)."
+      ],
+      "p": 1,
+      "s": "2023 (Related)"
+    },
+    {
+      "t": 7,
+      "q": "A 52-year-old male presents with bleeding per rectum. How to differentiate bleeding of diverticulosis from rectosigmoid carcinoma?",
+      "ans": [
+        "## Character of bleeding of diverticular disease:",
+        "## History:",
+        "- Acute onset of massive bleeding",
+        "- Fresh, bright red blood",
+        "- Associated with long standing history of symptoms of irritable bowel syndrome as chronic constipation and colics",
+        "## Examination:",
+        "- Chronic diverticular disease: there may be a tender mass in the left iliac region",
+        "## Investigations:",
+        "- Colonoscopy will clearly show the mouths of the diverticulae from the mucosal aspect of the bowel and",
+        "- Barium enema: saw teeth appearance of the colon",
+        "## Character of bleeding of rectosigmoid carcinoma:",
+        "## History:",
+        "- Not massive bleeding",
+        "- Bright red blood and associated with passage of mucus per rectum",
+        "- Associated with tenesmus and sense of incomplete evacuation",
+        "- In sigmoid carcinoma: the blood is mixed with stools and is altered in character and associated with short history of alteration of bowel habits",
+        "## Examination:",
+        "- DRE: Low cancer rectum can be felt",
+        "## Investigations:",
+        "- Colonoscopy is a cornerstone investigation. It establishes the diagnosis and can take biopsy from the lesion for histopathology",
+        "- Rigid proctosigmoidoscopy is easy, bedside investigation"
+      ],
+      "s": "Mock"
+    },
+    {
+      "t": 7,
+      "q": "Enumerate 4 complications of diverticular disease of colon.",
+      "ans": [
+        "1- Acute diverticulitis 2- perforation and peritonitis 3- Bleeding per rectum 4- Chronicity and stricture formation 5- Colovesical Fistula"
+      ],
+      "p": 1,
+      "s": "2025, 2023",
+      "hy": 1
+    },
+    {
+      "t": 7,
+      "q": "Enumerate 4 risk factors for Colorectal cancer (CRC).",
+      "ans": [
+        "1. Polyposis syndromes (FAP, HNPCC, juvenile polyposis)",
+        "2. Strong family history of colorectal carcinoma",
+        "3. Previous history of polyps or CRC",
+        "4. Chronic ulcerative colitis and Colonic Crohn’s disease",
+        "5. Adenomatous polyps: Villous adenomas are more likely to turn malignant than tubular adenomas",
+        "6. Diet poor in fruit and vegetables",
+        "7. Alcohol, smoking and obesity",
+        "8. Environmental pollutants that result from disposals of factories and sewage, vehicle exhausts, insecticides and pesticides"
+      ],
+      "p": 1,
+      "s": "2025, 2024",
+      "hy": 1
+    },
+    {
+      "t": 7,
+      "q": "Mention Clinical picture of CRC according to localization.",
+      "ans": [
+        "## Rectal location:",
+        "1. Bleeding per rectum and passage of mucus per rectum",
+        "2. Tenesmus and sense of incomplete evacuation",
+        "3. Change in bowel habit",
+        "## Descending colon and sigmoid colon location:",
+        "Change in bowel habit: Progressive constipation and there may be spurious diarrhoea",
+        "2. Bleeding per rectum: Blood is mixed with stools and is altered in character",
+        "3. Abdominal colic and loss of weight and appetite are common symptoms",
+        "## Right sided location:",
+        "1. Iron deficiency anemia",
+        "2. Right iliac fossa mass",
+        "## Emergency presentations of all locations:",
+        "1. Large bowel obstruction",
+        "2. Perforation with peritonitis",
+        "3. Acute bleeding per rectum"
+      ],
+      "p": 1,
+      "s": "2025, 2024",
+      "hy": 1
+    },
+    {
+      "t": 11,
+      "q": "Enumerate 3 difficulties in acute abdomen in morbid obese.",
+      "ans": [
+        "1. Alterations in the signs and symptoms of peritonitis",
+        "2. Findings of overt peritonitis are often late and usually ominous, leading to sepsis, organ failure, and death",
+        "3. Severe abdominal pain is not common",
+        "4. Exam findings can be difficult to interpret",
+        "5. Abdominal imaging is adversely affected by obesity",
+        "6. Plain abdominal radiographs can require multiple images to view the entire abdomen"
+      ],
+      "p": 1,
+      "s": "2024"
+    },
+    {
+      "t": 7,
+      "q": "Mention 4 cardinal symptoms of intestinal obstruction.",
+      "ans": [
+        "The cardinal symptoms of intestinal obstruction",
+        "1. Abdominal pain (colicky)",
+        "2. Vomiting",
+        "3. Abdominal distention",
+        "4. Absolute constipation: No flatus, No faeces",
+        "## These symptoms may vary with the site and duration of obstruction:",
+        "1. Nausea and vomiting are more common with a higher obstruction",
+        "2. An obstruction located distally is associated with less emesis, but more constipation and distension"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 7,
+      "q": "Mention 4 indications of surgery in diverticular disease of colon.",
+      "ans": [
+        "1. Failure of medical treatment in acute diverticulitis, peridiverticular phlegmon and peridiverticular abscess",
+        "2. Recurrent attacks of acute diverticular inflammation",
+        "3. Acute diverticulitis complicated by generalized peritonitis is an absolute indication for surgery",
+        "4. Bleeding diverticular disease if the bleeding is massive or persistent",
+        "5. Colovesical, colovaginal, coloenteric and colocutaneous fistulae are absolute indication for surgery",
+        "Surgery is done in one stage in elective cases, but it is usually done in two or three stages in emergency cases"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 7,
+      "q": "Mention the stages of Modified Duke's staging of cancer colon and rectum.",
+      "ans": [
+        "1. Stage A: The growth is limited to the mucosa. Five year survival is 90- 95%",
+        "2. Stage B: The growth extends to the muscle layer. Five year survival 75- 85%",
+        "3. Stage C: Regional lymph node metastases. Five year survival 30-60%",
+        "4. In a modified form of the Duke’s staging, the possibility of distant metastases was put into consideratin and it was termed “D stage“"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 7,
+      "q": "Mention 4 characteristic symptoms of rectal cancer.",
+      "ans": [
+        "1. Bleeding per rectum",
+        "2. Passage of mucus per rectum",
+        "3. Tenesmus",
+        "4. Sense of incomplete evacuation"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 7,
+      "q": "Mention 3 histological types of neoplastic polyps.",
+      "ans": [
+        "## Three histologic types of adenomas :",
+        "- Tubular adenomas(75%) : The cells organize themselves into tubular structures.",
+        "- Villous adenomas (10%) : The cells organize themselves into finger like structures. (K losing tumor)",
+        "- Tubulovillous adenomas(15%) : Mixture (Tubular and finger like structures)."
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 7,
+      "q": "A 55-year old man referred to colorectal clinic with a 6-week history of lethargy and breathlessness. He lost 12 kg of his weight. No rectal bleeding or change in bowel habit. Father died of colon cancer. Examination reveals a mass in the right iliac fossa. CBC shows microcytic anemia.\nA. What is the most likely diagnosis?\nB. Mention one hereditary cause.\nC. Most likely pathological gross appearance?\nD. What further investigations are required?\nE. What treatment is appropriate?",
+      "ans": [
+        "## A. Diagnosis: Carcinoma of the right colon (cecum or ascending colon).",
+        "## B. One hereditary cause: Hereditary Non-Polyposis Colorectal Cancer (HNPCC/Lynch syndrome) or FAP.",
+        "## C. Gross pathology: Cauliflower-like (fungating/polypoid) mass.",
+        "## D. Investigations: Colonoscopy and biopsy; CT scan of chest/abdomen/pelvis for staging; CEA tumor marker level.",
+        "## E. Treatment: Right hemicolectomy with regional lymph node clearance and primary anastomosis."
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 7,
+      "q": "Indications of surgery in diverticulosis.",
+      "ans": [
+        "1. Failure of medical treatment.",
+        "2. Recurrent acute diverticulitis.",
+        "3. Complicated acute diverticulitis, especially perforation with generalized peritonitis (absolute indication).",
+        "4. Persistent or massive hemorrhage.",
+        "5. Fistulae (e.g., colovesical, colovaginal, coloenteric, colocutaneous; absolute indication).",
+        "6. Chronic painful diverticular disease in selected cases (rare).",
+        "7. Diverticular stricture causing obstruction or an abscess not resolving with appropriate treatment."
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 7,
+      "q": "An 82-year-old female complaining of fatigue and breathlessness, 3-month weight loss. Mass in right hypochondrium. Iron deficiency anemia.\nA. Likely diagnosis?\nB. Gross pathology & microscopic picture?\nC. Investigations required?\nD. Treatment?",
+      "ans": [
+        "## a) What is your likely diagnosis?",
+        "- Carcinoma of Right colon or caecum",
+        "## b) What is the expected gross pathology and macroscopic picture of this mass?",
+        "- Fungating mass that is typically hard in consistency with nodular surface",
+        "## c) Mention one hereditary condition for this disease?",
+        "- Hereditary non polyposis colorectal cancer (HNPCC)",
+        "## d) What are the investigations required?",
+        "1. Colonoscopy and biopsy form the mass is the main cornerstone investigation",
+        "2. Barium enema: “apple core appearance“",
+        "3. Virtual colonoscopy",
+        "4. Triphasic CT of abdomen and pelvis and occasionally pelviabdominal US will allow for:",
+        "  - Examining the local extension of the tumour and the liver for presence of metastases",
+        "  - They will also show the status of mesenteric and paraaortic lymph nodes",
+        "5. Investigations for metastases:",
+        "  - Chest CT with contrast is needed to exclude pulmonary metastases",
+        "  - Bone scan and PET scan",
+        "6. Tumor markers: Carcinoembryonic antigen (CEA)",
+        "## e) Mention the Treatment Radical right hemicolectomy",
+        "- This entails resection of the terminal 10 inches of the ileum, the caecum, the ascending colon, the hepatic flexure, and the right half of the transverse colon, with ligation and division of the ileocolic, the right colic and the right branch of the middle colic vessels at their origins",
+        "- The operation is completed by performing an ileotransverse anastomosis",
+        "## Adjuvant treatment:",
+        "- is indicated in T3, T4 tumours and N1, N2 regardless the T stage. Adjuvant treatment is achieved by 5 flurouracil based chemotherapy",
+        "## Treatment of liver metastases if present:",
+        "- Can now be treated and cured by non anatomical resection chemotherapy, radiofrequency and chemoembolization depending on the number and size of the metastases"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 9,
+      "q": "Mention 4 signs in classic acute appendicitis.",
+      "ans": [
+        "1. Localized tenderness in Rt iliac fossa: pain on palpation with pressure by the hand and rebound tenderness: pain on removing the hand after pressure",
+        "2. Pointing sign: when we ask the patient to point by one finger to most painful site, he will point to Rt iliac fossa",
+        "3. Rovsing’s sign: by pressure on Lt iliac fossa, patient feels pain at Rt iliac fossa due to shift of gas inside colon",
+        "4. Psoas sign: It is due to irritation of psoas muscle because of nearby inflamed appendix, there is flexion & adduction of thigh and there is pain on extension & abduction",
+        "5. Obturator sign: If an inflamed appendix is in contact with the obturator internus, internal rotation of thigh will cause pain in the hypogastrium"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 9,
+      "q": "Mention 3 cardinal features of carcinoid syndrome.",
+      "ans": [
+        "1. Diarrhoea",
+        "2. Flushing of the face and upper trunk",
+        "3. And bronchospasm lasting for seconds or a few minutes",
+        "Symptoms may be precipitated by food, alcohol or emotional stress",
+        "4. Right-sided valvular fibrosis may develop in reaction to circulating vasoactive amines. It may progress to tricuspid insufficiency, pulmonary stenosis and, ultimately, right-sided heart failure may occur"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 9,
+      "q": "29-year-old wife presents with 2-day history of abdominal pain, started in central abdomen, and has shifted to the right iliac fossa. Associated with anorexia and vomiting. Low-grade fever, pulse 110/min. Localized tenderness and guarding in right iliac fossa.\nA. What is the likely diagnosis?\nB. Differential diagnosis?\nC. How would you manage this case?",
+      "ans": [
+        "## Q1: What is the likely diagnosis?",
+        "A case of acute appendicitis. (The pain started centrally and then migrated to the right iliac fossa, associated with anorexia and vomiting. The low-grade fever, tachycardia, and localized RIF tenderness with guarding indicate localized peritoneal inflammation)",
+        "## Q2: What are the differential diagnosis for this condition?",
+        "1. Ectopic pregnancy",
+        "2. Pyelonephritis",
+        "3. Mittel-schmertz = ovulation pain",
+        "4. Pelvic inflammatory disease",
+        "5. Acute Meckel's diverticulitis",
+        "6. Perforated PU",
+        "## Q3: How would you manage this case?",
+        "- For management of this case",
+        "## A) Investigations",
+        "1. Laboratory:",
+        "  - CBC: it may show moderate leukocytosis",
+        "  - Urine analysis: To exclude UTI",
+        "  - Pregnancy test",
+        "2. Imaging:",
+        "  - U/S : ▪ Diagnose appendicitis: dilated lumen, thick wall, non-compressible appendix.",
+        "▪ Diagnose appendicular mass and abscess.",
+        "▪ To exclude other diseases (ureteric and gynecologic pathology).",
+        "## B) Treatment :",
+        "- First examination under anesthesia is a must to exclude appendicular mass :",
+        "  - If there is no mass : appendectomy is done either open or laparoscopic (better)",
+        "  - If there is mass : Ochsner Sherren Regimen is done followed by appendectomy after 3 months",
+        "  - If there's abscess : U/S guided pig tail catheter or transrectal drainage under GA"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 10,
+      "q": "Mention 4 causes of acute painful anus.",
+      "ans": [
+        "1. Perianal abscess",
+        "2. Acute and chronic anal fissure",
+        "3. Prolapsed strangulated or thrombosed piles",
+        "4. SCC of the anal canal (anal margin carcinoma)",
+        "5. Advanced rectal carcinoma",
+        "6. Acute perianal haematoma (thrombosed external haemorrhoid)"
+      ],
+      "p": 1,
+      "s": "2025, 2023",
+      "hy": 1
+    },
+    {
+      "t": 10,
+      "q": "Mention lines of treatment of chronic anal fissure.",
+      "ans": [
+        "The hallmark of treatment of chronic anal fissure is to relieve anal sphincter spasm. This will improve the blood supply to the fissure and give it the chance to heal",
+        "1. GTN (glyceryl trinitrate 0.2% ointment) and calcium channel blocker creams",
+        "2. Botulinum toxin (Botox) injection in the anal sphincter will paralyze it for few weeks giving time for the fissure to heal.",
+        "3. Surgery (lateral internal sphincterotomy) is the operation of choice for the treatment of chronic anal fissure",
+        "  - In this operation, the lower fibers of the internal sphincter are divided at 3 o’clock position",
+        "  - This weakens the internal sphincter and relieves the spasm allowing healing of the fissure"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 10,
+      "q": "Mention 4 complications of Hemorrhoids.",
+      "ans": [
+        "1. Strangulation occurs when one or more of the internal haemorrhoids prolapse and become gripped by the external sphincter. This leads to interference with the venous return and so the haemorrhoids become tense, swollen and very painful",
+        "2. Thrombosis will follow if strangulation is not relieved rapidly",
+        "3. Ulceration and bleeding may follow thrombosis",
+        "4. Gangrene occurs if strangulation is so tight to interfere with the arterial supply of the haemorrhiods. Examination will reveal a black gangrenous haemorrhoid.",
+        "5. Suppuration is the result of infection of a thrombosed haemorrhoid.",
+        "6. Portal pyaemia is a rare complication of infected haemorrhoids",
+        "7. Thrombosed internal haemorrhoids sometimes heals by fibrosis and the haemorrhoid is converted to fibrous polyp that is characteristically firm and white in contrast to an adenoma which is soft and red"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 12,
+      "q": "Mention 4 advantages of minimal access surgeries.",
+      "ans": [
+        "1. Small wounds",
+        "2. Better cosmetic outcome",
+        "3. Less postoperative pain",
+        "4. Reduction in wound complications as wound infection, dehiscence, bleeding, herniation and nerve entrapment",
+        "5. Early ambulation",
+        "6. Decreased heat loss",
+        "7. Improved vision and better visualization of the surgical field"
+      ],
+      "p": 1,
+      "s": "2023"
+    }
   ]
 }

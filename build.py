@@ -8,7 +8,7 @@ import re
 import sys
 from collections import Counter
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
+ROOT = "/home/antigravity"
 DATA_DIR = os.path.join(ROOT, "data")
 TEMPLATE_PATH = os.path.join(ROOT, "template.html")
 DIST_PATH = os.path.join(ROOT, "dist", "index.html")
@@ -178,6 +178,34 @@ def validate_chapter(ch: dict, path_label: str = "") -> tuple[list[str], list[st
         if extra_keys:
             errors.append(f"{loc}: unexpected keys {extra_keys}")
 
+    # Optional essays validation
+    es_list = ch.get("es", [])
+    if not isinstance(es_list, list):
+        errors.append(f"{path_label}: 'es' must be a list if present")
+        es_list = []
+    seen_es = set()
+    for eidx, eq in enumerate(es_list):
+        eloc = f"{ch['id']}.es[{eidx}]"
+        for k in ("t", "q", "ans"):
+            if k not in eq:
+                errors.append(f"{eloc}: missing required essay field '{k}'")
+        if any(k not in eq for k in ("t", "q", "ans")):
+            continue
+        et = eq["t"]
+        if not isinstance(et, int) or et < 0 or et >= len(topics):
+            errors.append(f"{eloc}: topic index t={et} out of range 0..{len(topics)-1}")
+        if not isinstance(eq["q"], str) or len(eq["q"].strip()) < 10:
+            errors.append(f"{eloc}: essay stem too short")
+        if not isinstance(eq["ans"], list) or not eq["ans"] or not all(isinstance(x, str) and x.strip() for x in eq["ans"]):
+            errors.append(f"{eloc}: essay 'ans' must be non-empty list of strings")
+        extra_ek = set(eq.keys()) - {"t", "q", "ans", "p", "s", "hy"}
+        if extra_ek:
+            errors.append(f"{eloc}: unexpected essay keys {extra_ek}")
+        esig = (norm_q(eq["q"]), norm_q(" ".join(eq["ans"])))
+        if esig in seen_es:
+            errors.append(f"{eloc}: duplicate essay within chapter: {eq['q'][:70]}")
+        seen_es.add(esig)
+
     stats = {
         "id": ch["id"],
         "title": ch["title"],
@@ -188,6 +216,7 @@ def validate_chapter(ch: dict, path_label: str = "") -> tuple[list[str], list[st
         "recon": recon_n,
         "guide": guide_n,
         "dg": dg_n,
+        "es": len(es_list),
         "topics": dict(topic_counts),
     }
     return errors, warnings, stats
@@ -292,10 +321,11 @@ def main():
     tot_rc = sum(s["recon"] for s in stats)
     tot_gd = sum(s["guide"] for s in stats)
     tot_dg = sum(s["dg"] for s in stats)
+    tot_es = sum(s.get("es", 0) for s in stats)
     print(
         f"AUDIT ALL ({len(chapters)} chapters): {tot} Q "
         f"(Prev={tot_p}, Prac={tot_pr}, HY={tot_hy}, recon={tot_rc}, guide={tot_gd}, dg={tot_dg}) "
-        f"| errors={len(errs)} warnings={len(warns)}"
+        f"| {tot_es} Essays | errors={len(errs)} warnings={len(warns)}"
     )
     if errs:
         sys.exit(1)

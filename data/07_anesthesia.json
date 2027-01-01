@@ -625,5 +625,17 @@
         "Benzodiazepines provide anxiolysis and amnesia rather than analgesia."
       ]
     }
+  ],
+  "es": [
+    {
+      "t": 0,
+      "q": "Mention the methods for prevention/prophylaxis of Deep Vein Thrombosis (DVT) in surgical patients.",
+      "ans": [
+        "## Mechanical methods: Early ambulation, graded compression stockings (TED hose), intermittent pneumatic compression (IPC) devices.",
+        "## Pharmacological methods: Low Molecular Weight Heparin (LMWH, e.g., Enoxaparin), Unfractionated Heparin (UFH), or oral direct anticoagulants based on Caprini risk assessment score."
+      ],
+      "p": 1,
+      "s": "2024 (Related)"
+    }
   ]
 }

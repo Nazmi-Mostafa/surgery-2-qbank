@@ -622,5 +622,165 @@
         null
       ]
     }
+  ],
+  "es": [
+    {
+      "t": 0,
+      "q": "Mention 3 clinical manifestations of suspected skull base fracture.",
+      "ans": [
+        "- Skull base fractures have characteristic signs :",
+        "  - Blood in the air sinuses.",
+        "  - CSF rhinorrhea (with anterior cranial fossa fracture) or otorrhea (with middle cranial fossa fracture).",
+        "  - Raccoon's eye (periorbital ecchymosis), with anterior cranial fossa fracture.",
+        "  - Battle's sign (ecchymosis behind the ear), with middle cranial fossa fracture.",
+        "  - Swelling at the nape of the neck (sub-occipital hematoma & stiffness).",
+        "  - Cranial nerve injury."
+      ],
+      "p": 1,
+      "s": "2025, 2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "Mention 4 clinical manifestations of hydrocephalus in older children and adults.",
+      "ans": [
+        "1. Signs and symptoms of increased ICP:",
+        "1. Headache : Most intense when patients awake from sleep and Headache is also progressive and may be worsened by recumbency or the Valsalva maneuver.",
+        "2. Vomiting : Sometimes with little nausea preceding it.",
+        "3. Visual changes : Range from blurred vision, double vision, photophobia, and eventually optic atrophy and blindness.",
+        "4. Altered mental status",
+        "5. Cushing's triad : A clinical syndrome consisting of hypertension, bradycardia, and irregular respiration and is a sign of impending brain herniation."
+      ],
+      "p": 1,
+      "s": "2025, 2024, 2023",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "Mention causes and clinical picture of Radial nerve injury.",
+      "ans": [
+        "## Common Causes:",
+        "1. Fracture shaft humerus (most common cause)",
+        "2. Crutch palsy",
+        "3. Saturday night paralysis (Improperly sitting in a chair for several hours such that the armrest compresses the underside of the arm)",
+        "4. Penetrating injury",
+        "5. Cut wound",
+        "## Clinical manifestations:",
+        "1. Wrist drop: Inability to extend the wrist upward when the hand is palm down",
+        "2. Finger drop: Inability to voluntarily straighten the fingers",
+        "3. Loss of sensory innervation for the dorsal aspect of the radial (lateral) three and a half digits of the hand (thumb, index, middle, and lateral half of ring finger)"
+      ],
+      "p": 1,
+      "s": "2024"
+    },
+    {
+      "t": 1,
+      "q": "Mention 3 stages of extradural hematoma.",
+      "ans": [
+        "- Collection of blood between the skull and the dura",
+        "  - Usually is due to mild to moderate head trauma",
+        "  - The most common source of bleeding is tear in one of the middle meningeal artery branches",
+        "  - The 3 stages are:",
+        "1. Initial cerebral concussion",
+        "2. Lucid interval: Period of recovery from initial cerebral concussion, during it blood is accumulating gradually in the extradural space",
+        "3. Followed by cerebral compression and neurological deterioration"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 1,
+      "q": "Mention the causes and management of extradural hematoma (EDH).",
+      "ans": [
+        "## A. Causes:",
+        "- Usually this lesion is due to a trivial trauma (mild to moderate head trauma) applied to the side of the skull causing a fracture of the temporal or parietal bone that tears mainly the middle meningeal artery or less commonly one of the dural venous sinuses as the superior sagittal sinus",
+        "- Classically there is lucid interval (i.e. period of recovery from initial cerebral concussion, during it blood is accumulating gradually in the extradural space, followed by cerebral compression and neurological deterioration)",
+        "- An extradural haematoma can occur without a skull fracture especially in children as they have an elastic skull",
+        "## B. Treatment:",
+        "1. Assessment and management of the airway, specifically breathing and circulation should always be the priority (ABC measures should be the gold standard measures)",
+        "2. C.T. brain is done to confirm diagnosis: it has hyper dense lenticular shape (biconvex)",
+        "3. Treatment is mainly surgical and has good prognosis as underlying brain damage is mild or absent",
+        "  - A formal craniotomy by an osteoplastic flap is done under general anaesthesia",
+        "  - The extradural haematoma can be evacuated by suction and the middle meningeal artery coagulated or underrun by a stitch",
+        "4. After surgery: Continuing care and close observations"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 3,
+      "q": "What is the classification of hydrocephalus in children?",
+      "ans": [
+        "## A) Congenital:",
+        "1. Congenital aqueduct stenosis.",
+        "2. Dandy Walker malformation",
+        "3. Arnold-Chiari malformation",
+        "4. Congenital absence of arachnoid granulations",
+        "## B) Acquired: Brain tumor or intraventricular hemorrhage or infection as meningitis",
+        "## Another classification:",
+        "- A) communicating hydrocephalus: block at the level of arachnoid granulations ex: subarachnoid hemorrhage and trauma",
+        "- B) non-communicating hydrocephalus: due to CSF flow obstruction within the ventricular system ex: aqueductal stenosis"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 3,
+      "q": "Enumerate types and causes of hydrocephalus in adult.",
+      "ans": [
+        "1. Communicating (non-obstructive) hydrocephalus: CSF pathways are patent, but CSF absorption is impaired. Causes: post-meningitis (arachnoid scarring), post-subarachnoid hemorrhage, and other disorders of CSF absorption. Normal-",
+        "## pressure hydrocephalus (NPH) is an important adult clinical subtype/presentation of communicating hydrocephalus, not a separate etiological cause.",
+        "2. Non-communicating (obstructive) hydrocephalus: An obstruction prevents normal CSF flow. Causes: intracranial tumors, colloid cyst of the third ventricle, aqueductal stenosis, or other space-occupying obstructive lesions."
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 1,
+      "q": "Outline the treatment of Increased Intracranial Pressure (ICP).",
+      "ans": [
+        "## Initial measures : Assess and manage airway, breathing and circulation (ABC) before other measures.",
+        "## Medical treatment:",
+        "1. Elevate the head of the bed to about 30 degrees, and keep the head/neck in the midline to facilitate venous drainage.",
+        "2. Hyperventilation to lower PaCO2 to around 30-35 mmHg may be used transiently .",
+        "3. IV mannitol (osmotic agent) or 3% hypertonic saline to reduce cerebral edema, with appropriate monitoring.",
+        "4. IV dexamethasone for tumor-related vasogenic edema, not traumatic brain injury .",
+        "5. Sedation and analgesia as indicated.",
+        "## Surgical treatment:",
+        "1. External ventricular drain (EVD) for CSF drainage and ICP monitoring.",
+        "2. Evacuation of a space-occupying lesion, when present.",
+        "3. Decompressive craniectomy in selected refractory cases."
+      ],
+      "p": 1,
+      "s": "2025, 2024, 2023 (Related)",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Four signs of fracture base of skull.",
+      "ans": [
+        "1. Raccoon eyes (periorbital ecchymosis)",
+        "2. Battle's sign (mastoid ecchymosis)",
+        "3. CSF rhinorrhea (anterior fossa) or CSF otorrhea (middle fossa)",
+        "4. Cranial nerve deficits (e.g., CN I, VII, VIII)"
+      ],
+      "p": 1,
+      "s": "2025, 2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Signs of increased intracranial tension.",
+      "ans": [
+        "1. Severe diffuse headache (worse in the morning)",
+        "2. Projectile vomiting without antecedent nausea",
+        "3. Papilledema on fundoscopy",
+        "4. Depressed level of consciousness",
+        "5. Cushing's triad (hypertension, bradycardia, irregular respirations) in severe cases"
+      ],
+      "p": 1,
+      "s": "2025, 2024, 2023, 2022 (Related)",
+      "hy": 1
+    }
   ]
 }

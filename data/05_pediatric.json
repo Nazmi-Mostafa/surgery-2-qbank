@@ -1007,5 +1007,124 @@
       ],
       "tag": "guide"
     }
+  ],
+  "es": [
+    {
+      "t": 2,
+      "q": "Mention complications of Hirschsprung disease.",
+      "ans": [
+        "## A) General:",
+        "1. Delayed growth & development",
+        "2. Chest infection (Aspiration during vomiting)",
+        "## B) local:",
+        "1. Acute obstruction",
+        "2. Hirschsprung's disease Associated Entero-Colitis (HAEC): the most lethal complication of Hirschsprung's"
+      ],
+      "p": 1,
+      "s": "2025, 2023",
+      "hy": 1
+    },
+    {
+      "t": 3,
+      "q": "Describe the clinical presentation and treatment of biliary atresia.",
+      "ans": [
+        "- Clinical presentation: persistent jaundice beyond two weeks of age, pale (acholic) stools, dark urine and hepatomegaly.",
+        "- Treatment:",
+        "  - Emergency management : parenteral vitamin K2 for several days before exploration.",
+        "  - Operative intervention (Surgery should be performed within 60 days of life) : Kasai procedure.",
+        "  - Treatment of Postoperative Complications : cholangitis, portal hypertension.",
+        "  - Liver Transplantation."
+      ],
+      "p": 1,
+      "s": "2025"
+    },
+    {
+      "t": 4,
+      "q": "Mention the clinical picture of Neuroblastoma.",
+      "ans": [
+        "- The signs and symptoms of neuroblastoma vary depending on the site affected",
+        "1. The most common finding in those with abdominal neuroblastoma is a nontender, firm, irregular abdominal mass that crosses the midline associated with abdominal pain and abdominal distension",
+        "2. Those with disseminated neuroblastoma are generally sick and may have systemic manifestations, including fever, weight loss, anemia, hypertension, anorexia, and failure to thrive, irritability, and bone pain",
+        "3. Horner’s syndrome, proptosis, orbital ecchymosis (panda or raccoon eyes)",
+        "4. Paraplegia due to spinal cord compression, acute cerebral ataxia, in mediastinal tumors (opsomyoclonus and nystagmus, dancing eye syndrome)",
+        "5. Intractable watery diarrhea and hypokalemia due to the tumor production of VIP vasoactive intestinal peptide",
+        "6. “Blueberry muffin” babies are infants in whom neuroblastoma has metastasized to subcutaneous sites",
+        "7. Stage 4S neuroblastoma (primary tumor with metastasis to skin, liver and bone marrow), a unique entity that occurs only in infants younger than 1 year. It is associated with spontaneous regression"
+      ],
+      "p": 1,
+      "s": "2024"
+    },
+    {
+      "t": 4,
+      "q": "Mention 4 causes of pediatric obstructive uropathy.",
+      "ans": [
+        "1. Pelvi-Ureteric Junction Obstruction (PUJO)",
+        "2. Vesicoureteric reflux (VUR)",
+        "3. Posterior urethral valve",
+        "4. Ectopic ureters",
+        "5. Ureteroceles",
+        "6. Stones"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 4,
+      "q": "A 6-month-old boy presented with empty left scrotum. Ultrasound confirms an undescended testis. What are different sites you search for the testis in?",
+      "ans": [
+        "## A. True undescended testis - along the normal path of descent",
+        "1. Intra-abdominal: near the iliac fossa/internal (deep) inguinal ring.",
+        "2. Deep inguinal ring.",
+        "3. Inguinal canal.",
+        "4. External (superficial) inguinal ring.",
+        "5. High scrotal position / neck of the scrotum.",
+        "## B. Ectopic testis - outside the usual descent pathway (also search if the testis is not found along that pathway)",
+        "1. Superficial inguinal pouch (commonest ectopic site).",
+        "2. Perineum.",
+        "3. Femoral triangle.",
+        "4. Pubopenile/root-of-penis region.",
+        "5. Contralateral scrotal region (crossed testicular ectopia, rare)."
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 2,
+      "q": "Discuss clinical picture of intussusception in 8 months old infant.",
+      "ans": [
+        "## Symptoms:",
+        "1. The classic presentation is an infant or a young child with:",
+        "  - Intermittent, cramping abdominal pain",
+        "  - Associated with “currant jelly” stools (stools are blood tinged)",
+        "  - And a palpable mass on physical examination",
+        "2. The cramping episodes usually occur every 15–30 minutes and reexamination may prove difficult",
+        "3. Between attacks, the child may appear comfortable but eventually will become lethargic",
+        "## Signs:",
+        "1. On abdominal examination: Palpable abdominal mass anywhere except in the right lower abdominal quadrant",
+        "2. The right lower abdominal quadrant can appear flat or empty (Dance sign) as the intussuscepted mass is drawn cephalad",
+        "3. On rectal examination: blood-stained mucus (red-current jelly) or blood may be encountered"
+      ],
+      "p": 1,
+      "s": "2024, 2023",
+      "hy": 1
+    },
+    {
+      "t": 2,
+      "q": "Enumerate the types, lines of treatment, and post-operative complications of intussusception.",
+      "ans": [
+        "## Types:",
+        "1. Anatomical: Ileocolic (most common), ileo-ileo-colic, ileo-ileal and colocolic.",
+        "2. Etiological: Primary/idiopathic (common in infants, sometimes related to prominent Peyer's patches); secondary to a pathological lead point (e.g., Meckel's diverticulum, polyp, lymphoma or duplication cyst), especially in older children.",
+        "## Treatment:",
+        "1. Initial management: assess hydration and circulation, give IV fluids, maintain NPO and decompress with a nasogastric tube when indicated.",
+        "2. Non-operative reduction: Pneumatic (air) or hydrostatic (saline/contrast) enema reduction under imaging guidance when the child is stable and there is no perforation or peritonitis.",
+        "3. Operative treatment: Surgical exploration if enema reduction fails or contraindications are present; gentle manual reduction (Hutchinson maneuver) when viable; bowel resection and anastomosis when bowel is non-viable/ gangrenous or there is an irreducible pathological lead point.",
+        "## Post-operative complications: Recurrence of intussusception, paralytic ileus, wound infection, sepsis, anastomotic leak, wound dehiscence, and adhesive intestinal obstruction."
+      ],
+      "p": 1,
+      "s": "2024, 2023 (Related)",
+      "hy": 1
+    }
   ]
 }

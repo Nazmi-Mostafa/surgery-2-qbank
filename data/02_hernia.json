@@ -2174,5 +2174,155 @@
         "Class IV (Dirty/Infected) is reserved for preexisting visceral perforation with established peritonitis, purulence, or removal of an infected prosthetic mesh."
       ]
     }
+  ],
+  "es": [
+    {
+      "t": 2,
+      "q": "A 58-year-old female presents with abdominal colicky pain, vomiting, distention and a tender, tense bulge in the right groin below the inguinal ligament.\na) What is the most likely diagnosis and why?\nb) What investigations are required in this case?\nc) Outline the treatment.",
+      "ans": [
+        "## a) Right sided strangulated femoral hernia",
+        "  - It is femoral hernia not inguinal because it is below the inguinal ligament",
+        "  - It is strangulated because the hernia is tender and tense which are cardinal signs of strangulation associated with cardinal symptoms of intestinal obstruction which are abdominal colicky pain, vomiting and distention",
+        "## b) Investigations:",
+        "## Laboratory:",
+        "1. CBC : Leucocytosis, haemoconcentration & elevated ESR & C-reactive protein in strangulation",
+        "2. Serum electrolytes (Na & K)",
+        "3. ABGs: Metabolic acidosis & elevated lactate",
+        "4. Renal function tests: may be elevated because of pre-renal failure",
+        "5. Liver function tests: To assess if there is any liver affection",
+        "## Radiological:",
+        "1. Plain X-Ray abdomen erect & supine",
+        "  - Multiple fluid levels in erect film & distended loops in supine film",
+        "2. CT scan with intravenous contrast may be beneficial",
+        "## c) Treatment: by urgent surgery after proper preparation of the patient",
+        "## A. Preoperative preparation:",
+        "- should include nasogastric tube suction, IV fluids, correction of electrolytes imbalance, IV broad spectrum antibiotics and sedatives",
+        "- Trials of taxis (manual reduction of the strangulated hernia) should be avoided as it may push the toxic fluid present in the sac into the peritoneal cavity leading to serious peritonitis and may miss a gangrenous loop",
+        "## B. Principles of surgery for strangulated hernia:",
+        "1. Use generous incision planned to expose fundus of the sac first (In strangulated femoral hernia: the high inguinal approach is done not the low femoral approach because if resection is needed, it is difficult to be done from this approach)",
+        "2. First thing to do is to open the sac at the fundus and suck all the toxic fluid",
+        "3. Then divide the constriction ring which will be here the lacunar ligament to relief the strangulation",
+        "4. The contents are pulled out and examined for viability (exclude Maydl's hernia)",
+        "5. Deal with the contents as follows:",
+        "  - The omentum should be excised.",
+        "  - Viable intestine is returned to the abdomen.",
+        "  - Gangrenous small intestine is treated by primary resection anastomosis.",
+        "  - Gangrenous right side of the colon is treated by primary resection and anastomosis.",
+        "  - Gangrenous left colon is treated by resection and exteriorization",
+        "  - In case of a suspicious loop of intestine warm packs are applied and patient is given pure oxygen 100% for few minutes and reexamine the loop of intestine for its viability and deal accordingly",
+        "6. Repair the hernia defect using nonabsorbable sutures like prolene by approximation of the iliopubic tract to the Cooper's ligament",
+        "7. Mesh is avoided"
+      ],
+      "s": "Mock"
+    },
+    {
+      "t": 2,
+      "q": "A female patient presents with a painful groin swelling that has recently increased in size. She was able to pass stool during the first few hours of her illness, but now she is unable to pass stool. The swelling is tense, tender, and shows no cough impulse, with associated features of absolute intestinal obstruction. On examination, the lump is located below and lateral to the pubic tubercle and is irreducible.\nA. What is the most likely diagnosis? Justify.\nB. Outline the management of this case.\nC. What are the differential diagnosis of other groin lumps?",
+      "ans": [
+        "## Q1: What is the most likely diagnosis? Justify your answer",
+        "- The most likely diagnosis is a strangulated femoral hernia.",
+        "- Femoral hernias are more common in females and the swelling characteristically lies below and lateral to the pubic tubercle. The lump is irreducible, tense, very tender and has no cough impulse, with associated features of acute intestinal obstruction (abdominal distension and inability to pass stool), which are typical of strangulation.",
+        "## Q2: Outline the management of this case.",
+        "- Initial resuscitation: nasogastric tube insertion, IV fluids and electrolyte correction, urinary catheterization, broad-spectrum antibiotics and analgesia.",
+        "- Once stabilized, urgent surgical exploration of the femoral hernia is performed: the constricting ring is carefully divided, the hernial sac is opened, toxic exudate evacuated and the bowel inspected; non-viable bowel is resected with appropriate anastomosis or stoma, while viable bowel is reduced.",
+        "- A definitive hernia repair (herniorrhaphy such as Cooper's ligament repair) is then done, avoiding mesh hernioplasty in the presence of contamination.",
+        "## Q3: What are the differential diagnosis of other groin lumps?",
+        "- Differential diagnosis: inguinal hernia, saphena varix, enlarged femoral lymph nodes, lipoma of the femoral canal, femoral artery aneurysm."
+      ],
+      "p": 1,
+      "s": "2025"
+    },
+    {
+      "t": 0,
+      "q": "Enumerate 4 complications of hernias.",
+      "ans": [
+        "1. Irreducibility:",
+        "  - Failure to return the contents into the abdomen",
+        "  - Which may be due to formation of adhesions between the sac and the contents or adhesions among the contents",
+        "  - Irreducibility predisposes to obstruction and strangulation that is why early operative treatment is a must",
+        "2. Obstruction (Incarceration):",
+        "  - Occlusion of the intestinal lumen from without or from within without affection of its blood supply",
+        "  - Presentation is intestinal obstruction as vomiting, colics, abdominal distension and constipation",
+        "3. Strangulation:",
+        "  - The most serious complication",
+        "  - it occurs due to constriction of the contents together with interruption of their blood supply",
+        "4. Inflammation:",
+        "  - Following the use of badly fitted truss, or if the hernia sac contains an inflamed organ (appendix, Fallopian tube, Meckel’s diverticulum)",
+        "  - The hernia is going to be painful, tender with redness and edema of the overlying skin",
+        "  - Early operation is essential as strangulation cannot be excluded",
+        "5. Rupture:",
+        "  - Due to external trauma as rough taxis",
+        "6. Hydrocele of Hernial sac:",
+        "  - This occurs when the contents return back inside the abdomen and then fail to reenter the sac due to narrowing of its neck",
+        "  - Serous fluid is going to collect in the sac forming a cystic swelling"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 1,
+      "q": "A 26-year-old builder presents with a lump over his left groin. Reducible swelling, positive cough impulse.\nA. What is the type of hernia?\nB. What is the defect?",
+      "ans": [
+        "## A) Left sided indirect (oblique) Inguinal hernia",
+        "- B) Defect is the stretched deep (internal) inguinal ring which is an opening in the fascia transversalis situated ½ inch above the midpoint of inguinal ligament The internal ring is situated lateral to the inferior epigastric vessels"
+      ],
+      "p": 1,
+      "s": "Y4 · 2023"
+    },
+    {
+      "t": 0,
+      "q": "Mention 5 local signs of strangulated hernia.",
+      "ans": [
+        "## Signs: On examination the hernia is:",
+        "1. Tense",
+        "2. Tender",
+        "3. Irreducible",
+        "4. Impulse on cough is negative",
+        "5. Congestion and edema of the overlying skin",
+        "6. Enlarged size of the hernia then before"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 4,
+      "q": "Mention the content of each type of the following hernias: Richter's, Littre's, Maydl's.",
+      "ans": [
+        "## Richter’s hernia:",
+        "- Contains part of the circumference of the intestine",
+        "- Cause strangulation without obstruction",
+        "## Littre’s hernia:",
+        "- Contains Meckel’s diverticulum",
+        "## Maydl’s hernia:",
+        "- Contains two loops of the intestine while the intermediate loop lies inside the peritoneal cavity forming the shape of W (that is why it may be called hernia in W)"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 3,
+      "q": "Mention 5 risk factors that predispose to incisional hernia.",
+      "ans": [
+        "1. Wound infection (most common)",
+        "2. Obesity",
+        "3. Poor surgical technique or inappropriate suture material",
+        "4. Conditions increasing intra-abdominal pressure (chronic cough, straining)",
+        "5. Malnutrition, diabetes, or steroid use"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Enumerate boundaries of Hesselbach triangle.",
+      "ans": [
+        "- Lateral Boundary: Inferior epigastric vessels",
+        "  - Medial Boundary: Lateral border of the rectus abdominis muscle sheath (linea semilunaris)",
+        "  - Inferior boundary (Base): The inguinal ligament"
+      ],
+      "p": 1,
+      "s": "2022"
+    }
   ]
 }

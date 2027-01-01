@@ -1425,5 +1425,268 @@
         "True statement — magnetic resonance imaging (MRI) best delineates spinal cord compression, intramedullary edema or hemorrhage, disc herniation, and posterior ligamentous complex disruption."
       ]
     }
+  ],
+  "es": [
+    {
+      "t": 2,
+      "q": "Enumerate 4 complications (general and local) of fracture neck of femur.",
+      "ans": [
+        "- General: deep vein thrombosis and pulmonary embolism, bed sores and colonic pseudo-obstruction.",
+        "- Local complications: avascular necrosis of the femoral head and delayed union or non-union of the fracture."
+      ],
+      "p": 1,
+      "s": "2025"
+    },
+    {
+      "t": 0,
+      "q": "Mention 5 symptoms and signs of compartmental syndrome.",
+      "ans": [
+        "## A) Early symptoms and signs:",
+        "1. Pain out of proportion to the condition or injury",
+        "2. Pain on stretching of the muscle group in the affected compartment (Pain to passive motion)",
+        "3. Tense edema",
+        "4. Weakness and muscle tenderness",
+        "5. Paresthesia & Sensory loss",
+        "## B) Late symptoms and signs:",
+        "1. Absent distal pulse (Pulselessness)",
+        "2. Paralysis",
+        "3. Pallor and cold limb"
+      ],
+      "p": 1,
+      "s": "2024"
+    },
+    {
+      "t": 2,
+      "q": "Enumerate 4 delayed local complications of fracture neck femur.",
+      "ans": [
+        "1. Avascular necrosis (AVN) of the femoral head",
+        "2. Delayed union or non-union",
+        "3. Secondary osteoarthritis",
+        "4. Shortening and deformity (coxa vara)"
+      ],
+      "p": 1,
+      "s": "2024"
+    },
+    {
+      "t": 0,
+      "q": "Mention 3 types of fractures according to etiology.",
+      "ans": [
+        "1. Traumatic",
+        "2. Pathological: Occur in bones already compromised by underlying disease as osteoporosis and metastases.",
+        "3. Stress: Occur in normal bone due to increased amounts of unaccustomed exercise."
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 0,
+      "q": "Enumerate the types of fractures according to mode of trauma (mechanism of force).",
+      "ans": [
+        "1. Direct violence (direct trauma): force is applied at the site of fracture.",
+        "- Transverse fracture - bending/direct blow.",
+        "- Comminuted or crush fracture - high-energy direct impact.",
+        "- Penetrating fracture - penetrating injury.",
+        "2. Indirect violence (indirect trauma): force is transmitted to a site away from where it was applied.",
+        "- Twisting (torsion) -> spiral fracture.",
+        "- Traction/pulling -> avulsion fracture.",
+        "- Bending/angulation -> transverse or oblique fracture.",
+        "- Axial compression -> impacted, compression, or burst fracture."
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 0,
+      "q": "Enumerate 6 complications of fractures of bones.",
+      "ans": [
+        "## A) General Complications:",
+        "1. Shock:",
+        "## a) Neurogenic shock",
+        "## b) Hypovlaemic shock",
+        "  - May accompany major fractures as fracture spine, pelvis or femur",
+        "  - The blood loss in a fracture pelvis may amount up to 2-2.5 liters",
+        "2. Fat embolism:",
+        "  - It is due to abnormal response of fat metabolism to trauma.",
+        "  - The main effect is on the brain and lung",
+        "  - Brain: drowsy",
+        "  - Lung: ARDS",
+        "  - Diagnosis: appearance of fat globules in sputum",
+        "  - Treatment: O2 therapy, the patient may need artificial ventilation",
+        "3. Respiratory complications: Pneumonia & Acute Respiratory distress syndrome",
+        "4. Deep vein thrombosis & pulmonary embolism: Especially with lower limb and pelvis fractures",
+        "5. Pressure sores: From badly applied POP and prolonged recumbence",
+        "6. DIC & Crush syndrome (Additional from Official Lecture)",
+        "## B) Early Local Complications (within 3 months):",
+        "1. Soft tissue injuries (nerve, vessel, visceral, skin)",
+        "## a) Skin injury: compound fracture",
+        "- b) Vascular injuries: eg. injury of the brachial vessels following a supracondylar fracture of the humerus or injury of the popliteal vessels as a consequence to supracondylar fracture of the femur It is essential to examine the patient for manifestation of acute ischemia (5Ps)",
+        "- c) Nerve injuries: Any adjacent nerve may be injured either by excessive traction or compression leading to neurapraxia, axonotemesis or neurotemesis as radial nerve injury in fracture shaft humerus",
+        "## d) Tendon or muscle injury",
+        "- e) Visceral injury: as extraperitoneal rupture & rupture posterior urethra in fracture pelvis",
+        "2. Compartment syndrome:",
+        "  - May occur with or without arterial injury",
+        "  - Increase pressure within a closed compartment by haematoma or edema leads to muscle necrosis and nerve affection",
+        "  - Treatment: fasciotomy",
+        "3. Crush syndrome:",
+        "  - Due to crushing of the muscles or muscle necrosis",
+        "  - Myoglobin is released in the circulation leading to acute renal failure",
+        "  - Treatment: is by renal dialysis. Local debridement or even amputation may be required",
+        "4. Infection:",
+        "  - This serious complication may complicate compound fractures",
+        "  - It leads to delayed healing non union or osteomyelitis",
+        "  - Tetanus may occur in compound fractures with muscle necrosis",
+        "5. Avascular necrosis of bone:",
+        "  - Certain fractures may damage the blood supply to some areas of bones leading to avascular necrosis",
+        "  - The commonest example is intracapsular fracture neck femur which may lead to avascular necrosis of the head of the femur and fracture scaphoid",
+        "  - This leads to delayed union or non-union"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "Enumerate 4 complications of anterior shoulder joint dislocation.",
+      "ans": [
+        "## F) What are the complications of anterior shoulder dislocation?",
+        "1. Axillary nerve injury and less common brachial plexus",
+        "2. Avulsion of the supraspinatus tendon is discovered by inability of the patient to initiate abduction",
+        "3. Rotator cuff tears",
+        "4. Fracture of the greater tuberosity or the neck of the humerus",
+        "5. Recurrent dislocation: Due to detachment of the labrum glenoidal and the anterior capsule from the anterior margin of the glenoid (Bankart’s lesion)",
+        "6. Septic arthritis, osteoarthritis, frozen shoulder",
+        "7. Vascular injury"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 0,
+      "q": "Mention indications for open surgery in fractures.",
+      "ans": [
+        "1. Failure of closed reduction",
+        "2. Displaced intra-articular fractures",
+        "3. Open fractures (requiring debridement and stabilization)",
+        "4. Fractures associated with major vascular injury",
+        "5. Multiple fractures (polytrauma)"
+      ],
+      "p": 1,
+      "s": "2023 (Related)"
+    },
+    {
+      "t": 1,
+      "q": "Mention types of supracondylar fractures of humerus and indications for open surgery in this fracture.",
+      "ans": [
+        "1. Extension type: most common, distal fragment is displaced posteriorly & upwards by triceps",
+        "2. Flexion type: distal fragment is displaced anteriorly & upwards by biceps",
+        "3. Intercondylar T or Y fracture: mainly in adults",
+        "4. Indications for open surgery: a) Open fractures. b) Fractures which cannot be reduced by closed manipulation. c) Vascular injury not improving by manipulation. d) Intercondylar fractures."
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 3,
+      "q": "Enumerate 4 types of thoracolumbar spine fractures.",
+      "ans": [
+        "1. Compression fractures: Failure of anterior column",
+        "2. Burst fractures: Failure of anterior and middle columns",
+        "3. Flexion-distraction (Chance injury): Failure of all three columns",
+        "4. Fracture-dislocations: Failure of all three columns",
+        "5. Gunshot wounds to the spine"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 0,
+      "q": "Enumerate Advantages and disadvantages of open reduction of fractures.",
+      "ans": [
+        "## Advantages:",
+        "1. Precise open reduction",
+        "2. Stability",
+        "3. Rapid recovery",
+        "4. Early joint movement",
+        "## Disadvantages (Complications):",
+        "1. Infection & chronic osteomyelitis",
+        "2. Non-union due to:",
+        "  - Excessive stripping of the soft tissues",
+        "  - Unnecessary damage to the blood supply",
+        "  - Gap between the fragments",
+        "3. Implant failure"
+      ],
+      "p": 1,
+      "s": "2023"
+    },
+    {
+      "t": 0,
+      "q": "Mention the principles of treatment of open fractures.",
+      "ans": [
+        "## Aim of management:",
+        "- All compound fractures are liable to infection",
+        "- The Aim is to clean the wound and to obtain skin closure at the proper time",
+        "## Management of compound fracture:",
+        "1. Prophylactic Antibiotics",
+        "2. Prophylaxis against tetanus",
+        "3. Analgesia",
+        "4. In the theatre and under General anesthesia:",
+        "## a) Thorough irrigation of the wound",
+        "## b) Wound debridement: excision of all devitalized tissue",
+        "## c) Vascular injuries should be repaired",
+        "## d) Injured Nerves are tagged",
+        "## e) Detached bone fragments are removed",
+        "## External Fixator: External fixator is used (all forms of internal fixation are avoided for fear of inviting infection)",
+        "## Skin closure: Skin may be closed initially or delayed according to the time elapsed from the injury and degree of contamination",
+        "5. Repeated examination of the limb"
+      ],
+      "p": 1,
+      "s": "2023, 2022",
+      "hy": 1
+    },
+    {
+      "t": 1,
+      "q": "A 30 year old male presented to ER with acute shoulder pain and inability to move the shoulder after trauma. You suspected shoulder dislocation.\nA. Why the shoulder joint is more liable to dislocation?\nB. What are the clinical signs you expect?",
+      "ans": [
+        "## A. Why is the shoulder joint more liable to dislocation?",
+        "Shallow glenoid cavity, relatively large humeral head, lax capsule, and a very wide range of motion at the expense of stability.",
+        "## B. Expected clinical signs (especially anterior dislocation):",
+        "1. Flattening/loss of the normal rounded shoulder contour (deltoid flattening), with a prominent acromion.",
+        "2. Empty glenoid on palpation; the humeral head may be palpable anteriorly or beneath the coracoid.",
+        "3. Arm held slightly abducted and externally rotated in typical anterior dislocation.",
+        "4. Painful restriction or inability to move the shoulder; resistance to attempted adduction.",
+        "5. Check for axillary nerve sensory impairment over the lateral deltoid (\"regimental badge\" area) and assess distal pulses/neurovascular status."
+      ],
+      "p": 1,
+      "s": "2023 (Related)"
+    },
+    {
+      "t": 0,
+      "q": "Mention 4 factors affecting healing of fractures.",
+      "ans": [
+        "## A) Systemic factors (patient related):",
+        "1. Age: Children heal more quickly than adults; healing potential is decreased with advancing age",
+        "2. Nutrition: Poor nutrition and/or vitamin deficiency adversely affects healing",
+        "3. General health: Chronic illness depresses healing response (diabetes, anemia, osteoporosis, systemic infection)",
+        "4. Generalized atherosclerosis: Decreases healing",
+        "5. Hormonal factors:",
+        "  - Growth hormone enhances healing",
+        "  - Corticosteroids depress healing",
+        "6. Drugs:",
+        "  - Non steroidal anti-inflammatory drugs (e.g. ibuprofen) depress healing",
+        "7. Smoking:",
+        "  - Decreases healing",
+        "## B) Local factors (fracture related):",
+        "1. A comminuted fracture with more soft tissue injury is slower to heal than simple",
+        "2. Open vs closed: closed fractures heal faster",
+        "3. Fracture site: Metaphyseal fractures heal faster than diaphyseal",
+        "4. Fracture mobility (Degree of immobilization of fracture): Motion at site delays healing",
+        "5. Trauma mode: High energy fractures are slower to heal than low energy",
+        "6. Abnormal bone (infection, tumour, irradiated): Slower to heal",
+        "7. Disruption of vascular supply: Delays healing"
+      ],
+      "p": 1,
+      "s": "2019"
+    }
   ]
 }
