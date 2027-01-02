@@ -1,6 +1,10 @@
 (() => {
 'use strict';
 
+window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+let vaSeen = null;
+const visit = p => { if (p !== vaSeen) { vaSeen = p; window.va('pageview', { route: p, path: p }); } };
+
 // ===== SAFE MAPS, VALIDATORS & TRUSTED TYPES SANITIZER =====
 const nullMap = obj => Object.assign(Object.create(null), obj);
 const hasOwn = (obj, k) => !!obj && Object.prototype.hasOwnProperty.call(obj, k);
@@ -1665,6 +1669,7 @@ function startTimer(sec) {
 
 function launchVirtual(virt, items, mode) {
   if (!items.length) { FX.toast('No matching questions'); return; }
+  visit('/' + (virt.kind || 'drill'));
   closeHubDraw();
   S.virt = virt; S.ch = virt.id; S.mode = mode; S.erun = null;
   S.run = { items, cur: 0, pick: {}, strike: {}, mode, done: false };
@@ -1818,6 +1823,7 @@ function start() {
 
 function launchEssaySession(virt, items, style) {
   if (!items.length) { FX.toast('No matching essays'); return; }
+  visit(virt ? '/essays' : '/' + chap().id + '/essays');
   closeHubDraw(); stopTimer();
   S.run = null;
   if (virt) { S.virt = virt; S.ch = virt.id; setCol(virt.col); $('ctitle').textContent = virt.title; }
@@ -2223,6 +2229,7 @@ $('mno').addEventListener('click', () => { modalConfirmCb = null; $('modal').cla
 function route() {
   const h = location.hash.slice(1);
   const c = (h && !FORBIDDEN_KEYS.has(h) && DMAP[h]) ? DMAP[h] : null;
+  visit(c ? '/' + c.id : '/');
   if (c) {
     S.virt = null;
     if (S.ch !== c.id) { S.ch = c.id; S.tab = 'mcq'; S.tops = []; S.set = 'all'; S.pool = 'all'; S.etops = []; S.eset = 'all'; S.epool = 'all'; S.run = null; S.erun = null; }
