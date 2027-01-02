@@ -1,0 +1,21 @@
+# Exclude documentation, build scripts, raw source data, backups, and env files from public Vercel deployment
+README.md
+PROGRESS.md
+build.py
+template.html
+data/
+dist/
+work/
+sources/
+*.zip
+*.tar
+*.gz
+*.bak
+*.backup
+.env
+.env.*
+.git
+.gitignore
+__pycache__/
+*.pyc
+.DS_Store

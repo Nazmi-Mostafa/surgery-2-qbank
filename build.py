@@ -8,10 +8,10 @@ import re
 import sys
 from collections import Counter
 
-ROOT = "/home/antigravity"
+ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(ROOT, "data")
 TEMPLATE_PATH = os.path.join(ROOT, "template.html")
-DIST_PATH = os.path.join(ROOT, "dist", "index.html")
+DIST_PATH = os.path.join(ROOT, "index.html")
 SAMPLE_DATA_PATH = os.path.join(ROOT, "work", "sample8.json")
 SAMPLE_DIST_PATH = os.path.join(ROOT, "dist", "preview_sample8.html")
 
